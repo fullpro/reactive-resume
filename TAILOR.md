@@ -17,7 +17,7 @@ This fork of [Reactive Resume](https://github.com/amruthpillai/reactive-resume) 
 | `apps/web/src/features/tailor/` | Matching engine (keywords, bullets, score, tailor) + UI components + tests |
 | `apps/web/src/routes/dashboard/tailor.tsx` | The Tailor page |
 | `packages/api/src/features/tailor/` | `tailor.rerank` ORPC procedure (AI re-rank) |
-| `api/[[...route]].mjs`, `vercel.json` | Vercel serverless deployment |
+| `api/index.mjs`, `vercel.json` | Vercel serverless deployment (all /api/* and /uploads/* rewritten to one function in sin1) |
 
 Upstream files touched (the only merge-conflict candidates):
 `packages/api/src/routers/index.ts` (+1 router entry), `apps/web/src/routes/dashboard/-components/sidebar.tsx` (nav item; Agents entry removed), `apps/web/src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx` (+1 menu item). `apps/web/src/routeTree.gen.ts` is generated — on conflict, regenerate via build instead of hand-resolving.
@@ -48,7 +48,7 @@ One-time setup:
 
 | Variable | Value |
 |---|---|
-| `APP_URL` | `https://<project>.vercel.app` |
+| `APP_URL` | `https://reactive-resume-plum.vercel.app` (this deployment's domain) |
 | `DATABASE_URL` | Neon **pooled** URL |
 | `MIGRATE_DATABASE_URL` | Neon **direct** URL (used only by the build-step migration) |
 | `AUTH_SECRET` | `openssl rand -hex 32` |
@@ -64,7 +64,7 @@ Notes:
 - **Uploads/avatars**: `/tmp` storage is ephemeral on serverless — dashboard thumbnails won't persist across cold starts (cosmetic only). For persistent uploads, point the existing `S3_*` env vars at Cloudflare R2's free tier; no code changes needed.
 - **Redis is not needed.** It only powers the upstream `/agent` workspace, whose nav entry this fork removes. AI re-rank works with just `ENCRYPTION_SECRET`.
 - **PDF export is client-side** — no Chromium or server dependency, works fine on Vercel.
-- Smoke test after deploy: `curl https://<project>.vercel.app/api/health`.
+- Smoke test after deploy: `curl https://reactive-resume-plum.vercel.app/api/health`. The first request after ~5 idle minutes reports the database unhealthy for a few seconds while Neon's compute wakes from scale-to-zero — it recovers on its own.
 
 ## Pulling upstream updates
 
