@@ -1,4 +1,5 @@
 import type { TailorResult } from "@/features/tailor/tailor";
+import type { RouterInput } from "@/libs/orpc/client";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { TargetIcon } from "@phosphor-icons/react";
@@ -14,6 +15,7 @@ import { Label } from "@reactive-resume/ui/components/label";
 import { Separator } from "@reactive-resume/ui/components/separator";
 import { Slider } from "@reactive-resume/ui/components/slider";
 import { Spinner } from "@reactive-resume/ui/components/spinner";
+import { Switch } from "@reactive-resume/ui/components/switch";
 import { Textarea } from "@reactive-resume/ui/components/textarea";
 import { slugify } from "@reactive-resume/utils/string";
 import { Combobox } from "@/components/ui/combobox";
@@ -49,6 +51,13 @@ function RouteComponent() {
 	const [includeProjects, setIncludeProjects] = useState(defaultTailorOptions.includeProjects);
 	const [result, setResult] = useState<TailorResult | null>(null);
 	const [name, setName] = useState("");
+	const [useAiRerank, setUseAiRerank] = useState(false);
+
+	const { data: aiProviders } = useQuery(orpc.aiProviders.list.queryOptions());
+	const hasRunnableAiProvider = useMemo(
+		() => (aiProviders ?? []).some((provider) => provider.enabled && provider.testStatus === "success"),
+		[aiProviders],
+	);
 
 	// Prefer the resume tagged "master" when nothing was chosen explicitly.
 	const resumeId = useMemo(() => {
@@ -64,6 +73,30 @@ function RouteComponent() {
 
 	const resumeOptions = useMemo(() => (resumes ?? []).map((item) => ({ value: item.id, label: item.name })), [resumes]);
 
+	const { mutate: rerankWithAi, isPending: isReranking } = useMutation({
+		mutationFn: (payload: RouterInput["tailor"]["rerank"]) => client.tailor.rerank(payload),
+	});
+
+	const applyAiSelection = (selections: { itemId: string; selectedBulletIds: string[] }[]) => {
+		setResult((previous) => {
+			if (!previous) return previous;
+			const byItem = new Map(selections.map((selection) => [selection.itemId, selection.selectedBulletIds]));
+			const items = previous.items.map((item, index) => {
+				const selectedIds = byItem.get(String(index));
+				if (!selectedIds) return item;
+				const keep = new Set(selectedIds.map(Number));
+				// Pad with the best local-scored bullets to honor minKeep.
+				const ranked = [...item.bullets].sort((a, b) => b.score - a.score || a.index - b.index);
+				for (const bullet of ranked) {
+					if (keep.size >= Math.min(minKeep, item.bullets.length)) break;
+					keep.add(bullet.index);
+				}
+				return { ...item, bullets: item.bullets.map((bullet) => ({ ...bullet, selected: keep.has(bullet.index) })) };
+			});
+			return { ...previous, items };
+		});
+	};
+
 	const onAnalyze = () => {
 		if (!resume) return;
 		const analysis = tailorResume(resume.data, jobDescription, {
@@ -74,6 +107,30 @@ function RouteComponent() {
 		});
 		setResult(analysis);
 		setName(guessJobTitleAndCompany(jobDescription).suggestedName);
+
+		if (useAiRerank && hasRunnableAiProvider && analysis.items.length > 0) {
+			const toastId = toast.loading(t`Re-ranking bullets with AI...`);
+			rerankWithAi(
+				{
+					jobDescription,
+					topN,
+					items: analysis.items.map((item, index) => ({
+						itemId: String(index),
+						label: item.label.slice(0, 200),
+						bullets: item.bullets.map((bullet) => ({ id: String(bullet.index), text: bullet.text.slice(0, 600) })),
+					})),
+				},
+				{
+					onSuccess: (response) => {
+						applyAiSelection(response.items);
+						toast.success(t`Bullets re-ranked with AI.`, { id: toastId });
+					},
+					onError: () => {
+						toast.error(t`AI re-rank failed — keeping the keyword-based selection.`, { id: toastId });
+					},
+				},
+			);
+		}
 	};
 
 	const onToggleBullet = (itemIndex: number, bulletIndex: number) => {
@@ -197,7 +254,17 @@ function RouteComponent() {
 					</label>
 				</div>
 
-				<Button disabled={!canAnalyze} onClick={onAnalyze}>
+				{hasRunnableAiProvider && (
+					<div className="flex items-center gap-x-2 pb-1">
+						<Switch id="tailor-ai-rerank" checked={useAiRerank} onCheckedChange={setUseAiRerank} />
+						<label htmlFor="tailor-ai-rerank" className="cursor-pointer text-sm">
+							<Trans>AI re-rank</Trans>
+						</label>
+					</div>
+				)}
+
+				<Button disabled={!canAnalyze || isReranking} onClick={onAnalyze}>
+					{isReranking && <Spinner />}
 					<Trans>Analyze</Trans>
 				</Button>
 			</div>
