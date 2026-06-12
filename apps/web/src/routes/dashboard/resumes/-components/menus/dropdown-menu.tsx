@@ -7,6 +7,7 @@ import {
 	LockSimpleIcon,
 	LockSimpleOpenIcon,
 	PencilSimpleLineIcon,
+	TargetIcon,
 	TrashSimpleIcon,
 } from "@phosphor-icons/react";
 import { useMutation } from "@tanstack/react-query";
@@ -108,6 +109,13 @@ export function ResumeDropdownMenu({ resume, children, ...props }: Props) {
 					<CopySimpleIcon />
 					<Trans comment="Resume card dropdown action to create a copy">Duplicate</Trans>
 				</DropdownMenuItem>
+
+				<Link to="/dashboard/tailor" search={{ resumeId: resume.id }}>
+					<DropdownMenuItem>
+						<TargetIcon />
+						<Trans comment="Resume card dropdown action to tailor the resume to a job description">Tailor to job</Trans>
+					</DropdownMenuItem>
+				</Link>
 
 				<DropdownMenuItem onClick={handleToggleLock}>
 					{resume.isLocked ? <LockSimpleOpenIcon /> : <LockSimpleIcon />}

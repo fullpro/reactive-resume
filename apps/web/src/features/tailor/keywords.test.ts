@@ -59,6 +59,13 @@ describe("extractJdTerms", () => {
 	it("does not create bigrams across line breaks", () => {
 		expect(byTerm.has("engineer acme")).toBe(false);
 	});
+
+	it("dampens generic role words so they cannot drown out skills", () => {
+		const engineer = byTerm.get("engineer");
+		const postgres = byTerm.get("postgresql");
+		expect(engineer).toBeDefined();
+		expect((engineer?.weight ?? 0) < (postgres?.weight ?? 0)).toBe(true);
+	});
 });
 
 describe("guessJobTitleAndCompany", () => {

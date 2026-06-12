@@ -19,6 +19,49 @@ export type JdTerm = {
 const BIGRAM_BOOST = 1.5;
 const TITLE_BOOST = 2;
 const SKILL_BOOST = 1.5;
+const GENERIC_DAMPING = 0.25;
+
+/**
+ * Role/seniority words that appear in almost every job title and resume
+ * bullet. As unigrams they are noise (every bullet "matches" a Senior
+ * Engineer JD), so their weight is dampened — informative bigrams like
+ * "data engineer" keep their full weight.
+ */
+const genericRoleWords: ReadonlySet<string> = new Set([
+	"senior",
+	"junior",
+	"staff",
+	"principal",
+	"lead",
+	"engineer",
+	"developer",
+	"architect",
+	"manager",
+	"director",
+	"analyst",
+	"specialist",
+	"consultant",
+	"intern",
+	"software",
+	"technology",
+	"technical",
+	"solution",
+	"service",
+	"product",
+	"platform",
+	"system",
+	"application",
+	"tool",
+	"build",
+	"design",
+	"develop",
+	"create",
+	"manage",
+	"maintain",
+	"implement",
+	"use",
+	"using",
+]);
 
 /** Tokens that survive normalization but carry no signal. */
 const isNoise = (token: string) => token.length < 2 || /^\d+(\.\d+)?$/.test(token);
@@ -113,8 +156,13 @@ export const extractJdTerms = (jobDescription: string): JdTerm[] => {
 		const isBigram = term.includes(" ");
 		const inTitle = titleTerms.has(term);
 		const isSkill = normalizedSkills.has(term);
+		// The title boost is reserved for informative terms (bigrams/skills) —
+		// generic title unigrams like "engineer" would otherwise drown out real
+		// skill matches. Standalone role words are dampened for the same reason.
+		const titleBoost = inTitle && (isBigram || isSkill) ? TITLE_BOOST : 1;
+		const damping = !isBigram && !isSkill && genericRoleWords.has(term) ? GENERIC_DAMPING : 1;
 		const weight =
-			(1 + Math.log(tf)) * (isBigram ? BIGRAM_BOOST : 1) * (inTitle ? TITLE_BOOST : 1) * (isSkill ? SKILL_BOOST : 1);
+			(1 + Math.log(tf)) * (isBigram ? BIGRAM_BOOST : 1) * titleBoost * (isSkill ? SKILL_BOOST : 1) * damping;
 		terms.push({ term, weight, tf, isBigram, inTitle, isSkill });
 	}
 

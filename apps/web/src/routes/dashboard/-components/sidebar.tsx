@@ -4,11 +4,11 @@ import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import {
 	BrainIcon,
-	ChatCircleDotsIcon,
 	GearSixIcon,
 	KeyIcon,
 	ReadCvLogoIcon,
 	ShieldCheckIcon,
+	TargetIcon,
 	UserCircleIcon,
 	WarningIcon,
 } from "@phosphor-icons/react";
@@ -48,9 +48,9 @@ const appSidebarItems = [
 		href: "/dashboard/resumes",
 	},
 	{
-		icon: <ChatCircleDotsIcon />,
-		label: msg`Agents`,
-		href: "/agent",
+		icon: <TargetIcon />,
+		label: msg`Tailor to Job`,
+		href: "/dashboard/tailor",
 	},
 ] as const satisfies SidebarItem[];
 
