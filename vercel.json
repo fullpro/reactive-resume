@@ -1,18 +1,20 @@
 {
 	"$schema": "https://openapi.vercel.sh/vercel.json",
 	"framework": null,
+	"regions": ["sin1"],
 	"installCommand": "pnpm install --frozen-lockfile",
 	"buildCommand": "pnpm turbo run build --filter=web --filter=server && DATABASE_URL=$MIGRATE_DATABASE_URL pnpm --filter @reactive-resume/db db:migrate",
 	"outputDirectory": "apps/web/dist",
 	"functions": {
-		"api/[[...route]].mjs": {
+		"api/index.mjs": {
 			"maxDuration": 60,
 			"memory": 1024,
 			"includeFiles": "apps/server/dist/**"
 		}
 	},
 	"rewrites": [
-		{ "source": "/uploads/:path*", "destination": "/api/uploads/:path*" },
-		{ "source": "/((?!api/).*)", "destination": "/index.html" }
+		{ "source": "/api/:path*", "destination": "/api" },
+		{ "source": "/uploads/:upath*", "destination": "/api" },
+		{ "source": "/((?!api$).*)", "destination": "/index.html" }
 	]
 }
