@@ -11,6 +11,10 @@ const rootPackageJson = JSON.parse(readFileSync(new URL("../../package.json", im
 const shouldExternalizeThirdParty = (id: string) => {
 	if (id.startsWith("@reactive-resume/")) return false;
 	if (id.startsWith("@/") || id.startsWith(".") || id.startsWith("/") || id.startsWith("\0")) return false;
+	// Ships ESM syntax in .js files without "type": "module" — Node only loads it
+	// via syntax detection, which Vercel's function loader lacks. Bundle it (and
+	// its @babel/runtime helpers, which are not in apps/server's dependencies).
+	if (id.startsWith("@uiw/color-convert") || id.startsWith("@babel/runtime")) return false;
 
 	return true;
 };
@@ -44,7 +48,7 @@ export default defineConfig({
 	define: { __APP_VERSION__: JSON.stringify(rootPackageJson.version ?? "0.0.0") },
 	outExtensions: () => ({ js: ".mjs" }),
 	deps: {
-		alwaysBundle: [/^@reactive-resume\//],
+		alwaysBundle: [/^@reactive-resume\//, /^@uiw\/color-convert/, /^@babel\/runtime/],
 		neverBundle: shouldExternalizeThirdParty,
 	},
 	plugins: [promptAssetsPlugin],
