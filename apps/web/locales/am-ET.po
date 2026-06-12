@@ -58,13 +58,21 @@ msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>በመጨረሻ፣</0><1>ነፃ እና ክፍት ምንጭ የሆነ የየታሪክ ማቅረቢያ መገንቢያ</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>ብዙ ጊዜ</0><1>የሚጠየቁ</1><2>ጥያቄዎች</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Reactive Resume በመጠቀምዎ እናመሰግናለን! ይህ መተግበሪያ በፍቅር የተሰራ ፕሮጀክት ሲሆን በብዙው ጊዜዬ እንኳን ከሥራ በስተቀር በዓለም ዙሪያ ካሉ ክፍት ምንጭ አሳታሚዎች በግርማ ድጋፍ ተገንብቷል።</0><1>Reactive Resume ከረዳዎት እና ለሁሉም ነፃ እና ክፍት እንዲቆይ መርዳት ብትፈልጉ መዋጮ ማድረግን ያስቡ። ማንኛውም ትንሽ ድጋፍ ታላቅ ነው።</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Reactive Resume በመጠቀምዎ እናመሰግናለን! ይህ መተግበሪያ በፍቅር የተሰራ ፕሮጀክት ሲሆን በብዙው "
+"ጊዜዬ እንኳን ከሥራ በስተቀር በዓለም ዙሪያ ካሉ ክፍት ምንጭ አሳታሚዎች በግርማ ድጋፍ "
+"ተገንብቷል።</0><1>Reactive Resume ከረዳዎት እና ለሁሉም ነፃ እና ክፍት እንዲቆይ መርዳት ብትፈልጉ "
+"መዋጮ ማድረግን ያስቡ። ማንኛውም ትንሽ ድጋፍ ታላቅ ነው።</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,11 +95,13 @@ msgid "6 months"
 msgstr "6 ወራት"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
 msgstr "ወደ አሁን የምትጠቀሙበት ኢሜል አድራሻዎ የማረጋገጫ አገናኝ ተልኳል። ለለውጡ ማረጋገጥ ኢንቦክስዎን ያረጋግጡ።"
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
 msgstr "የየታሪክዎን መፍጠር፣ ማዘመን እና መካፈል ሂደት የሚቀላቅል ነፃ እና ክፍት ምንጭ የየታሪክ ማቅረቢያ መገንቢያ።"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
@@ -100,11 +110,17 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "የየታሪክዎ አገናኝ ወደ ቅንጥብ ሰሌዳ ተገልብጧል።"
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "ከ Reactive Resume ጋር ያላቸውን ልምዶች ለመካፈል በአመታት ውስጥ ብዙ ሰዎች ጽሁፍ ጽፈውልኛል፣ እና እኔ እነሱን ማንበብ ከማትደክም የለኝም። የማካፈል ታሪክ ካለዎት በ<0>{email}</0> ኢሜል በመላክ ያሳውቁኝ።"
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "ከ Reactive Resume ጋር ያላቸውን ልምዶች ለመካፈል በአመታት ውስጥ ብዙ ሰዎች ጽሁፍ ጽፈውልኛል፣ እና "
+"እኔ እነሱን ማንበብ ከማትደክም የለኝም። የማካፈል ታሪክ ካለዎት በ<0>{email}</0> ኢሜል በመላክ "
+"ያሳውቁኝ።"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
 msgstr "አዲስ የማረጋገጫ አገናኝ ወደ ኢሜል አድራሻዎ ተልኳል። መለያዎን ለማረጋገጥ ኢንቦክስዎን ያረጋግጡ።"
 
 #: src/components/ui/copyright.tsx
@@ -116,8 +132,10 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "ፍጹም! የየታሪክዎን ወደ PDF በአንድ ጠቅታ መላክ ትችላላችሁ። የተላከው የ PDF ፋይል ሁሉንም ቅርጸትና ዲዛይን በትክክል ይጠብቃል።"
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "ፍጹም! የየታሪክዎን ወደ PDF በአንድ ጠቅታ መላክ ትችላላችሁ። የተላከው የ PDF ፋይል ሁሉንም ቅርጸትና "
+"ዲዛይን በትክክል ይጠብቃል።"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
@@ -238,7 +256,8 @@ msgid "Add Row Before"
 msgstr "ከዚህ በፊት ረድፍ ያክሉ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
 msgstr "ተመሳሳይ ግንኙነት እና ባለቤትነትን የሚያከብር የርቀት-መጀመሪያ ሚናን ለማግኘት የስራ ማጠቃለያውን ያስተካክሉ።"
 
 #: src/libs/locale.ts
@@ -253,10 +272,6 @@ msgstr "ወኪል"
 msgid "Agent ready"
 msgstr "ወኪል ዝግጁ ነው"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "ወኪሎች"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "AI"
@@ -266,11 +281,13 @@ msgid "AI agent setup is unavailable right now. Please try again in a moment."
 msgstr "የAI ወኪል ማዋቀር አሁን አይገኝም። እባክዎ ከአፍታ በኋላ እንደገና ይሞክሩ።"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
 msgstr "REDIS_URL እና ENCRYPTION_SECRET እስኪዋቀሩ ድረስ የAI ወኪል ማዋቀር አይገኝም።"
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
 msgstr "የAI አቅራቢ አስተዳደር REDIS_URL እና ENCRYPTION_SECRET እስኪዋቀሩ ድረስ አይገኝም።"
 
 #: src/features/settings/integrations/components/ai-section.tsx
@@ -288,6 +305,14 @@ msgstr "የአይ አገልግሎት አቅራቢዎች"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
 msgstr "የAI አቅራቢዎች REDIS_URL እና ENCRYPTION_SECRET እንዲዋቀሩ ይፈልጋሉ።"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +340,10 @@ msgstr "ገጹን በመጫን ጊዜ ስህተት ተፈጥሯል።"
 msgid "An unknown error occurred while importing your resume."
 msgstr "የየታሪክዎን ማምጣት ላይ ሳለ ያልታወቀ ስህተት ተፈጥሯል።"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "የሥራ ማመልከቻ ሰነድን ተንትን"
@@ -332,11 +361,13 @@ msgid "Anthropic Claude"
 msgstr "Anthropic Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
 msgstr "የየታሪክ የህዝብ አገናኙን የሚጎበኙ ማንኛውም ሰው ለመድረስ ይህን የይለፍ ቃል መግባት ይኖርበታል።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
 msgstr "የየታሪክ የህዝብ አገናኙን ያለበት ማንኛውም ሰው የየታሪክዎን ሳይግባ ይመልከትና ይወርዳል።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -457,7 +488,8 @@ msgid "Authentication"
 msgstr "ማረጋገጫ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
 msgstr "በብዙ ቋንቋዎች ይገኛል። መዋኛ ለመያዝ ከፈለጉ በ Crowdin ይመለከቱ።"
 
 #: src/dialogs/resume/sections/award.tsx
@@ -541,6 +573,14 @@ msgstr "ቡልጋሪኛ"
 #: src/components/input/rich-input.tsx
 msgid "Bullet List"
 msgstr "የነጥብ ዝርዝር"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
 
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
@@ -664,7 +704,8 @@ msgid "Choose a resume"
 msgstr "የሥራ ልምድ ማስረጃ ይምረጡ"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
 msgstr "ከጎን አሞሌው ላይ አንድ ነባር ውይይት ይምረጡ፣ ወይም አዲስ ረቂቅ-ተኮር ክር ይጀምሩ።"
 
 #: src/components/level/combobox.tsx
@@ -714,8 +755,10 @@ msgid "Company"
 msgstr "ኩባንያ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "ይህንን የስራ ልምድ መግለጫ ከዚህ ሚና ዩአርኤል ጋር ያወዳድሩ እና ቁልፍ ቃላትን ያዘምኑ እና ድምጹን አጭር እና ተዓማኒ እንዲሆን ያድርጉ።"
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "ይህንን የስራ ልምድ መግለጫ ከዚህ ሚና ዩአርኤል ጋር ያወዳድሩ እና ቁልፍ ቃላትን ያዘምኑ እና ድምጹን አጭር እና "
+"ተዓማኒ እንዲሆን ያድርጉ።"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +797,18 @@ msgid "Continue where you left off"
 msgstr "ትቆሙበት ቦታ ከዚያ ይቀጥሉ"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "ትቆሙበት ቦታ በመውሰድ በ Reactive Resume ወይም በሌላ የየታሪክ ማቅረቢያ የፈጠራችሁትን ያለ የየታሪክ መረጃ ያስመጡ። የሚደገፉ ቅርጸ ፋይሎች PDF፣ Microsoft Word እና ከ Reactive Resume የ JSON ፋይሎችን ያካትታሉ።"
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "ትቆሙበት ቦታ በመውሰድ በ Reactive Resume ወይም በሌላ የየታሪክ ማቅረቢያ የፈጠራችሁትን ያለ የየታሪክ "
+"መረጃ ያስመጡ። የሚደገፉ ቅርጸ ፋይሎች PDF፣ Microsoft Word እና ከ Reactive Resume የ "
+"JSON ፋይሎችን ያካትታሉ።"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "ድጋፎች የስህተት እርማቶችን፣ የደህንነት ዝመናዎችን እና መተግበሪያው በማለፊያ እንዲሰራ የሚረዱ ቀጣይ ማሻሻያዎችን ይደግፋሉ።"
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "ድጋፎች የስህተት እርማቶችን፣ የደህንነት ዝመናዎችን እና መተግበሪያው በማለፊያ እንዲሰራ የሚረዱ ቀጣይ "
+"ማሻሻያዎችን ይደግፋሉ።"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -788,7 +837,8 @@ msgid "Copy JSON"
 msgstr "JSONን ይቅዱ"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
 msgstr "ይህንን ሚስጥራዊ ቁልፍ ቅጂ አድርጉ እና ውስጥ በመተግበሪያዎቻችሁ መረጃዎን ለመድረስ ይጠቀሙበት።"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
@@ -937,6 +987,10 @@ msgstr "አሁን አንድ ይፍጠሩ"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "ከአማራጮች ጋር የሥራ ማመልከቻ ሰነድ ፍጠር"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1193,23 @@ msgid "Download"
 msgstr "አውርድ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "የሥራ ማመልከቻ ሰነድዎን እንደ Word ሰነድ ቅጂ ያውርዱ። ይህን ፋይል በMicrosoft Word ወይም Google Docs ውስጥ የሥራ ማመልከቻ ሰነድዎን የበለጠ ለማበጀት ይጠቀሙበት።"
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "የሥራ ማመልከቻ ሰነድዎን እንደ Word ሰነድ ቅጂ ያውርዱ። ይህን ፋይል በMicrosoft Word ወይም "
+"Google Docs ውስጥ የሥራ ማመልከቻ ሰነድዎን የበለጠ ለማበጀት ይጠቀሙበት።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "የየታሪክዎን ቅጂ በ JSON ቅርጸ ፋይል ያውርዱ። ይህንን ፋይል ለመመዝገብ ወይም የየታሪክዎን ወደ AI አጋር ጨምሮ በሌሎች መተግበሪያዎች ለማስመጣት ይጠቀሙበት።"
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "የየታሪክዎን ቅጂ በ JSON ቅርጸ ፋይል ያውርዱ። ይህንን ፋይል ለመመዝገብ ወይም የየታሪክዎን ወደ AI አጋር "
+"ጨምሮ በሌሎች መተግበሪያዎች ለማስመጣት ይጠቀሙበት።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "የየታሪክዎን ቅጂ በ PDF ቅርጽ ያውርዱ። ይህንን ፋይል ለህትመት ወይም የየታሪክዎን ለማስተዋወቅ በቀላሉ ለመካፈል ይጠቀሙበት።"
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "የየታሪክዎን ቅጂ በ PDF ቅርጽ ያውርዱ። ይህንን ፋይል ለህትመት ወይም የየታሪክዎን ለማስተዋወቅ በቀላሉ "
+"ለመካፈል ይጠቀሙበት።"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1274,7 +1335,8 @@ msgid "English (United Kingdom)"
 msgstr "እንግሊዝኛ (ዩናይትድ ኪንግደም)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "የመለያዎን ደህንነት በተጨማሪ ደረጃዎች በመጨመር ያጠናክሩ።"
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1298,20 +1360,28 @@ msgid "Enter your current password and a new password to update your account."
 msgstr "መለያዎን ለማዘመን አሁን ያለዎትን የይለፍ ቃል እና አዲስ የይለፍ ቃል ያስገቡ።"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "ሁለት-ደረጃ ማረጋገጫን ስትቆጣጠሩ የሚሆን የይለፍ ቃልዎን ለማረጋገጥ ይህን የይለፍ ቃል ያስገቡ። ከተነቃቃ በኋላ በየጊዜው ሲገቡ ከማረጋገጫ መተግበሪያዎ የሚመጣውን ኮድ መግባት ይኖርቦታል።"
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "ሁለት-ደረጃ ማረጋገጫን ስትቆጣጠሩ የሚሆን የይለፍ ቃልዎን ለማረጋገጥ ይህን የይለፍ ቃል ያስገቡ። ከተነቃቃ በኋላ "
+"በየጊዜው ሲገቡ ከማረጋገጫ መተግበሪያዎ የሚመጣውን ኮድ መግባት ይኖርቦታል።"
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
 msgstr "ሁለት-ደረጃ ማረጋገጫን ለማቦዘን የይለፍ ቃልዎን ያስገቡ። 2FA ባቦዘነ ጊዜ መለያዎ ያነሰ ደህንነት ይኖረዋል።"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
 msgstr "እያንዳንዱ መዋጮ፣ ትልቅ ወይም ትንሽ፣ በፕሮጀክቱ ላይ ትልቅ ልዩነት ያመጣል።<0/>ስለ ድጋፍዎ እናመሰግናለን!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "ሙያዊ የየታሪክ ማቅረቢያዎችን ለመፍጠር፣ ለማበጀት እና ለመካፈል ያስፈልግዎትን ሁሉ ይዟል። የግላዊነትን ጥበቃ በማስቡ፣ በክፍት ምንጭ የሚነቃቃ፣ ፍጹም ነፃ የሆነ ነው።"
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "ሙያዊ የየታሪክ ማቅረቢያዎችን ለመፍጠር፣ ለማበጀት እና ለመካፈል ያስፈልግዎትን ሁሉ ይዟል። የግላዊነትን ጥበቃ "
+"በማስቡ፣ በክፍት ምንጭ የሚነቃቃ፣ ፍጹም ነፃ የሆነ ነው።"
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1403,18 @@ msgid "Expires on {0}"
 msgstr "በ{0} ያበቃል"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "ለተለያዩ ቅጦች፣ ሙያዎች እና ግለሰቦች የተስማማ መለያያይት ያለውን ምርጫ ያስሱ። Reactive Resume በመሆኑ አሁን 12 ቴምፕሌቶች አሉት፣ ተጨማሪዎችም በመጣት ላይ ናቸው።"
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "ለተለያዩ ቅጦች፣ ሙያዎች እና ግለሰቦች የተስማማ መለያያይት ያለውን ምርጫ ያስሱ። Reactive Resume "
+"በመሆኑ አሁን 12 ቴምፕሌቶች አሉት፣ ተጨማሪዎችም በመጣት ላይ ናቸው።"
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Reactive Resumeን ከመተግበሪያዎቻችሁ ጋር እንዴት እንደሚያዋልዱ ለመማር የ API ሰነዶቹን ያስሱ። ዝርዝር የመዳረሻ ነጥቦች፣ የጥያቄ ምሳሌዎች እና የማረጋገጫ ዘዴዎችን ያገኛሉ።"
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Reactive Resumeን ከመተግበሪያዎቻችሁ ጋር እንዴት እንደሚያዋልዱ ለመማር የ API ሰነዶቹን ያስሱ። "
+"ዝርዝር የመዳረሻ ነጥቦች፣ የጥያቄ ምሳሌዎች እና የማረጋገጫ ዘዴዎችን ያገኛሉ።"
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1347,6 +1423,10 @@ msgstr "ወደ ውጪ አስመጣ"
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
 msgstr "ያለምንም መዘግየት ወይም መጠበቅ፣ የስራ ልምድዎን ወዲያውኑ ወደ ፒዲኤፍ ይላኩ።"
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1520,7 +1600,8 @@ msgid "Filter by"
 msgstr "መመርመሪያ በ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
 msgstr "ደካማ ነጥቦችን ፈልግ እና ጠንካራ ውጤቶችን፣ ቁጥሮችን፣ ወሰን እና ሹል ግሶችን በመጠቀም እንደገና ጻፍ።"
 
 #: src/libs/locale.ts
@@ -1556,8 +1637,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "ለደህንነት እና ለማይስብ ልማድ ልሆን።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "ለምሳሌ፣ ይህንን የየታሪክዎን ማቅረቢያ ለየትኛው ኩባንያ እንደሰደዱት ወይም የስራ መግለጫ አገናኞችን መረጃ እዚህ መጻፍ ይችላሉ።"
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "ለምሳሌ፣ ይህንን የየታሪክዎን ማቅረቢያ ለየትኛው ኩባንያ እንደሰደዱት ወይም የስራ መግለጫ አገናኞችን መረጃ እዚህ "
+"መጻፍ ይችላሉ።"
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1695,16 @@ msgid "German"
 msgstr "ጀርመንኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
 msgstr "የሥራ ማመልከቻ ሰነድዎን በአጠቃላይ ውጤት፣ ጥንካሬዎች እና ተግባራዊ አስተያየቶች የተደገፈ ግምገማ ያግኙ።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "የሥራ ማመልከቻ ሰነድዎን በAI የሚደገፍ ጥልቅ ግምገማ ከአጠቃላይ ውጤት፣ ቁልፍ ጥንካሬዎች እና ተግባራዊ አስተያየቶች ጋር ያግኙ። ይህን ባህሪ ለማንቃት እባክዎ የAI ቅንብሮችዎን ያዘምኑ።"
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "የሥራ ማመልከቻ ሰነድዎን በAI የሚደገፍ ጥልቅ ግምገማ ከአጠቃላይ ውጤት፣ ቁልፍ ጥንካሬዎች እና ተግባራዊ "
+"አስተያየቶች ጋር ያግኙ። ይህን ባህሪ ለማንቃት እባክዎ የAI ቅንብሮችዎን ያዘምኑ።"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1806,23 @@ msgid "Hebrew"
 msgstr "ዕብራስጥ"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "የበለጠ ተሞክሮ ያላቸውን አሳታሚዎች እንድናመጣ ርዳኝ፣ ትክክለኛ ግብርን ከአንድ መተኪያ ላይ በመቀነስ ልማትን እንዲፈጥን ይረዱኝ።"
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "የበለጠ ተሞክሮ ያላቸውን አሳታሚዎች እንድናመጣ ርዳኝ፣ ትክክለኛ ግብርን ከአንድ መተኪያ ላይ በመቀነስ ልማትን "
+"እንዲፈጥን ይረዱኝ።"
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "መተግበሪያውን ወደ ቋንቋዎ ለመተርጎም ያግዙ"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "እዚህ የታሪክ ማቅረቢያ ቴምፕሌቶች ለተለያዩ ሙያዎች እና ግለሰቦች አሉ። ዘመናዊ ወይም የቆየ ቅጥ ወይም ወፍራም ወይም ቀለል የተመረጠ ከሆነ የእርስዎን ቅጥ የሚያስማማ ዲዛይን ታገኛላችሁ። ከታች ያሉትን አማራጮች ይመልከቱ እና ከራስዎ ቅጥ ጋር የሚዛመድ ቴምፕሌት ይምረጡ።"
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "እዚህ የታሪክ ማቅረቢያ ቴምፕሌቶች ለተለያዩ ሙያዎች እና ግለሰቦች አሉ። ዘመናዊ ወይም የቆየ ቅጥ ወይም ወፍራም "
+"ወይም ቀለል የተመረጠ ከሆነ የእርስዎን ቅጥ የሚያስማማ ዲዛይን ታገኛላችሁ። ከታች ያሉትን አማራጮች ይመልከቱ እና "
+"ከራስዎ ቅጥ ጋር የሚዛመድ ቴምፕሌት ይምረጡ።"
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1917,10 @@ msgid "Icon"
 msgstr "አዶ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "የአመልካች ክትትል ስርዓት ክፍተቶችን ይለዩ እና ከፍተኛ በራስ መተማመን ያላቸውን የቁልፍ ቃል ማሻሻያዎችን ብቻ ይተግብሩ።"
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "የአመልካች ክትትል ስርዓት ክፍተቶችን ይለዩ እና ከፍተኛ በራስ መተማመን ያላቸውን የቁልፍ ቃል ማሻሻያዎችን ብቻ "
+"ይተግብሩ።"
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1939,10 @@ msgstr "የየታሪክዎን በመጫን ላይ…"
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "በማስመጣት ላይ…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2007,10 @@ msgstr "ግዕዝ"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "ጃፓንኛ"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,7 +2259,8 @@ msgid "Main navigation"
 msgstr "ዋና አቅጣጫ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
 msgstr "የተሞክሮ ክፍሉን የበለጠ ውጤት ተኮር ያድርጉት እና ግልጽ ያልሆኑ ኃላፊነቶችን ያስወግዱ።"
 
 #: src/libs/locale.ts
@@ -2178,6 +2283,10 @@ msgstr "ማርጂን (አግድም)"
 msgid "Margin (Vertical)"
 msgstr "ማርጂን (አቀባዊ)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2296,10 @@ msgstr "መካከለኛ"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,7 +2344,8 @@ msgid "Network"
 msgstr "ኔትዎርክ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
 msgstr "አዳዲስ ባህሪያት በቀጥታ ተጨምረው እየተሻሻሉ ነው፣ ስለዚህ ብዙ ጊዜ ይመለሱ።"
 
 #: src/components/input/rich-input.tsx
@@ -2264,6 +2378,10 @@ msgstr "ምንም ማስታወቂያ የለም፣ ምንም መከታተያ የ�
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "ከAI አቅራቢው ምንም ውሂብ አልተመለሰም።"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2473,13 @@ msgid "opens in new tab"
 msgstr "በአዲስ ታብ ይከፈታል"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
 msgstr "በፈቃድ የይለፍ ቃል በመቀበል ብቻ እንዲመለከቱት ለምታስችላቸው ሰዎች የይለፍ ቃል ያቀናብሩ።"
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "ወይም ቀጥለህ ከዚህ ጋር"
 
@@ -2443,6 +2563,10 @@ msgstr "የይለፍ ቃል ጥበቃ ተሰናክሏል።"
 msgid "Password protection has been enabled."
 msgstr "የይለፍ ቃል ጥበቃ ተነስቷል።"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "ጥገና ተተግብሯል"
@@ -2484,7 +2608,8 @@ msgid "Persian"
 msgstr "ፐርሲያንኛ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
 msgstr "የየታሪክዎን በማንኛውም ቀለም፣ ፊደል እና ዲዛይን በማበጀት የራስዎን ያድርጉት።"
 
 #: src/dialogs/resume/sections/reference.tsx
@@ -2501,7 +2626,8 @@ msgid "Please enter a new password for your account"
 msgstr "እባክዎ ለመለያዎ አዲስ የይለፍ ቃል ያስገቡ"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
 msgstr "ወደ የየታሪክው ባለቤት በተካፈለዎት የይለፍ ቃል እባክዎን ይህን የይለፍ ቃል ያስገቡ ለመቀጠል።"
 
 #: src/components/input/rich-input.tsx
@@ -2552,7 +2678,8 @@ msgid "Preferences"
 msgstr "ምርጫዎች"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
 msgstr "የሥራ ትረካዬን ሳይቀይር ግልጽነትን የሚያሻሽል ወግ አጥባቂ ፕላት አዘጋጅ።"
 
 #: src/components/input/color-picker.tsx
@@ -2560,8 +2687,10 @@ msgid "Presets"
 msgstr "ቀድሞ የተዘጋጁ"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "የአሁኑን ቁልፍ ቃል ለማከል ወይም ለማስቀመጥ <0>{RETURN_KEY}</0> ወይም <1>{COMMA_KEY}</1> ይጫኑ።"
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "የአሁኑን ቁልፍ ቃል ለማከል ወይም ለማስቀመጥ <0>{RETURN_KEY}</0> ወይም <1>{COMMA_KEY}</1> "
+"ይጫኑ።"
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,7 +2732,8 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "የየታሪክዎን ከፍተኛ ያልተፈቀደ መዳረስ በይለፍ ቃል ይከላከሉት"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
 msgstr "የየታሪክዎን በይለፍ ቃል ይከላከሉት፣ የይለፍ ቃሉንም ያውቃቸው ሰዎች ብቻ እንዲመለከቱት ይፍቀዱ።"
 
 #: src/features/settings/integrations/components/ai-section.tsx
@@ -2624,6 +2754,10 @@ msgstr "ህትመቶች"
 msgid "Publisher"
 msgstr "አታሚ"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - ወደ መነሻ ገጽ ሂድ"
@@ -2634,24 +2768,41 @@ msgid "Reactive Resume (JSON)"
 msgstr "Reactive Resume (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume በንቁ ማህበረሰቧ ምክንያት ቀጥሏል። ይህ ፕሮጀክት ጊዜያቸውንና ችሎታቸውን ለማታለል በሚባሉ በርካታ ግለሰቦች ጋር የተያያዘ ነው። በ GitHub ባሉ ኮደሮች በምርቱ ላይ ያመጡትን ማሻሻያዎች፣ በ Crowdin ላይ በትርጉም ያመጡትን ቋንቋዊ አበርክቶች በመካፈላቸው ለበርካታ ተጠቃሚዎች እንዲደርስ ያደረጉትን፣ እና ለቀጣይ ልማቱ ድጋፍ የሰጡትን ሰዎች እናከብራለን።"
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume በንቁ ማህበረሰቧ ምክንያት ቀጥሏል። ይህ ፕሮጀክት ጊዜያቸውንና ችሎታቸውን ለማታለል "
+"በሚባሉ በርካታ ግለሰቦች ጋር የተያያዘ ነው። በ GitHub ባሉ ኮደሮች በምርቱ ላይ ያመጡትን ማሻሻያዎች፣ በ "
+"Crowdin ላይ በትርጉም ያመጡትን ቋንቋዊ አበርክቶች በመካፈላቸው ለበርካታ ተጠቃሚዎች እንዲደርስ ያደረጉትን፣ "
+"እና ለቀጣይ ልማቱ ድጋፍ የሰጡትን ሰዎች እናከብራለን።"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume ነፃ እና ክፍት ምንጭ ፕሮጀክት ሲሆን በፍቅር የተገነባ እና በእኔ እና በማህበረሰብ አሳታሚዎች የሚጠበቅ ነው። መዋጮዎት መብራቶቹ እንዲበሩ እና ኮድ እንዲሰራ ያስችለዋል።"
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume ነፃ እና ክፍት ምንጭ ፕሮጀክት ሲሆን በፍቅር የተገነባ እና በእኔ እና በማህበረሰብ "
+"አሳታሚዎች የሚጠበቅ ነው። መዋጮዎት መብራቶቹ እንዲበሩ እና ኮድ እንዲሰራ ያስችለዋል።"
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume የየታሪክ መፍጠር፣ ማዘመን እና መካፈል ሂደትን የሚቀላቅል ነፃ እና ክፍት ምንጭ የየታሪክ ማቅረቢያ መገንቢያ ነው።"
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume የየታሪክ መፍጠር፣ ማዘመን እና መካፈል ሂደትን የሚቀላቅል ነፃ እና ክፍት ምንጭ "
+"የየታሪክ ማቅረቢያ መገንቢያ ነው።"
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
 msgstr "ምላሽ ሰጪ የስራ ልምድ (Reactive) ነፃ እና ክፍት ምንጭ ነው። ከረዳዎት፣ እባክዎን መለገስን ያስቡበት።"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume ክፍት ምንጭ፣ ግላዊነትን የሚመርጥ እና ፍጹም ነፃ ነው። ከሌሎች የየታሪክ ማቅረቢያዎች የተለየ ምክንያቱ ማስታወቂያ አያሳይም፣ መረጃዎን አይከታተልም፣ ባህሪዎችንም በክፍያ ግድግዳ አያስገባም።"
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume ክፍት ምንጭ፣ ግላዊነትን የሚመርጥ እና ፍጹም ነፃ ነው። ከሌሎች የየታሪክ ማቅረቢያዎች "
+"የተለየ ምክንያቱ ማስታወቂያ አያሳይም፣ መረጃዎን አይከታተልም፣ ባህሪዎችንም በክፍያ ግድግዳ አያስገባም።"
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2916,10 @@ msgid "Restore"
 msgstr "ወደነበረበት መልስ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "ከዚህ ፓች በፊት የነበረውን የስራ ልምድ (ሲቪ) ወደነበረበት ይመልሱ? ይህ ይህንን ፓች እና ከእሱ በኋላ የተተገበሩትን ፓችዎች ይመልሳል።"
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "ከዚህ ፓች በፊት የነበረውን የስራ ልምድ (ሲቪ) ወደነበረበት ይመልሱ? ይህ ይህንን ፓች እና ከእሱ በኋላ "
+"የተተገበሩትን ፓችዎች ይመልሳል።"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +2950,22 @@ msgid "Retry"
 msgstr "እንደገና ሞክር"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "የሥራ መግለጫውን ከስራ መግለጫ ጋር በማነፃፀር ይገምግሙ እና እርግጠኛ ያልሆኑ ክፍሎችን ከመቀየርዎ በፊት ጥያቄዎችን ይጠይቁኝ።"
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "የሥራ መግለጫውን ከስራ መግለጫ ጋር በማነፃፀር ይገምግሙ እና እርግጠኛ ያልሆኑ ክፍሎችን ከመቀየርዎ በፊት "
+"ጥያቄዎችን ይጠይቁኝ።"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "አጠቃላይ የሚመስል ሳይመስል የከፍተኛ የምህንድስና ሥራ አስኪያጅ ሚናን ኢላማ ለማድረግ ማጠቃለያውን እንደገና ያስተካክሉ።"
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "አጠቃላይ የሚመስል ሳይመስል የከፍተኛ የምህንድስና ሥራ አስኪያጅ ሚናን ኢላማ ለማድረግ ማጠቃለያውን እንደገና "
+"ያስተካክሉ።"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "ይህንን የስራ ልምድ ማስረጃ እንደገና ይፃፉ፤ ይህም ለጀማሪ መስራች-ወደ-ምርት-መሪ ሽግግር ግልጽ የሆነ የንግድ ተጽእኖ እንዲኖረው ያደርጋል።"
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "ይህንን የስራ ልምድ ማስረጃ እንደገና ይፃፉ፤ ይህም ለጀማሪ መስራች-ወደ-ምርት-መሪ ሽግግር ግልጽ የሆነ የንግድ "
+"ተጽእኖ እንዲኖረው ያደርጋል።"
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,7 +2992,8 @@ msgid "rules"
 msgstr "ደንቦች"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
 msgstr "የውጤት ካርድ፣ ጥንካሬዎች እና ቅድሚያ የተሰጣቸው አስተያየቶችን ለማግኘት የመጀመሪያ ትንተናዎን ያከናውኑ።"
 
 #: src/libs/locale.ts
@@ -2870,8 +3030,10 @@ msgid "Save Provider"
 msgstr "አቅራቢን አስቀምጥ"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "በታች ያለውን QR ኮድ በሚፈልጉት የማረጋገጫ መተግበሪያ ተንቀሳቃሽ ያስክኑ። በተጨማሪም ከታች ያለውን ሚስጥር ቁልፍ ቅጂ ማድረግ እና ወደ መተግበሪያዎ መለጠፍ ትችላላችሁ።"
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "በታች ያለውን QR ኮድ በሚፈልጉት የማረጋገጫ መተግበሪያ ተንቀሳቃሽ ያስክኑ። በተጨማሪም ከታች ያለውን ሚስጥር "
+"ቁልፍ ቅጂ ማድረግ እና ወደ መተግበሪያዎ መለጠፍ ትችላላችሁ።"
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3076,7 @@ msgid "Section Type"
 msgstr "የክፍል ዓይነት"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "የሥራ ልምድ ማስረጃ ይምረጡ"
 
@@ -3078,27 +3241,39 @@ msgid "Signing up..."
 msgstr "በመመዝገብ ላይ…"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "አንድ-አምድ የሆነ፣ ማጀንታ የግራ ክልል አስተካክል ያለው፣ የጀማሪ ወይም ስብስክ ስራ ማመልከቻዎች ለሚጠቅም ጠባብ እና ቀላል።"
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "አንድ-አምድ የሆነ፣ ማጀንታ የግራ ክልል አስተካክል ያለው፣ የጀማሪ ወይም ስብስክ ስራ ማመልከቻዎች ለሚጠቅም "
+"ጠባብ እና ቀላል።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "አንድ-አምድ የሆነ፣ ቀላል የላይኛ ራስጌ እና ብዙ ባዶ ቦታ ያለው፤ ለዲዛይነሮች ወይም የይዘት ፈጣሪዎች ዘመናዊ እና ንፁህ።"
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "አንድ-አምድ የሆነ፣ ቀላል የላይኛ ራስጌ እና ብዙ ባዶ ቦታ ያለው፤ ለዲዛይነሮች ወይም የይዘት ፈጣሪዎች ዘመናዊ "
+"እና ንፁህ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
 msgstr "አንድ-አምድ የሆነ ከጎን አሞሌ እና ንፁህ የተከፋፈለ እቅድ ጋር፤ ለማንኛውም ሙያዊ ወይም ቴክኒክ ሚና ተለዋዋጭ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "ነጠላ አምድ ከውስጠ-መስመር ሶስት-አምድ የመግቢያ ራስጌ ጋር (ቦታ · ድርጅት · ጊዜ)፤ የታመቀ እና ለATS ተስማሚ ሲሆን ለእስያ የሥራ ማመልከቻ ሰነድ ልማዶች (CN/JP/KR) በጣም የሚስማማ ነው።"
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "ነጠላ አምድ ከውስጠ-መስመር ሶስት-አምድ የመግቢያ ራስጌ ጋር (ቦታ · ድርጅት · ጊዜ)፤ የታመቀ እና ለATS "
+"ተስማሚ ሲሆን ለእስያ የሥራ ማመልከቻ ሰነድ ልማዶች (CN/JP/KR) በጣም የሚስማማ ነው።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "በእያንዳንዱ ገጽ ላይ አቢይ ሆሄ ያለው የክፍል ርዕሶች እና ዋና ቀለም ያለው የላይኛው ደንብ ያለው ነጠላ-አምድ፤ ለአስፈፃሚ፣ ለምክር ወይም ለጀማሪ የስራ ልምድ የተወለወለ።"
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "በእያንዳንዱ ገጽ ላይ አቢይ ሆሄ ያለው የክፍል ርዕሶች እና ዋና ቀለም ያለው የላይኛው ደንብ ያለው ነጠላ-አምድ፤ "
+"ለአስፈፃሚ፣ ለምክር ወይም ለጀማሪ የስራ ልምድ የተወለወለ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
 msgstr "አንድ-አምድ የሆነ፣ የታማኝ እና ኃላፊነት ያለው ለከፍተኛ ወይም ለድርጅታዊ ደረጃ ሚናዎች የሚስማማ።"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
@@ -3275,8 +3450,29 @@ msgid "Tags can be used to categorize your resume by keywords."
 msgstr "መለያዎች በአርእስት መሰረት የየታሪክዎን ማቅረቢያ ለመመደብ ሊውሉ ይችላሉ።"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "ይህንን የስራ ልምድ ማስረጃ ከምርት አስተዳዳሪ የስራ መግለጫ ጋር ያዋህዱ እና የመንገድ ካርታ ባለቤትነትን፣ የባለድርሻ አካላትን ግንኙነት እና ሊለኩ የሚችሉ የማስጀመሪያ ውጤቶችን ያጎሉ።"
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "ይህንን የስራ ልምድ ማስረጃ ከምርት አስተዳዳሪ የስራ መግለጫ ጋር ያዋህዱ እና የመንገድ ካርታ ባለቤትነትን፣ "
+"የባለድርሻ አካላትን ግንኙነት እና ሊለኩ የሚችሉ የማስጀመሪያ ውጤቶችን ያጎሉ።"
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,7 +3529,8 @@ msgid "The API key has been deleted successfully."
 msgstr "API ቁልፉ በተሳካ ሁኔታ ተሰርዟል።"
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
 msgstr "API ቁልፉ ከተሰረዘ በኋላ ለመረጃዎ መዳረስ አይችልም። ይህ ሥራ መቀለብ አይቻልም።"
 
 #. Empty-state message when no command palette results match the search query
@@ -3400,11 +3597,15 @@ msgid "This action cannot be undone. All your data will be permanently deleted."
 msgstr "ይህ ተግባር መቀለብ አይቻልም። ሁሉም መረጃዎ በእርስዎ ዘርፍ ይሰረዛል።"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "ይህ እርምጃ ሊቀለበስ አይችልም። የውይይት መልዕክቶች እና የተሰቀሉ አባሪዎች ይወገዳሉ። የስራ ሪሴም ረቂቅ በዳሽቦርድዎ ውስጥ እንዳለ ይቆያል እና ለብቻው ሊሰረዝ ይችላል።"
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "ይህ እርምጃ ሊቀለበስ አይችልም። የውይይት መልዕክቶች እና የተሰቀሉ አባሪዎች ይወገዳሉ። የስራ ሪሴም ረቂቅ "
+"በዳሽቦርድዎ ውስጥ እንዳለ ይቆያል እና ለብቻው ሊሰረዝ ይችላል።"
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
 msgstr "ይህ እርምጃ ሊቀለበስ አይችልም። መልዕክቶች እና የክር አባሪዎች ይወገዳሉ።"
 
 #: src/routes/agent/$threadId.tsx
@@ -3412,7 +3613,8 @@ msgid "This agent thread could not be opened."
 msgstr "ይህ የወኪል ክር ሊከፈት አልቻለም።"
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
 msgstr "ይህ ባህሪ የተፈተነ የAI አቅራቢ ያስፈልገዋል። እባክዎ በቅንብሮች ውስጥ አንድ ያክሉ።"
 
 #: src/dialogs/resume/index.tsx
@@ -3420,15 +3622,19 @@ msgid "This is a URL-friendly name for your resume."
 msgstr "ይህ ለየታሪክዎ ተመቻቹ የ URL ስም ነው።"
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "ይህ በ AI አቅራቢው ምላሽ ላይ በመመርኮዝ ጥቂት ደቂቃዎች ሊወስድ ይችላል። እባክዎ መስኮቱን አትዘጉ ወይም ገጹን አታሻሽሉ።"
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "ይህ በ AI አቅራቢው ምላሽ ላይ በመመርኮዝ ጥቂት ደቂቃዎች ሊወስድ ይችላል። እባክዎ መስኮቱን አትዘጉ ወይም "
+"ገጹን አታሻሽሉ።"
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "ይህ የየታሪክ ማቅረቢያ ተቆልፏል እና ማዘመን አይቻልም።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
 msgstr "ይህ ክፍል ለይዘት የተለየ የየታሪክዎ ማስታወሻ ነው። ያለበለዚያ ከማንኛውም ሰው ጋር አይካፈልም።"
 
 #: src/features/auth/pages/register.tsx
@@ -3444,15 +3650,19 @@ msgid "This thread is read-only"
 msgstr "ይህ ክር ተነባቢ-ብቻ ነው"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
 msgstr "ይህ ክር የሚነበበው የሥራ ሪሴም ወይም የAI አቅራቢ ስለማይገኝ ብቻ ነው።"
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "ይህ አዲስ API ቁልፍ የ Reactive Resume API ጋር እንዲገናኝ ያስችላል ማሽኖችም ከየታሪክ መረጃዎ ጋር እንዲያወያዩ ያደርጋል።"
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "ይህ አዲስ API ቁልፍ የ Reactive Resume API ጋር እንዲገናኝ ያስችላል ማሽኖችም ከየታሪክ መረጃዎ "
+"ጋር እንዲያወያዩ ያደርጋል።"
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
 msgstr "ብዙ ፓስኪዎች እንዲኖሩዎት ካሰቡ፣ ይህ በኋላ ለመለየት ይረዳዎታል።"
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
@@ -3478,7 +3688,8 @@ msgid "Threads"
 msgstr "ክር"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
 msgstr "የክህሎት ክፍሉን እንደ ቁልፍ ቃል ቆሻሻ ከማንበብ ይልቅ የታለመውን ሚና እንዲደግፍ አጥብቀው ይያዙት።"
 
 #: src/routes/_home/-sections/hero.tsx
@@ -3486,11 +3697,17 @@ msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "በ Reactive Resume የታሪክ ማቅረቢያ መገንባትን የሚያሳይ የጊዜ መጠን ማሳያ ቪዲዮ"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
 msgstr "ምክር፡ ለ API ቁልፍዎ በኋላ በቀላሉ እንዲለዩት ከተጠቃሚነቱ ጋር የተያያዘ ስም ይስጡት።"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
+
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
 msgstr "ምክር፡ የምትወዱትን ቦታ በመመለከት የየታሪክዎን ስም ማውጣት ትችላላችሁ።"
 
 #: src/dialogs/resume/sections/award.tsx
@@ -3501,7 +3718,8 @@ msgid "Title"
 msgstr "ርዕስ"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
 msgstr "መለያዎን ለመሰረዝ የማረጋገጫ ጽሑፍን ያስገቡ እና ከታች ያለውን አዝራር ይጫኑ።"
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
@@ -3540,44 +3758,63 @@ msgid "Turkish"
 msgstr "ቱርክኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "የየታሪክዎን የይህን ክፍል ህዝባዊ ማካፈልን አንቅ ማብራት የታይቶ እና የወረዱ ጊዜ ቁጥር እንዲከታተሉ ያስችላል። እርስዎ ብቻ የየታሪክዎን ስታቲስቲክስ ማየት ትችላላችሁ።"
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "የየታሪክዎን የይህን ክፍል ህዝባዊ ማካፈልን አንቅ ማብራት የታይቶ እና የወረዱ ጊዜ ቁጥር እንዲከታተሉ ያስችላል። "
+"እርስዎ ብቻ የየታሪክዎን ስታቲስቲክስ ማየት ትችላላችሁ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "ሁለት-አምድ የሆነ ከደፈጣማ ከመለያ ጎን አሞሌ እና ከችሎታ መደርደሪያዎች ጋር፤ ለፈጣሪ ወይም የቴክ ሚናዎች የሚያስመች ማዕድ።"
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "ሁለት-አምድ የሆነ ከደፈጣማ ከመለያ ጎን አሞሌ እና ከችሎታ መደርደሪያዎች ጋር፤ ለፈጣሪ ወይም የቴክ ሚናዎች "
+"የሚያስመች ማዕድ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "ሁለት-አምድ የሆነ ጨለማ ያለው የቱርኮይዝ ጎን አሞሌና የችሎታ መደርደሪያ፤ ለዲቨሎፐሮች፣ የውሂብ ሳይንቲስቶች ወይም ቴክኒካል PM ዘመናዊ ስሜት አለው።"
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "ሁለት-አምድ የሆነ ጨለማ ያለው የቱርኮይዝ ጎን አሞሌና የችሎታ መደርደሪያ፤ ለዲቨሎፐሮች፣ የውሂብ ሳይንቲስቶች "
+"ወይም ቴክኒካል PM ዘመናዊ ስሜት አለው።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
 msgstr "ሁለት-አምድ የሆነ ከግራ ጎን ያለው ያለቀለም ክልል፤ ቀላል እና ተደራሽ ለፈጣሪ፣ አርታኢ ወይም የጀማሪ ሚናዎች።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "ሁለት-አምድ የሆነ ተዝቅተው ቀለማት ያሉትን ጎን አሞሌ፤ የመሬት ቀለም እና ዝምታ ያለው፣ ለተስፋፋ ኢንዱስትሪዎች፣ የህክምና ወይም ለማህበራዊ ጉዳይ ዘርፎች ተገቢ።"
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "ሁለት-አምድ የሆነ ተዝቅተው ቀለማት ያሉትን ጎን አሞሌ፤ የመሬት ቀለም እና ዝምታ ያለው፣ ለተስፋፋ "
+"ኢንዱስትሪዎች፣ የህክምና ወይም ለማህበራዊ ጉዳይ ዘርፎች ተገቢ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "ሁለት-አምድ የሆነ ከለስላሳ ራስጌ ማስታወቂያ እና ከመነሻ ክብ ፎቶ ጋር፤ ለመምሪያ፣ HR ወይም ከደንበኛ ጋር የሚገናኙ ሚናዎች ተስማሚ።"
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "ሁለት-አምድ የሆነ ከለስላሳ ራስጌ ማስታወቂያ እና ከመነሻ ክብ ፎቶ ጋር፤ ለመምሪያ፣ HR ወይም ከደንበኛ ጋር "
+"የሚገናኙ ሚናዎች ተስማሚ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "ሁለት-አምድ የሆነ ከመጠነ-አሰማማ ቀለም እና ንፁህ ታይፖግራፊ ጋር፤ ለቢዝነስ ተንታኞች ወይም ለኦፕሬሽን ሚናዎች የተመመነ ምርጫ።"
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "ሁለት-አምድ የሆነ ከመጠነ-አሰማማ ቀለም እና ንፁህ ታይፖግራፊ ጋር፤ ለቢዝነስ ተንታኞች ወይም ለኦፕሬሽን ሚናዎች "
+"የተመመነ ምርጫ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "ሁለት-አምድ፣ ንፁህ እና ሙያዊ በጥሩ የክፍል መከፋፈሊያዎች ጋር፤ ለኮርፖሬት፣ ፋይናንስ ወይም ፋሸን ስራዎች ይስማማል።"
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "ሁለት-አምድ፣ ንፁህ እና ሙያዊ በጥሩ የክፍል መከፋፈሊያዎች ጋር፤ ለኮርፖሬት፣ ፋይናንስ ወይም ፋሸን ስራዎች "
+"ይስማማል።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "ሁለት-አምድ፣ ቀላል እና የጽሁፍ ብዛት ያለው ያልተስናበተ ንዴት ያለው፤ ለባህላዊ ኢንዱስትሪዎች ወይም ለ ATS ብዛት ያሉ ማመልከቻዎች ተስማሚ።"
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "ሁለት-አምድ፣ ቀላል እና የጽሁፍ ብዛት ያለው ያልተስናበተ ንዴት ያለው፤ ለባህላዊ ኢንዱስትሪዎች ወይም ለ ATS "
+"ብዛት ያሉ ማመልከቻዎች ተስማሚ።"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "ሁለት-አምድ፣ ቀላል እና የጽሁፍ ብዛት ያለው ከቀለል ግራጫ ጎን አሞሌና ቀላል አዶዎች ጋር፤ ለህግ፣ ፋይናንስ ወይም ለአስኪያጅ ሚናዎች ሙያዊ እና ዝቅተኛ።"
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "ሁለት-አምድ፣ ቀላል እና የጽሁፍ ብዛት ያለው ከቀለል ግራጫ ጎን አሞሌና ቀላል አዶዎች ጋር፤ ለህግ፣ ፋይናንስ "
+"ወይም ለአስኪያጅ ሚናዎች ሙያዊ እና ዝቅተኛ።"
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3886,10 @@ msgstr "ስም የሌለው ፓስኪ"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "ያልተፈተነ"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,7 +3972,8 @@ msgid "Update Password"
 msgstr "የይለፍ ቃል አዘምን"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
 msgstr "የፕሮጀክት ነጥቦችን በማዘመን የአመራር ገደቦችን፣ ልዩነቶችን እና ሊለኩ የሚችሉ ውጤቶችን ያሳያሉ።"
 
 #: src/dialogs/resume/index.tsx
@@ -3896,15 +4138,26 @@ msgid "X (Twitter)"
 msgstr "ኤክስ (ትዊተር)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "አዎ፣ Reactive Resume በብዙ ቋንቋዎች ላይ ይገኛል። የምትመርጡትን ቋንቋ በቅንብሮች ገጽ ውስጥ ወይም በላይኛው ቀኝ ጠርዝ ያለውን የቋንቋ መቀየሪያ በመጠቀም መምረጥ ትችላላችሁ። ቋንቋዎን ካላያችሁ፣ ወይም ቀረውን ትርጉም ለማሻሻል ከፈለጉ፣ በ<0> Crowdin ላይ ትርጉሞችን በማሻሻል መዋኛ ለመያዝ ትችላላችሁ<1> (በአዲስ ታብ ይከፈታል)</1></0>።"
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "አዎ፣ Reactive Resume በብዙ ቋንቋዎች ላይ ይገኛል። የምትመርጡትን ቋንቋ በቅንብሮች ገጽ ውስጥ ወይም "
+"በላይኛው ቀኝ ጠርዝ ያለውን የቋንቋ መቀየሪያ በመጠቀም መምረጥ ትችላላችሁ። ቋንቋዎን ካላያችሁ፣ ወይም ቀረውን "
+"ትርጉም ለማሻሻል ከፈለጉ፣ በ<0> Crowdin ላይ ትርጉሞችን በማሻሻል መዋኛ ለመያዝ ትችላላችሁ<1> (በአዲስ "
+"ታብ ይከፈታል)</1></0>።"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "አዎ! Reactive Resume ፍጹም ነፃ ለመጠቀም ይችላሉ፣ የተደበቁ ወጪዎች፣ የፕሪሚየም ደረጃዎች ወይም ክፍያ መመዝገብ የለም። ክፍት ምንጭ ነው እና ሁልጊዜም ነፃ ይቆያል።"
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "አዎ! Reactive Resume ፍጹም ነፃ ለመጠቀም ይችላሉ፣ የተደበቁ ወጪዎች፣ የፕሪሚየም ደረጃዎች ወይም ክፍያ "
+"መመዝገብ የለም። ክፍት ምንጭ ነው እና ሁልጊዜም ነፃ ይቆያል።"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
 msgstr "በ Docker ምስል በመጠቀም በራስዎ ሰርቨሮች ላይ ማስጀመር አማራጭ ያላችሁ ነው።"
 
 #: src/features/auth/pages/login.tsx
@@ -3912,8 +4165,11 @@ msgid "You can also use your username to login."
 msgstr "በመግባትም ተጠቃሚ ስምዎን መጠቀም ትችላላችሁ።"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "የየታሪክዎን በተለየ የህዝብ አገናኝ ይካፈሉት፣ በይለፍ ቃል ይከላከሉት፣ ወይም በቀጥታ ለመካፈል እንደ PDF ያውርዱት። ምርጫው የእርስዎ ነው!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "የየታሪክዎን በተለየ የህዝብ አገናኝ ይካፈሉት፣ በይለፍ ቃል ይከላከሉት፣ ወይም በቀጥታ ለመካፈል እንደ PDF "
+"ያውርዱት። ምርጫው የእርስዎ ነው!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3941,15 +4197,19 @@ msgid "Your data is secure, and never shared or sold to anyone."
 msgstr "መረጃዎ ደህና ይጠበቃል፣ ለማንም አይጋለጥም እና አይሸጥም።"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "መረጃዎ በደህና ይከማቻል እና ከሶስተኛ ወገኖች ጋር አይተካፈልም። ደግሞም በራስዎ ሰርቨር ላይ Reactive Resumeን በመጫን በመረጃዎ ላይ ሙሉ ቁጥጥር ማግኘት ትችላላችሁ።"
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "መረጃዎ በደህና ይከማቻል እና ከሶስተኛ ወገኖች ጋር አይተካፈልም። ደግሞም በራስዎ ሰርቨር ላይ Reactive "
+"Resumeን በመጫን በመረጃዎ ላይ ሙሉ ቁጥጥር ማግኘት ትችላላችሁ።"
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "የቅርብ ጊዜ ለውጦችዎ ሊቀመጡ አልቻሉም።"
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
 msgstr "የይለፍ ቃልዎ በተሳካ ሁኔታ ዳግም ተጀምሯል። አሁን በአዲሱ የይለፍ ቃል መግባት ትችላላችሁ።"
 
 #: src/dialogs/auth/change-password.tsx
@@ -3983,12 +4243,19 @@ msgid "Your resume has been updated successfully."
 msgstr "የየታሪክዎ ማቅረቢያ በተሳካ ሁኔታ ታዘመነ።"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "የየታሪክዎ የህዝብ አገናኝ አሁን በይለፍ ቃል የተጠበቀ ነው። የይለፍ ቃሉን ለምታስተማሩት ታማኝ ሰዎች ብቻ ያካፍሉት።"
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "የየታሪክዎ የህዝብ አገናኝ አሁን በይለፍ ቃል የተጠበቀ ነው። የይለፍ ቃሉን ለምታስተማሩት ታማኝ ሰዎች ብቻ "
+"ያካፍሉት።"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
 msgstr "ድጋፍዎ ፕሮጀክቱ አሁንም ሆነ በወደፊትም ለሁሉም ነፃ እና የሚደረስ እንዲቆይ ያረጋግጣል።"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4272,3 @@ msgstr "አጉር"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "ዙሉ"
-

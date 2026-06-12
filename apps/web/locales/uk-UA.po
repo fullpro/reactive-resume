@@ -41,30 +41,42 @@ msgstr "(відкриється у новій вкладці)"
 #. placeholder {0}: section.items.length
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
 msgid "{0, plural, one {# item} other {# items}}"
-msgstr "{0, plural, one {# елемент} few {# елементи} many {# елементів} other {# елементів}}"
+msgstr "{0, plural, one {# елемент} few {# елементи} many {# елементів} other "
+"{# елементів}}"
 
 #. placeholder {0}: item.roles.length
 #: src/routes/builder/$resumeId/-sidebar/left/sections/experience.tsx
 msgid "{0, plural, one {# role} other {# roles}}"
-msgstr "{0, plural, one {# посада} few {# посади} many {# посад} other {# посади}}"
+msgstr "{0, plural, one {# посада} few {# посади} many {# посад} other {# "
+"посади}}"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "{column, plural, one {# Column} other {# Columns}}"
-msgstr "{column, plural, one {# Стовпчик} few {# Стовпці} many {# Стовпців} other {# Стовпців}}"
+msgstr "{column, plural, one {# Стовпчик} few {# Стовпці} many {# Стовпців} "
+"other {# Стовпців}}"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>Нарешті,</0><1>безкоштовний конструктор резюме з відкритим кодом</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Запитання</0><1>і</1><2>Відповіді</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Дякую що скористались Reactive Resume! Цей додаток створено з любовʼю у мій вільний час з прекрасною підтримкою від open-source волонтерів з усього світу.</0><1>Якщо Reactive Resume був вам корисним, і ви хотіли б зберегти його безкоштовним та вільним для користування, то ваша пожертва дуже допоможе. Кожен внесок неоціненний!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Дякую що скористались Reactive Resume! Цей додаток створено з "
+"любовʼю у мій вільний час з прекрасною підтримкою від open-source "
+"волонтерів з усього світу.</0><1>Якщо Reactive Resume був вам корисним, "
+"і ви хотіли б зберегти його безкоштовним та вільним для користування, "
+"то ваша пожертва дуже допоможе. Кожен внесок неоціненний!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +99,17 @@ msgid "6 months"
 msgstr "6 місяців"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Посилання з підтвердженням було надіслане на вашу поточну електронну адресу. Будь ласка, перевірте свою поштову скриньку для підтвердження змін."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Посилання з підтвердженням було надіслане на вашу поточну електронну "
+"адресу. Будь ласка, перевірте свою поштову скриньку для підтвердження "
+"змін."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Безкоштовний конструктор резюме з відкритим вихідним кодом, що спрощує створення, оновлення, і поширення вашого резюме."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "Безкоштовний конструктор резюме з відкритим вихідним кодом, що спрощує "
+"створення, оновлення, і поширення вашого резюме."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +117,21 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "Посилання на ваше резюме скопійоване до буфера обміну."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Роками люди ділились своїм досвідом використання Reactive Resume і як їм це допомогло, і я ніколи не стомлююсь їх читати. Якщо у вас є історія на \"поділитись\", то звʼяжіться зі мною через цей емейл <0>{email}</0>."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Роками люди ділились своїм досвідом використання Reactive Resume і як "
+"їм це допомогло, і я ніколи не стомлююсь їх читати. Якщо у вас є "
+"історія на \"поділитись\", то звʼяжіться зі мною через цей емейл "
+"<0>{email}</0>."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Нове посилання з підтвердженням було надіслане на вашу електронну адресу. Будь ласка, перевірте свою скриньку для підтвердження вашого акаунту."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Нове посилання з підтвердженням було надіслане на вашу електронну "
+"адресу. Будь ласка, перевірте свою скриньку для підтвердження вашого "
+"акаунту."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,8 +142,10 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Звісно! Ви можете експортувати своє резюме як PDF одним кліком. Експортований PDF ідеально відтворює ваше форматування і стилі."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Звісно! Ви можете експортувати своє резюме як PDF одним кліком. "
+"Експортований PDF ідеально відтворює ваше форматування і стилі."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
@@ -238,8 +266,10 @@ msgid "Add Row Before"
 msgstr "Додати Рядок Згори"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Відкоригуйте резюме для ролі, яка в першу чергу орієнтована на віддалену роботу та цінує асинхронне спілкування та відповідальність."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Відкоригуйте резюме для ролі, яка в першу чергу орієнтована на "
+"віддалену роботу та цінує асинхронне спілкування та відповідальність."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,29 +283,31 @@ msgstr "Агент"
 msgid "Agent ready"
 msgstr "Агент готовий"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Агенти"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "ШІ"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Налаштування агента штучного інтелекту зараз недоступне. Спробуйте ще раз за мить."
+msgstr "Налаштування агента штучного інтелекту зараз недоступне. Спробуйте ще "
+"раз за мить."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Налаштування агента штучного інтелекту недоступне, доки не буде налаштовано REDIS_URL та ENCRYPTION_SECRET."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "Налаштування агента штучного інтелекту недоступне, доки не буде "
+"налаштовано REDIS_URL та ENCRYPTION_SECRET."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Керування постачальниками штучного інтелекту недоступне, доки не буде налаштовано REDIS_URL та ENCRYPTION_SECRET."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "Керування постачальниками штучного інтелекту недоступне, доки не буде "
+"налаштовано REDIS_URL та ENCRYPTION_SECRET."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
-msgstr "Керування постачальниками штучного інтелекту недоступне. Спробуйте ще раз."
+msgstr "Керування постачальниками штучного інтелекту недоступне. Спробуйте ще "
+"раз."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider saved. Test it before use."
@@ -287,7 +319,16 @@ msgstr "Постачальники штучного інтелекту"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "Постачальники штучного інтелекту вимагають налаштування REDIS_URL та ENCRYPTION_SECRET."
+msgstr "Постачальники штучного інтелекту вимагають налаштування REDIS_URL та "
+"ENCRYPTION_SECRET."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +356,10 @@ msgstr "Виникла помилка під час завантаження с�
 msgid "An unknown error occurred while importing your resume."
 msgstr "Під час імпорту вашого резюме сталась невідома помилка."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "Проаналізуйте резюме"
@@ -332,12 +377,16 @@ msgid "Anthropic Claude"
 msgstr "Антропік Клод"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Кожен, хто відкриває резюме через публічне посилання повинен ввести цей пароль для доступу."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Кожен, хто відкриває резюме через публічне посилання повинен ввести цей "
+"пароль для доступу."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Кожен, хто має публічне посилання зможе переглянути і завантажити ваше резюме без пароля."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Кожен, хто має публічне посилання зможе переглянути і завантажити ваше "
+"резюме без пароля."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
@@ -359,7 +408,8 @@ msgstr "API Ключі"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "Ключі API шифруються на сервері та більше ніколи не відображаються після збереження."
+msgstr "Ключі API шифруються на сервері та більше ніколи не відображаються "
+"після збереження."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -457,8 +507,10 @@ msgid "Authentication"
 msgstr "Автентифікація"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
-msgstr "Доступно багатьма мовами. Якщо ви хочете долучитись, загляньте на Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
+msgstr "Доступно багатьма мовами. Якщо ви хочете долучитись, загляньте на "
+"Crowdin."
 
 #: src/dialogs/resume/sections/award.tsx
 msgctxt "(noun) person, organization, or entity that gives an award"
@@ -542,6 +594,14 @@ msgstr "Болгарська"
 msgid "Bullet List"
 msgstr "Маркірований список"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +649,8 @@ msgstr "Скасувати"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Неможливо відновити; резюме змінилося з моменту застосування цієї редагування."
+msgstr "Неможливо відновити; резюме змінилося з моменту застосування цієї "
+"редагування."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -664,8 +725,10 @@ msgid "Choose a resume"
 msgstr "Виберіть резюме"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Виберіть існуючу розмову на бічній панелі або розпочніть нову тему, орієнтовану на чернетку."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Виберіть існуючу розмову на бічній панелі або розпочніть нову тему, "
+"орієнтовану на чернетку."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +777,10 @@ msgid "Company"
 msgstr "Компанія"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Порівняйте це резюме з URL-адресою цієї вакансії та оновіть ключові слова, зберігаючи лаконічність та переконливість висловлювання."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Порівняйте це резюме з URL-адресою цієї вакансії та оновіть ключові "
+"слова, зберігаючи лаконічність та переконливість висловлювання."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +819,18 @@ msgid "Continue where you left off"
 msgstr "Продовжити там, де зупинилися"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Продовжіть там, де зупинилися, імпортувавши вже наявне резюме, створене у Reactive Resume або в іншому конструкторі резюме. Підтримуються формати PDF, Microsoft Word, а також файли JSON із Reactive Resume."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Продовжіть там, де зупинилися, імпортувавши вже наявне резюме, створене "
+"у Reactive Resume або в іншому конструкторі резюме. Підтримуються "
+"формати PDF, Microsoft Word, а також файли JSON із Reactive Resume."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Внески фінансують виправлення помилок, оновлення безпеки та постійне вдосконалення для безперебійної роботи додатку."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Внески фінансують виправлення помилок, оновлення безпеки та постійне "
+"вдосконалення для безперебійної роботи додатку."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -788,8 +859,10 @@ msgid "Copy JSON"
 msgstr "Копіювати JSON"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Скопіюйте цей секретний ключ та використовуйте його у своїх додатках для доступу до своїх даних."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Скопіюйте цей секретний ключ та використовуйте його у своїх додатках "
+"для доступу до своїх даних."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1010,10 @@ msgstr "Створіть його зараз"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Створити резюме з опціями"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1216,25 @@ msgid "Download"
 msgstr "Завантажити"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Завантажте копію свого резюме у форматі Word. Використовуйте цей файл для подальшого налаштування вашого резюме в Microsoft Word або Google Docs."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Завантажте копію свого резюме у форматі Word. Використовуйте цей файл "
+"для подальшого налаштування вашого резюме в Microsoft Word або Google "
+"Docs."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Завантажте копію свого резюме у форматі JSON. Використовуйте цей файл для резервного копіювання або імпорту свого резюме в інші застосунки, зокрема до AI-асистентів."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Завантажте копію свого резюме у форматі JSON. Використовуйте цей файл "
+"для резервного копіювання або імпорту свого резюме в інші застосунки, "
+"зокрема до AI-асистентів."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Завантажте копію свого резюме у форматі PDF. Використовуйте цей файл для друку або для легкого поширення резюме рекрутерам."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Завантажте копію свого резюме у форматі PDF. Використовуйте цей файл "
+"для друку або для легкого поширення резюме рекрутерам."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1274,7 +1360,8 @@ msgid "English (United Kingdom)"
 msgstr "Англійська (Велика Британія)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "Підвищте безпеку свого профілю додатковими рівнями захисту."
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1298,20 +1385,32 @@ msgid "Enter your current password and a new password to update your account."
 msgstr "Введіть свій поточний пароль і новий пароль для оновлення профілю."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Введіть пароль для підтвердження налаштування двофакторної автентифікації. Після увімкнення потрібно буде щоразу вводити код з програми-автентифікатора для входу."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Введіть пароль для підтвердження налаштування двофакторної "
+"автентифікації. Після увімкнення потрібно буде щоразу вводити код з "
+"програми-автентифікатора для входу."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Введіть свій пароль для вимикання двофакторної автентифікації. Ваш профіль буде менш захищений без увімкненого 2FA."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Введіть свій пароль для вимикання двофакторної автентифікації. Ваш "
+"профіль буде менш захищений без увімкненого 2FA."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Кожен внесок, великий чи малий, має величезне значення для проєкту.<0/>Дякуємо за вашу підтримку!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Кожен внесок, великий чи малий, має величезне значення для "
+"проєкту.<0/>Дякуємо за вашу підтримку!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Все необхідне для створення, налаштування та поширення професійних резюме. Створено з урахуванням приватності, на основі відкритих вихідних кодів і назавжди безкоштовно."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Все необхідне для створення, налаштування та поширення професійних "
+"резюме. Створено з урахуванням приватності, на основі відкритих "
+"вихідних кодів і назавжди безкоштовно."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1432,20 @@ msgid "Expires on {0}"
 msgstr "Закінчується {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Ознайомтеся з нашим різноманітним вибором шаблонів, кожен з яких створений для різних стилів, професій і особистостей. Reactive Resume наразі пропонує 12 шаблонів, і кількість буде зростати."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Ознайомтеся з нашим різноманітним вибором шаблонів, кожен з яких "
+"створений для різних стилів, професій і особистостей. Reactive Resume "
+"наразі пропонує 12 шаблонів, і кількість буде зростати."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Ознайомтеся з документацією API, щоб дізнатися як інтегрувати Reactive Resume з вашими застосунками. Тут ви знайдете детальні кінцеві точки, приклади запитів і методи автентифікації."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Ознайомтеся з документацією API, щоб дізнатися як інтегрувати Reactive "
+"Resume з вашими застосунками. Тут ви знайдете детальні кінцеві точки, "
+"приклади запитів і методи автентифікації."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1453,12 @@ msgstr "Експорт"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Експортуйте своє резюме у PDF миттєво, без жодного очікування чи затримок."
+msgstr "Експортуйте своє резюме у PDF миттєво, без жодного очікування чи "
+"затримок."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1423,12 +1535,14 @@ msgstr "Не вдалося перейменувати пароль. Спроб�
 #. Fallback toast when requesting email change confirmation fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to request email change. Please try again."
-msgstr "Не вдалося надіслати запит на зміну адреси електронної пошти. Спробуйте ще раз."
+msgstr "Не вдалося надіслати запит на зміну адреси електронної пошти. Спробуйте "
+"ще раз."
 
 #. Fallback toast when resending account verification email fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to resend verification email. Please try again."
-msgstr "Не вдалося повторно надіслати лист з підтвердженням. Будь ласка, спробуйте ще раз."
+msgstr "Не вдалося повторно надіслати лист з підтвердженням. Будь ласка, "
+"спробуйте ще раз."
 
 #. Fallback toast when resetting password fails and no backend message is available
 #: src/features/auth/pages/reset-password.tsx
@@ -1442,7 +1556,8 @@ msgstr "Не вдалося зберегти постачальника ШІ."
 #. Fallback toast when requesting password reset email fails without backend message
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Failed to send password reset email. Please try again."
-msgstr "Не вдалося надіслати лист зі зміною пароля. Будь ласка, спробуйте ще раз."
+msgstr "Не вдалося надіслати лист зі зміною пароля. Будь ласка, спробуйте ще "
+"раз."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to setup two-factor authentication."
@@ -1520,8 +1635,10 @@ msgid "Filter by"
 msgstr "Фільтрувати за"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Знайдіть слабкі пункти та перепишіть їх, додавши сильніші результати, цифри, обсяг та чіткіші дієслова."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Знайдіть слабкі пункти та перепишіть їх, додавши сильніші результати, "
+"цифри, обсяг та чіткіші дієслова."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1673,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "Для безпечної та зосередженої роботи."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "Наприклад, тут можна зазначити інформацію про те, в які компанії ви надсилали це резюме, або посилання на описи вакансій."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "Наприклад, тут можна зазначити інформацію про те, в які компанії ви "
+"надсилали це резюме, або посилання на описи вакансій."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1731,19 @@ msgid "German"
 msgstr "Німецька"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Отримайте відгук на своє резюме із загальною оцінкою, сильними сторонами та дієвими пропозиціями."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Отримайте відгук на своє резюме із загальною оцінкою, сильними "
+"сторонами та дієвими пропозиціями."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Отримайте поглиблений аналіз вашого резюме за допомогою штучного інтелекту із загальною оцінкою, ключовими сильними сторонами та практичними порадами. Щоб активувати цю функцію, оновіть налаштування ШІ."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Отримайте поглиблений аналіз вашого резюме за допомогою штучного "
+"інтелекту із загальною оцінкою, ключовими сильними сторонами та "
+"практичними порадами. Щоб активувати цю функцію, оновіть налаштування "
+"ШІ."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1845,25 @@ msgid "Hebrew"
 msgstr "Іврит"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Допоможіть мені залучити досвідчених учасників, зменшуючи навантаження на одного мейнтейнера та прискорюючи розвиток."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Допоможіть мені залучити досвідчених учасників, зменшуючи навантаження "
+"на одного мейнтейнера та прискорюючи розвиток."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Допоможіть перекласти застосунок на вашу мову"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Ось добірка шаблонів резюме для різних професій та особистостей. Незалежно від того, віддаєте перевагу сучасному чи класичному стилю, яскравому чи лаконічному оформленню — знайдеться дизайн спеціально для вас. Ознайомтеся з варіантами нижче та оберіть шаблон, що відповідає вашому стилю."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Ось добірка шаблонів резюме для різних професій та особистостей. "
+"Незалежно від того, віддаєте перевагу сучасному чи класичному стилю, "
+"яскравому чи лаконічному оформленню — знайдеться дизайн спеціально для "
+"вас. Ознайомтеся з варіантами нижче та оберіть шаблон, що відповідає "
+"вашому стилю."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1958,10 @@ msgid "Icon"
 msgstr "Іконка"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Визначте прогалини в системі відстеження кандидатів та застосовуйте лише покращення ключових слів з високою достовірністю."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Визначте прогалини в системі відстеження кандидатів та застосовуйте "
+"лише покращення ключових слів з високою достовірністю."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1980,10 @@ msgstr "Імпортуємо ваше резюме..."
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "Імпорт…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2048,10 @@ msgstr "Курсив"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Японська"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,8 +2300,10 @@ msgid "Main navigation"
 msgstr "Головна навігація"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Зробіть розділ про досвід більш орієнтованим на результат та видаліть розпливчасті обов'язки."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Зробіть розділ про досвід більш орієнтованим на результат та видаліть "
+"розпливчасті обов'язки."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2325,10 @@ msgstr "Відступ (горизонтальний)"
 msgid "Margin (Vertical)"
 msgstr "Відступ (вертикальний)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2338,10 @@ msgstr "Середній"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2386,10 @@ msgid "Network"
 msgstr "Мережа"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "Нові функції постійно додаються та вдосконалюються, тож регулярно перевіряйте оновлення."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "Нові функції постійно додаються та вдосконалюються, тож регулярно "
+"перевіряйте оновлення."
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2421,10 @@ msgstr "Без реклами, без відстеження"
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "Від постачальника ШІ не було отримано жодних даних."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2516,14 @@ msgid "opens in new tab"
 msgstr "відкриється у новій вкладці"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "За бажанням встановіть пароль, щоб лише користувачі з паролем могли переглядати ваше резюме через посилання."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "За бажанням встановіть пароль, щоб лише користувачі з паролем могли "
+"переглядати ваше резюме через посилання."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "або"
 
@@ -2443,6 +2607,10 @@ msgstr "Захист паролем вимкнено."
 msgid "Password protection has been enabled."
 msgstr "Захист паролем увімкнено."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Застосовано патч"
@@ -2484,8 +2652,10 @@ msgid "Persian"
 msgstr "Перська"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Персоналізуйте своє резюме, обираючи будь-які кольори, шрифти чи дизайни, і зробіть його унікальним."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Персоналізуйте своє резюме, обираючи будь-які кольори, шрифти чи "
+"дизайни, і зробіть його унікальним."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2671,10 @@ msgid "Please enter a new password for your account"
 msgstr "Будь ласка, введіть новий пароль для свого облікового запису"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Будь ласка, введіть пароль, яким з вами поділився власник резюме, щоб продовжити."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Будь ласка, введіть пароль, яким з вами поділився власник резюме, щоб "
+"продовжити."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2724,20 @@ msgid "Preferences"
 msgstr "Налаштування"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Підготувати консервативний патч, який покращить ясність, не змінюючи опис моєї кар'єри."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Підготувати консервативний патч, який покращить ясність, не змінюючи "
+"опис моєї кар'єри."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Пресети"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Натисніть <0>{RETURN_KEY}</0> або <1>{COMMA_KEY}</1>, щоб додати або зберегти поточне ключове слово."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Натисніть <0>{RETURN_KEY}</0> або <1>{COMMA_KEY}</1>, щоб додати або "
+"зберегти поточне ключове слово."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2779,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "Захистіть своє резюме від несанкціонованого доступу за допомогою пароля"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Захистіть своє резюме паролем, і тільки люди з паролем зможуть його переглядати."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Захистіть своє резюме паролем, і тільки люди з паролем зможуть його "
+"переглядати."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2802,10 @@ msgstr "Публікації"
 msgid "Publisher"
 msgstr "Видавець"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume – перейти на головну сторінку"
@@ -2634,24 +2816,46 @@ msgid "Reactive Resume (JSON)"
 msgstr "Реактивне резюме (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume продовжує зростати завдяки своїй яскравій спільноті. Цей проєкт завдячує своїм розвитком численним особам, які присвятили свій час і навички на його покращення. Ми відзначаємо розробників, які вдосконалили його функції на GitHub, лінгвістів, чиї переклади на Crowdin зробили його доступнішим для ширшої аудиторії, а також людей, які пожертвували на підтримку його подальшого розвитку."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume продовжує зростати завдяки своїй яскравій спільноті. "
+"Цей проєкт завдячує своїм розвитком численним особам, які присвятили "
+"свій час і навички на його покращення. Ми відзначаємо розробників, які "
+"вдосконалили його функції на GitHub, лінгвістів, чиї переклади на "
+"Crowdin зробили його доступнішим для ширшої аудиторії, а також людей, "
+"які пожертвували на підтримку його подальшого розвитку."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume — це безкоштовний проєкт з відкритим вихідним кодом, створений з любов’ю та підтримується мною і спільнотою учасників. Ваші пожертви допомагають підтримувати роботу проєкту й розвиток коду."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume — це безкоштовний проєкт з відкритим вихідним кодом, "
+"створений з любов’ю та підтримується мною і спільнотою учасників. Ваші "
+"пожертви допомагають підтримувати роботу проєкту й розвиток коду."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume — це безкоштовний та відкритий конструктор резюме, що спрощує процес створення, оновлення й поширення вашого резюме."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume — це безкоштовний та відкритий конструктор резюме, що "
+"спрощує процес створення, оновлення й поширення вашого резюме."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Reactive Resume — безкоштовний ресурс з відкритим вихідним кодом. Якщо він вам допоміг, будь ласка, подумайте про пожертвування."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Reactive Resume — безкоштовний ресурс з відкритим вихідним кодом. Якщо "
+"він вам допоміг, будь ласка, подумайте про пожертвування."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume є open-source, орієнтована на приватність і повністю безкоштовна. На відміну від інших редакторів резюме, вона не показує рекламу, не відстежує ваші дані і не обмежує функції за оплатою."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume є open-source, орієнтована на приватність і повністю "
+"безкоштовна. На відміну від інших редакторів резюме, вона не показує "
+"рекламу, не відстежує ваші дані і не обмежує функції за оплатою."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2969,10 @@ msgid "Restore"
 msgstr "Відновити"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Відновити резюме до стану до цього патчу? Це призведе до скасування цього патчу та будь-яких патчів, застосованих після нього."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Відновити резюме до стану до цього патчу? Це призведе до скасування "
+"цього патчу та будь-яких патчів, застосованих після нього."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +3003,22 @@ msgid "Retry"
 msgstr "Повторити спробу"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Перегляньте резюме на відповідність опису вакансії та поставте мені запитання, перш ніж вносити зміни до невизначених розділів."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Перегляньте резюме на відповідність опису вакансії та поставте мені "
+"запитання, перш ніж вносити зміни до невизначених розділів."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Переробіть резюме, щоб воно було орієнтоване на посаду старшого інженера-менеджера, але не звучало шаблонно."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Переробіть резюме, щоб воно було орієнтоване на посаду старшого "
+"інженера-менеджера, але не звучало шаблонно."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Перепишіть це резюме для переходу від засновника стартапу до керівника продукту з чітким впливом на бізнес."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Перепишіть це резюме для переходу від засновника стартапу до керівника "
+"продукту з чітким впливом на бізнес."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3045,10 @@ msgid "rules"
 msgstr "правила"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Проведіть перший аналіз, щоб отримати оціночну таблицю, сильні сторони та пріоритетні пропозиції."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Проведіть перший аналіз, щоб отримати оціночну таблицю, сильні сторони "
+"та пріоритетні пропозиції."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3084,10 @@ msgid "Save Provider"
 msgstr "Зберегти постачальника"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Відскануйте QR-код нижче за допомогою вибраного додатку автентифікації. Ви також можете скопіювати секрет нижче й вставити його у свій додаток."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Відскануйте QR-код нижче за допомогою вибраного додатку автентифікації. "
+"Ви також можете скопіювати секрет нижче й вставити його у свій додаток."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3130,7 @@ msgid "Section Type"
 msgstr "Тип секції"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Виберіть резюме"
 
@@ -2983,7 +3200,8 @@ msgstr "Ширина тіні"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Share your resume with a public URL, and let others view it."
-msgstr "Поширте своє резюме за публічним посиланням, і дозвольте іншим переглядати його."
+msgstr "Поширте своє резюме за публічним посиланням, і дозвольте іншим "
+"переглядати його."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Shareable Links"
@@ -3078,27 +3296,42 @@ msgid "Signing up..."
 msgstr "Реєстрація..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Одна колонка з акцентним малиновим лівим бордюром; компактно та ефективно для молодших спеціалістів або стажувань."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Одна колонка з акцентним малиновим лівим бордюром; компактно та "
+"ефективно для молодших спеціалістів або стажувань."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Одна колонка з мінімалістичним верхнім заголовком і великим вільним простором; чистий сучасний вигляд для дизайнерів чи контент-креаторів."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Одна колонка з мінімалістичним верхнім заголовком і великим вільним "
+"простором; чистий сучасний вигляд для дизайнерів чи контент-креаторів."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Одна колонка з бічною панеллю та чіткою сіткою; універсально для будь-якої професійної чи технічної ролі."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Одна колонка з бічною панеллю та чіткою сіткою; універсально для "
+"будь-якої професійної чи технічної ролі."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Одноколонковий з вбудованим триколонковим заголовком (посада - організація - період); компактний і зручний для ATS, добре підходить для азіатських конвенцій резюме (CN/JP/KR)."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Одноколонковий з вбудованим триколонковим заголовком (посада - "
+"організація - період); компактний і зручний для ATS, добре підходить "
+"для азіатських конвенцій резюме (CN/JP/KR)."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Одноколонцевий формат із заголовками розділів великими літерами та верхньою лінією основного кольору на кожній сторінці; ідеально підходить для резюме керівників, консалтингових компаній або стартапів."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Одноколонцевий формат із заголовками розділів великими літерами та "
+"верхньою лінією основного кольору на кожній сторінці; ідеально "
+"підходить для резюме керівників, консалтингових компаній або стартапів."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
 msgstr "Одна колонка; акуратно й серйозно для старших або корпоративних посад."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
@@ -3178,7 +3411,8 @@ msgstr "Поставте нам зірку на GitHub (відкриється �
 #. placeholder {0}: starCount.toLocaleString()
 #: src/components/input/github-stars-button.tsx
 msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Поставте нам зірку на GitHub, наразі {0} зірок (відкриється у новій вкладці)"
+msgstr "Поставте нам зірку на GitHub, наразі {0} зірок (відкриється у новій "
+"вкладці)"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Start a new thread"
@@ -3272,11 +3506,35 @@ msgstr "Теги"
 
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
-msgstr "Теги можна використовувати для категоризації резюме за ключовими словами."
+msgstr "Теги можна використовувати для категоризації резюме за ключовими "
+"словами."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Адаптуйте це резюме відповідно до посадової інструкції менеджера продукту та зробіть акцент на відповідальності за розробку дорожньої карти, комунікації з зацікавленими сторонами та вимірюваних результатах запуску."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Адаптуйте це резюме відповідно до посадової інструкції менеджера "
+"продукту та зробіть акцент на відповідальності за розробку дорожньої "
+"карти, комунікації з зацікавленими сторонами та вимірюваних результатах "
+"запуску."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,8 +3591,10 @@ msgid "The API key has been deleted successfully."
 msgstr "API-ключ було успішно видалено."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "Після видалення API-ключ більше не зможе отримувати доступ до ваших даних. Цю дію неможливо скасувати."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "Після видалення API-ключ більше не зможе отримувати доступ до ваших "
+"даних. Цю дію неможливо скасувати."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3360,7 +3620,8 @@ msgstr "Вказана вами URL-адреса недійсна."
 
 #: src/routes/agent/$threadId.tsx
 msgid "The working resume was deleted. This thread is read-only."
-msgstr "Робоче резюме видалено. Цей потік обговорень доступний лише для читання."
+msgstr "Робоче резюме видалено. Цей потік обговорень доступний лише для "
+"читання."
 
 #. Menu item that opens appearance theme selection submenu
 #: src/features/command-palette/pages/preferences/theme.tsx
@@ -3400,36 +3661,49 @@ msgid "This action cannot be undone. All your data will be permanently deleted."
 msgstr "Цю дію неможливо скасувати. Усі ваші дані буде остаточно видалено."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Цю дію не можна скасувати. Повідомлення з розмов і завантажені вкладення будуть видалені. Робочий чернетка резюме залишається на вашій інформаційній панелі та може бути видалена окремо."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Цю дію не можна скасувати. Повідомлення з розмов і завантажені "
+"вкладення будуть видалені. Робочий чернетка резюме залишається на вашій "
+"інформаційній панелі та може бути видалена окремо."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Цю дію не можна скасувати. Повідомлення та вкладення до ланцюжків повідомлень будуть видалені."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Цю дію не можна скасувати. Повідомлення та вкладення до ланцюжків "
+"повідомлень будуть видалені."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Не вдалося відкрити цей потік агента."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Для цієї функції потрібен перевірений постачальник штучного інтелекту. Будь ласка, додайте його в налаштуваннях."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Для цієї функції потрібен перевірений постачальник штучного інтелекту. "
+"Будь ласка, додайте його в налаштуваннях."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Це ім'я вашого резюме, пристосоване для використання у URL."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Це може зайняти кілька хвилин, залежно від відповіді AI-провайдера. Будь ласка, не закривайте вікно і не оновлюйте сторінку."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Це може зайняти кілька хвилин, залежно від відповіді AI-провайдера. "
+"Будь ласка, не закривайте вікно і не оновлюйте сторінку."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "Це резюме заблоковано і не може бути оновлене."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Тут можна зберігати персональні нотатки щодо цього резюме. Їхній вміст буде приватним і не розкриватиметься іншим."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Тут можна зберігати персональні нотатки щодо цього резюме. Їхній вміст "
+"буде приватним і не розкриватиметься іншим."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3718,22 @@ msgid "This thread is read-only"
 msgstr "Цей потік доступний лише для читання"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Цей потік доступний лише для читання, оскільки робоче резюме або постачальник штучного інтелекту недоступні."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Цей потік доступний лише для читання, оскільки робоче резюме або "
+"постачальник штучного інтелекту недоступні."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Ця дія згенерує новий API-ключ для доступу до API Reactive Resume, щоб дозволити пристроям взаємодіяти з даними вашого резюме."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Ця дія згенерує новий API-ключ для доступу до API Reactive Resume, щоб "
+"дозволити пристроям взаємодіяти з даними вашого резюме."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Це допоможе вам ідентифікувати його пізніше, якщо ви плануєте мати кілька паролів."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Це допоможе вам ідентифікувати його пізніше, якщо ви плануєте мати "
+"кілька паролів."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,20 +3758,30 @@ msgid "Threads"
 msgstr "Теми"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Спростіть розділ про навички, щоб він відповідав цільовій ролі, а не читався як збірник ключових слів."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Спростіть розділ про навички, щоб він відповідав цільовій ролі, а не "
+"читався як збірник ключових слів."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "Таймлапс-демонстрація створення резюме у Reactive Resume"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Порада: дайте вашому API-ключу ім’я, яке відповідає його призначенню, щоб легше було його знайти пізніше."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Порада: дайте вашому API-ключу ім’я, яке відповідає його призначенню, "
+"щоб легше було його знайти пізніше."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
-msgstr "Порада: Ви можете назвати резюме відповідно до посади, на яку претендуєте."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
+msgstr "Порада: Ви можете назвати резюме відповідно до посади, на яку "
+"претендуєте."
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -3501,8 +3791,10 @@ msgid "Title"
 msgstr "Назва"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Щоб видалити акаунт, введіть підтверджувальний текст і натисніть кнопку нижче."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "Щоб видалити акаунт, введіть підтверджувальний текст і натисніть кнопку "
+"нижче."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3832,68 @@ msgid "Turkish"
 msgstr "Турецька"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Увімкніть публічний доступ, щоб відстежувати, скільки разів ваше резюме було переглянуто або завантажено. Лише ви бачите статистику свого резюме."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Увімкніть публічний доступ, щоб відстежувати, скільки разів ваше резюме "
+"було переглянуто або завантажено. Лише ви бачите статистику свого "
+"резюме."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "Дві колонки з яскравою кольоровою бічною панеллю і смугами навичок; чудово для творчих чи технічних посад, де вітається візуальний стиль."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "Дві колонки з яскравою кольоровою бічною панеллю і смугами навичок; "
+"чудово для творчих чи технічних посад, де вітається візуальний стиль."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "Дві колонки з темно-бірюзовою бічною панеллю та сіткою навичок; сучасно для розробників, дата-сайєнтистів чи технічних керівників проєктів."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "Дві колонки з темно-бірюзовою бічною панеллю та сіткою навичок; сучасно "
+"для розробників, дата-сайєнтистів чи технічних керівників проєктів."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "Дві колонки з кольоровим відступом зліва; просто й доступно для творчих, редакторських чи молодших ролей."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "Дві колонки з кольоровим відступом зліва; просто й доступно для "
+"творчих, редакторських чи молодших ролей."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "Дві колонки з приглушеною кольоровою бічною панеллю; природно та спокійно, підходить для сталого розвитку, медицини чи некомерційного сектору."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "Дві колонки з приглушеною кольоровою бічною панеллю; природно та "
+"спокійно, підходить для сталого розвитку, медицини чи некомерційного "
+"сектору."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "Дві колонки з мʼяким кольоровим акцентом у заголовку та круглою фотографією профілю; ідеально для маркетингу, HR чи клієнтських ролей."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "Дві колонки з мʼяким кольоровим акцентом у заголовку та круглою "
+"фотографією профілю; ідеально для маркетингу, HR чи клієнтських ролей."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "Дві колонки з акцентними кольорами і чистою типографікою; збалансований вибір для бізнес-аналітиків чи операційних ролей."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "Дві колонки з акцентними кольорами і чистою типографікою; збалансований "
+"вибір для бізнес-аналітиків чи операційних ролей."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "Дві колонки, чисто й професійно з делікатними роздільниками секцій; для корпоративних, фінансових чи консалтингових посад."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "Дві колонки, чисто й професійно з делікатними роздільниками секцій; для "
+"корпоративних, фінансових чи консалтингових посад."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "Дві колонки, мінімалістично та з великою кількістю тексту, без декоративних елементів; ідеально для традиційних галузей або заявок, чутливих до ATS."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "Дві колонки, мінімалістично та з великою кількістю тексту, без "
+"декоративних елементів; ідеально для традиційних галузей або заявок, "
+"чутливих до ATS."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "Дві колонки, мінімалістично зі світло-сірою бічною панеллю і делікатними іконками; професійно і стримано для юридичних, фінансових чи керівних посад."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "Дві колонки, мінімалістично зі світло-сірою бічною панеллю і "
+"делікатними іконками; професійно і стримано для юридичних, фінансових "
+"чи керівних посад."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3965,10 @@ msgstr "Безіменний ключ"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Неперевірений"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4051,10 @@ msgid "Update Password"
 msgstr "Оновити пароль"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Оновіть марковані списки проекту, щоб показати лідерство, обмеження, компроміси та вимірювані результати."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Оновіть марковані списки проекту, щоб показати лідерство, обмеження, "
+"компроміси та вимірювані результати."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3896,24 +4218,42 @@ msgid "X (Twitter)"
 msgstr "Х (Твіттер)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Так, Reactive Resume доступна багатьма мовами. Ви можете обрати бажану мову на сторінці налаштувань або через перемикач мови у верхньому правому кутку. Якщо ви не бачите своєї мови або хочете покращити існуючий переклад, ви можете <0>долучитися до перекладу на Crowdin<1> (відкриється у новій вкладці)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Так, Reactive Resume доступна багатьма мовами. Ви можете обрати бажану "
+"мову на сторінці налаштувань або через перемикач мови у верхньому "
+"правому кутку. Якщо ви не бачите своєї мови або хочете покращити "
+"існуючий переклад, ви можете <0>долучитися до перекладу на Crowdin<1> "
+"(відкриється у новій вкладці)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Так! Reactive Resume повністю безкоштовний у використанні, без прихованих платежів, преміум тарифів чи підписок. Це відкрите програмне забезпечення, яке завжди залишатиметься безкоштовним."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Так! Reactive Resume повністю безкоштовний у використанні, без "
+"прихованих платежів, преміум тарифів чи підписок. Це відкрите програмне "
+"забезпечення, яке завжди залишатиметься безкоштовним."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Ви також можете розгорнути на власних серверах за допомогою Docker-образу."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Ви також можете розгорнути на власних серверах за допомогою "
+"Docker-образу."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "Також ви можете використати своє ім'я користувача для входу."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Ви можете поділитися резюме за унікальним публічним посиланням, захистити його паролем або завантажити у форматі PDF для прямого поширення. Вибір за вами!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Ви можете поділитися резюме за унікальним публічним посиланням, "
+"захистити його паролем або завантажити у форматі PDF для прямого "
+"поширення. Вибір за вами!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3941,16 +4281,22 @@ msgid "Your data is secure, and never shared or sold to anyone."
 msgstr "Ваші дані захищені і ніколи не передаються або не продаються нікому."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Ваші дані зберігаються безпечно і ніколи не передаються третім особам. Ви також можете самостійно розгорнути Reactive Resume на власних серверах для повного контролю над своїми даними."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Ваші дані зберігаються безпечно і ніколи не передаються третім особам. "
+"Ви також можете самостійно розгорнути Reactive Resume на власних "
+"серверах для повного контролю над своїми даними."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "Не вдалося зберегти ваші останні зміни."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Ваш пароль було успішно скинуто. Тепер ви можете увійти з новим паролем."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Ваш пароль було успішно скинуто. Тепер ви можете увійти з новим "
+"паролем."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4329,20 @@ msgid "Your resume has been updated successfully."
 msgstr "Ваше резюме успішно оновлено."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Публічне посилання на ваше резюме наразі захищене паролем. Діліться паролем лише з тими, кому ви довіряєте."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Публічне посилання на ваше резюме наразі захищене паролем. Діліться "
+"паролем лише з тими, кому ви довіряєте."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Ваша підтримка гарантує, що проєкт залишиться безкоштовним і доступним для всіх — зараз і в майбутньому."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Ваша підтримка гарантує, що проєкт залишиться безкоштовним і доступним "
+"для всіх — зараз і в майбутньому."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4359,3 @@ msgstr "Зменшити"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Зулу"
-

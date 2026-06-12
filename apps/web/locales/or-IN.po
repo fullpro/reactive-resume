@@ -58,13 +58,23 @@ msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>ଶେଷରେ,</0><1>ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା-ମୂଳ ରେଜ୍ୟୁମେ ବିଲ୍ଡର</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>ପୁନଃପୁନି</0><1>ପଚରାଯାଉଥିବା</1><2>ପ୍ରଶ୍ନଗୁଡିକ</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Reactive Resume ବ୍ୟବହାର କରିବାକୁ ଧନ୍ୟବାଦ! ଏହି ଆପ୍‌ଟି ମୁଖ୍ୟତଃ ମୋର ଖାଲି ସମୟରେ, ପୃଥିବୀ ସାରା ଖୋଲା‑ମୂଳ ଅବଦାନକାରୀମାନଙ୍କର ଅଦ୍ଭୁତ ସମର୍ଥନ ସହ ଭଲପାଇବାର ସହ ତିଆରି କରାଯାଇଛି।</0><1>ଯଦି Reactive Resume ଆପଣଙ୍କ ପାଇଁ ଉପକାରୀ ହୋଇଥାଏ, ଏବଂ ଆପଣ ଏକାଏକଙ୍କ ପାଇଁ ଏହାକୁ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା ରଖିବାରେ ସାହାଯ୍ୟ କରିବାକୁ ଚାହାଁନ୍ତି, ଦୟାକରି ଦାନ କରିବାକୁ ଭାବନ୍ତୁ। ପ୍ରତ୍ୟେକ ଛୋଟ ଅବଦାନକୁ ମଧ୍ୟ ଆମେ ମୂଲ୍ୟାଙ୍କନ କରୁଛୁ!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Reactive Resume ବ୍ୟବହାର କରିବାକୁ ଧନ୍ୟବାଦ! ଏହି ଆପ୍‌ଟି ମୁଖ୍ୟତଃ ମୋର ଖାଲି "
+"ସମୟରେ, ପୃଥିବୀ ସାରା ଖୋଲା‑ମୂଳ ଅବଦାନକାରୀମାନଙ୍କର ଅଦ୍ଭୁତ ସମର୍ଥନ ସହ ଭଲପାଇବାର "
+"ସହ ତିଆରି କରାଯାଇଛି।</0><1>ଯଦି Reactive Resume ଆପଣଙ୍କ ପାଇଁ ଉପକାରୀ ହୋଇଥାଏ, "
+"ଏବଂ ଆପଣ ଏକାଏକଙ୍କ ପାଇଁ ଏହାକୁ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା ରଖିବାରେ ସାହାଯ୍ୟ କରିବାକୁ "
+"ଚାହାଁନ୍ତି, ଦୟାକରି ଦାନ କରିବାକୁ ଭାବନ୍ତୁ। ପ୍ରତ୍ୟେକ ଛୋଟ ଅବଦାନକୁ ମଧ୍ୟ ଆମେ "
+"ମୂଲ୍ୟାଙ୍କନ କରୁଛୁ!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +97,16 @@ msgid "6 months"
 msgstr "6 ମାସ"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "ଆପଣଙ୍କ ବର୍ତ୍ତମାନ ଇମେଲ୍ ଠିକଣାକୁ ଗୋଟିଏ ନିଶ୍ଚିତିକରଣ ଲିଙ୍କ ପଠାଯାଇଛି। ପରିବର୍ତ୍ତନକୁ ନିଶ୍ଚିତିକରଣ କରିବା ପାଇଁ ଦୟାକରି ଆପଣଙ୍କ ଇନବକ୍ସ ଯାଞ୍ଚ କରନ୍ତୁ।"
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "ଆପଣଙ୍କ ବର୍ତ୍ତମାନ ଇମେଲ୍ ଠିକଣାକୁ ଗୋଟିଏ ନିଶ୍ଚିତିକରଣ ଲିଙ୍କ ପଠାଯାଇଛି। "
+"ପରିବର୍ତ୍ତନକୁ ନିଶ୍ଚିତିକରଣ କରିବା ପାଇଁ ଦୟାକରି ଆପଣଙ୍କ ଇନବକ୍ସ ଯାଞ୍ଚ କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ରେଜ୍ୟୁମେ ବିଲ୍ଡର, ଯାହା ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ତିଆରି କରିବା, ଅଦ୍ୟତନ କରିବା ଏବଂ ସେୟାର କରିବା ପ୍ରକ୍ରିୟାକୁ ସହଜ କରେ।"
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ରେଜ୍ୟୁମେ ବିଲ୍ଡର, ଯାହା ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ତିଆରି "
+"କରିବା, ଅଦ୍ୟତନ କରିବା ଏବଂ ସେୟାର କରିବା ପ୍ରକ୍ରିୟାକୁ ସହଜ କରେ।"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +114,20 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଲିଙ୍କଟି କ୍ଲିପ୍‌ବୋର୍ଡକୁ କପି ହୋଇଯାଇଛି।"
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "ବର୍ଷଗୁଡିକ ଧରି ଅନେକ ଲୋକ ମତେ Reactive Resume ସହ ତାଙ୍କ ଅନୁଭବ ଏବଂ ଏହା କିପରି ସେମାନଙ୍କୁ ସାହାଯ୍ୟ କରିଛି ସେ ବିଷୟରେ ଲେଖି ଜଣାଇଛନ୍ତି, ଏବଂ ମୁଁ ସେଗୁଡିକ ପଢ଼ିବାରୁ କେବେ ମଧ୍ୟ କ୍ଲାନ୍ତ ହେଉନି। ଯଦି ଆପଣଙ୍କ ପାଖରେ ସେୟାର କରିବାକୁ ଗୋଟିଏ କାହାଣୀ ଅଛି, ତେବେ <0>{email}</0> ଠିକଣାକୁ ମତେ ଇମେଲ୍ ପଠାଇ ମତେ ଜଣାନ୍ତୁ।"
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "ବର୍ଷଗୁଡିକ ଧରି ଅନେକ ଲୋକ ମତେ Reactive Resume ସହ ତାଙ୍କ ଅନୁଭବ ଏବଂ ଏହା କିପରି "
+"ସେମାନଙ୍କୁ ସାହାଯ୍ୟ କରିଛି ସେ ବିଷୟରେ ଲେଖି ଜଣାଇଛନ୍ତି, ଏବଂ ମୁଁ ସେଗୁଡିକ "
+"ପଢ଼ିବାରୁ କେବେ ମଧ୍ୟ କ୍ଲାନ୍ତ ହେଉନି। ଯଦି ଆପଣଙ୍କ ପାଖରେ ସେୟାର କରିବାକୁ ଗୋଟିଏ "
+"କାହାଣୀ ଅଛି, ତେବେ <0>{email}</0> ଠିକଣାକୁ ମତେ ଇମେଲ୍ ପଠାଇ ମତେ ଜଣାନ୍ତୁ।"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣାକୁ ଏକ ନୂତନ ସତ୍ୟାପନ ଲିଙ୍କ ପଠାଯାଇଛି। ଦୟାକରି ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ସତ୍ୟାପନ କରିବା ପାଇଁ ଇନବକ୍ସ ଯାଞ୍ଚ କରନ୍ତୁ।"
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣାକୁ ଏକ ନୂତନ ସତ୍ୟାପନ ଲିଙ୍କ ପଠାଯାଇଛି। ଦୟାକରି ଆପଣଙ୍କ "
+"ଆକାଉଣ୍ଟକୁ ସତ୍ୟାପନ କରିବା ପାଇଁ ଇନବକ୍ସ ଯାଞ୍ଚ କରନ୍ତୁ।"
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,12 +138,16 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "ନିଶ୍ଚୟ! ଆପଣ ଗୋଟିଏ କ୍ଲିକ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ PDF କୁ ନିର୍ଯ୍ୟାତ କରିପାରିବେ। ନିର୍ଯ୍ୟାତ ହୋଇଥିବା PDF ଆପଣଙ୍କ ସମସ୍ତ ଫର୍ମାଟିଙ୍ଗ ଏବଂ ଶୈଳୀକୁ ସଠିକ୍ ଭାବରେ ରକ୍ଷା କରେ।"
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "ନିଶ୍ଚୟ! ଆପଣ ଗୋଟିଏ କ୍ଲିକ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ PDF କୁ ନିର୍ଯ୍ୟାତ "
+"କରିପାରିବେ। ନିର୍ଯ୍ୟାତ ହୋଇଥିବା PDF ଆପଣଙ୍କ ସମସ୍ତ ଫର୍ମାଟିଙ୍ଗ ଏବଂ ଶୈଳୀକୁ "
+"ସଠିକ୍ ଭାବରେ ରକ୍ଷା କରେ।"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
-msgstr "API ବ୍ୟବହାର କରି ଆପଣଙ୍କ ରେଜ୍ୟୁମେଗୁଡିକ ଏବଂ ତଥ୍ୟକୁ ପ୍ରୋଗ୍ରାମାଟିକ୍ ଭାବରେ ଆକ୍ସେସ୍ କରନ୍ତୁ।"
+msgstr "API ବ୍ୟବହାର କରି ଆପଣଙ୍କ ରେଜ୍ୟୁମେଗୁଡିକ ଏବଂ ତଥ୍ୟକୁ ପ୍ରୋଗ୍ରାମାଟିକ୍ ଭାବରେ "
+"ଆକ୍ସେସ୍ କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Add a custom field"
@@ -195,11 +221,13 @@ msgstr "ଏକ ନୂତନ ସ୍ୱେଚ୍ଛାସେବୀ ଅଭିଜ୍
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "Add and test a provider before starting a thread."
-msgstr "ଏକ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଏକ ପ୍ରଦାନକାରୀଙ୍କୁ ଯୋଡନ୍ତୁ ଏବଂ ପରୀକ୍ଷା କରନ୍ତୁ।"
+msgstr "ଏକ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଏକ ପ୍ରଦାନକାରୀଙ୍କୁ ଯୋଡନ୍ତୁ ଏବଂ ପରୀକ୍ଷା "
+"କରନ୍ତୁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Add and test a provider before starting an agent thread."
-msgstr "ଏଜେଣ୍ଟ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଜଣେ ପ୍ରଦାତାଙ୍କୁ ଯୋଡନ୍ତୁ ଏବଂ ପରୀକ୍ଷା କରନ୍ତୁ।"
+msgstr "ଏଜେଣ୍ଟ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରିବା ପୂର୍ବରୁ ଜଣେ ପ୍ରଦାତାଙ୍କୁ ଯୋଡନ୍ତୁ ଏବଂ ପରୀକ୍ଷା "
+"କରନ୍ତୁ।"
 
 #: src/components/input/rich-input.tsx
 msgid "Add Column After"
@@ -238,8 +266,10 @@ msgid "Add Row Before"
 msgstr "ପୂର୍ବେ ପଙ୍କ୍ତି ଯୋଡନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "ଅସମକାୟ ଯୋଗାଯୋଗ ଏବଂ ମାଲିକାନା ମୂଲ୍ୟ ଦେଉଥିବା ଏକ ରିମୋଟ୍-ଫାଷ୍ଟ ଭୂମିକା ପାଇଁ ରିଜ୍ୟୁମ୍ ଆଡଜଷ୍ଟ କରନ୍ତୁ।"
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "ଅସମକାୟ ଯୋଗାଯୋଗ ଏବଂ ମାଲିକାନା ମୂଲ୍ୟ ଦେଉଥିବା ଏକ ରିମୋଟ୍-ଫାଷ୍ଟ ଭୂମିକା ପାଇଁ "
+"ରିଜ୍ୟୁମ୍ ଆଡଜଷ୍ଟ କରନ୍ତୁ।"
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,25 +283,26 @@ msgstr "ଏଜେଣ୍ଟ"
 msgid "Agent ready"
 msgstr "ଏଜେଣ୍ଟ ପ୍ରସ୍ତୁତ"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "ଏଜେଣ୍ଟମାନେ"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "AI"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "AI ଏଜେଣ୍ଟ ସେଟଅପ୍ ବର୍ତ୍ତମାନ ଉପଲବ୍ଧ ନାହିଁ। ଦୟାକରି କିଛି ସମୟ ମଧ୍ୟରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "AI ଏଜେଣ୍ଟ ସେଟଅପ୍ ବର୍ତ୍ତମାନ ଉପଲବ୍ଧ ନାହିଁ। ଦୟାକରି କିଛି ସମୟ ମଧ୍ୟରେ ପୁଣି "
+"ଚେଷ୍ଟା କରନ୍ତୁ।"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "REDIS_URL ଏବଂ ENCRYPTION_SECRET କନଫିଗର୍ ନହେବା ପର୍ଯ୍ୟନ୍ତ AI ଏଜେଣ୍ଟ ସେଟଅପ୍ ଉପଲବ୍ଧ ନାହିଁ।"
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "REDIS_URL ଏବଂ ENCRYPTION_SECRET କନଫିଗର୍ ନହେବା ପର୍ଯ୍ୟନ୍ତ AI ଏଜେଣ୍ଟ "
+"ସେଟଅପ୍ ଉପଲବ୍ଧ ନାହିଁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "REDIS_URL ଏବଂ ENCRYPTION_SECRET ବିନ୍ୟାସିତ ନହେବା ପର୍ଯ୍ୟନ୍ତ AI ପ୍ରଦାନକାରୀ ପରିଚାଳନା ଉପଲବ୍ଧ ନାହିଁ।"
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "REDIS_URL ଏବଂ ENCRYPTION_SECRET ବିନ୍ୟାସିତ ନହେବା ପର୍ଯ୍ୟନ୍ତ AI ପ୍ରଦାନକାରୀ "
+"ପରିଚାଳନା ଉପଲବ୍ଧ ନାହିଁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
@@ -279,7 +310,8 @@ msgstr "AI ପ୍ରଦାନକାରୀ ପରିଚାଳନା ଉପଲବ�
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider saved. Test it before use."
-msgstr "AI ପ୍ରଦାନକାରୀ ସେଭ୍ କରାଯାଇଛି। ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଏହାକୁ ପରୀକ୍ଷା କରନ୍ତୁ।"
+msgstr "AI ପ୍ରଦାନକାରୀ ସେଭ୍ କରାଯାଇଛି। ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଏହାକୁ ପରୀକ୍ଷା "
+"କରନ୍ତୁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI Providers"
@@ -287,7 +319,16 @@ msgstr "AI ପ୍ରଦାନକାରୀ"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "AI ପ୍ରଦାନକାରୀମାନଙ୍କୁ REDIS_URL ଏବଂ ENCRYPTION_SECRET କନଫିଗର କରିବାକୁ ପଡିବ।"
+msgstr "AI ପ୍ରଦାନକାରୀମାନଙ୍କୁ REDIS_URL ଏବଂ ENCRYPTION_SECRET କନଫିଗର କରିବାକୁ "
+"ପଡିବ।"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +356,10 @@ msgstr "ପେଜ୍ ଲୋଡ୍ କରିବା ସମୟରେ ଗୋଟି�
 msgid "An unknown error occurred while importing your resume."
 msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଆୟାତ କରିବା ସମୟରେ ଅଜଣା ତ୍ରୁଟି ହୋଇଛି।"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "ରେଜ୍ୟୁମେ ବିଶ୍ଳେଷଣ କରନ୍ତୁ"
@@ -332,12 +377,16 @@ msgid "Anthropic Claude"
 msgstr "Anthropic Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "ଯେଉଁ କଣ ଲୋକ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ URL ଦେଖୁଛନ୍ତି ସେମାନେ ଏହାକୁ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ଏହି ପାସୱାର୍ଡ ଦିଅ ଉଚିତ।"
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "ଯେଉଁ କଣ ଲୋକ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ URL ଦେଖୁଛନ୍ତି ସେମାନେ ଏହାକୁ ଆକ୍ସେସ୍ "
+"କରିବା ପାଇଁ ଏହି ପାସୱାର୍ଡ ଦିଅ ଉଚିତ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "ଯେଉଁ କଣ ଲୋକଙ୍କ ପାଖରେ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ URL ଅଛି, ସେମାନେ ପାସୱାର୍ଡ ଦିଆ ଛାଡ଼ି ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଦେଖିବା ଏବଂ ଡାଉନଲୋଡ୍ କରିବାକୁ ସମର୍ଥ ହେବେ।"
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "ଯେଉଁ କଣ ଲୋକଙ୍କ ପାଖରେ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ URL ଅଛି, ସେମାନେ ପାସୱାର୍ଡ ଦିଆ "
+"ଛାଡ଼ି ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଦେଖିବା ଏବଂ ଡାଉନଲୋଡ୍ କରିବାକୁ ସମର୍ଥ ହେବେ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
@@ -359,7 +408,8 @@ msgstr "API କିଗୁଡିକ"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "API କୀଗୁଡ଼ିକ ସର୍ଭରରେ ଏନକ୍ରିପ୍ଟ ହୋଇଥାଏ ଏବଂ ସେଭ୍ କରିବା ପରେ ଆଉ କେବେ ଦେଖାଯାଏ ନାହିଁ।"
+msgstr "API କୀଗୁଡ଼ିକ ସର୍ଭରରେ ଏନକ୍ରିପ୍ଟ ହୋଇଥାଏ ଏବଂ ସେଭ୍ କରିବା ପରେ ଆଉ କେବେ "
+"ଦେଖାଯାଏ ନାହିଁ।"
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -457,8 +507,10 @@ msgid "Authentication"
 msgstr "ପରିଚୟ ପ୍ରମାଣିକରଣ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
-msgstr "ଅନେକ ଭାଷାରେ ଉପଲବ୍ଧ। ଯଦି ଆପଣ ଅବଦାନ ଦେବାକୁ ଚାହାଁନ୍ତି, ତେବେ Crowdin ଯାଞ୍ଚ କରନ୍ତୁ।"
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
+msgstr "ଅନେକ ଭାଷାରେ ଉପଲବ୍ଧ। ଯଦି ଆପଣ ଅବଦାନ ଦେବାକୁ ଚାହାଁନ୍ତି, ତେବେ Crowdin ଯାଞ୍ଚ "
+"କରନ୍ତୁ।"
 
 #: src/dialogs/resume/sections/award.tsx
 msgctxt "(noun) person, organization, or entity that gives an award"
@@ -542,6 +594,14 @@ msgstr "ବଲଗେରିଆନ୍"
 msgid "Bullet List"
 msgstr "ବୁଲେଟ୍ ତାଲିକା"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +649,8 @@ msgstr "ବାତିଲ୍ କରନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "ପୁନଃସ୍ଥାପନ କରାଯାଇପାରିବ ନାହିଁ; ଏହି ସମ୍ପାଦନ ପ୍ରୟୋଗ ହେବା ପରଠାରୁ ରିଜ୍ୟୁମ୍ ପରିବର୍ତ୍ତନ ହୋଇଛି।"
+msgstr "ପୁନଃସ୍ଥାପନ କରାଯାଇପାରିବ ନାହିଁ; ଏହି ସମ୍ପାଦନ ପ୍ରୟୋଗ ହେବା ପରଠାରୁ ରିଜ୍ୟୁମ୍ "
+"ପରିବର୍ତ୍ତନ ହୋଇଛି।"
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -623,7 +684,8 @@ msgstr "ଥିମ୍‌କୁ… ରେ ପରିବର୍ତ୍ତନ କରନ
 
 #: src/dialogs/resume/index.tsx
 msgid "Changed your mind? Rename your resume to something more descriptive."
-msgstr "ମତ ପରିବର୍ତ୍ତନ କଲେ କି? ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଅଧିକ ବିବରଣା ନାମକୁ ପୁନଃନାମକରଣ କରନ୍ତୁ।"
+msgstr "ମତ ପରିବର୍ତ୍ତନ କଲେ କି? ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଅଧିକ ବିବରଣା ନାମକୁ ପୁନଃନାମକରଣ "
+"କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/footer.tsx
 msgid "Changelog"
@@ -635,7 +697,8 @@ msgstr "ଚାଟ୍ କରନ୍ତୁ"
 
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Check your email for a link to reset your password."
-msgstr "ଆପଣଙ୍କ ପାସୱାର୍ଡ ପୁନଃସେଟ୍ କରିବା ପାଇଁ ଲିଙ୍କ ପାଇଁ ଆପଣଙ୍କ ଇମେଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ।"
+msgstr "ଆପଣଙ୍କ ପାସୱାର୍ଡ ପୁନଃସେଟ୍ କରିବା ପାଇଁ ଲିଙ୍କ ପାଇଁ ଆପଣଙ୍କ ଇମେଲ୍ ଯାଞ୍ଚ "
+"କରନ୍ତୁ।"
 
 #: src/features/auth/pages/register.tsx
 msgid "Check your email for a link to verify your account."
@@ -664,8 +727,10 @@ msgid "Choose a resume"
 msgstr "ଏକ ରିଜ୍ୟୁମ୍ ବାଛନ୍ତୁ"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "ସାଇଡବାରରୁ ଏକ ପୂର୍ବରୁ ଥିବା ବାର୍ତ୍ତାଳାପ ବାଛନ୍ତୁ, କିମ୍ବା ଏକ ନୂତନ ଡ୍ରାଫ୍ଟ-ଫୋକସ୍ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରନ୍ତୁ।"
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "ସାଇଡବାରରୁ ଏକ ପୂର୍ବରୁ ଥିବା ବାର୍ତ୍ତାଳାପ ବାଛନ୍ତୁ, କିମ୍ବା ଏକ ନୂତନ "
+"ଡ୍ରାଫ୍ଟ-ଫୋକସ୍ ଥ୍ରେଡ୍ ଆରମ୍ଭ କରନ୍ତୁ।"
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +779,10 @@ msgid "Company"
 msgstr "କମ୍ପାନୀ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "ଏହି ରିଜ୍ୟୁମକୁ ଏହି ଭୂମିକା URL ସହିତ ତୁଳନା କରନ୍ତୁ ଏବଂ ସ୍ୱରକୁ ସଂକ୍ଷିପ୍ତ ଏବଂ ବିଶ୍ୱସନୀୟ ରଖି କୀୱାର୍ଡଗୁଡ଼ିକୁ ଅପଡେଟ୍ କରନ୍ତୁ।"
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "ଏହି ରିଜ୍ୟୁମକୁ ଏହି ଭୂମିକା URL ସହିତ ତୁଳନା କରନ୍ତୁ ଏବଂ ସ୍ୱରକୁ ସଂକ୍ଷିପ୍ତ ଏବଂ "
+"ବିଶ୍ୱସନୀୟ ରଖି କୀୱାର୍ଡଗୁଡ଼ିକୁ ଅପଡେଟ୍ କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +821,19 @@ msgid "Continue where you left off"
 msgstr "ଯେଉଁଠାରୁ ଛାଡିଥିଲେ ସେଠାରୁ ଜାରି ରଖନ୍ତୁ"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Reactive Resume କିମ୍ବା ଅନ୍ୟ କୌଣସି ରେଜ୍ୟୁମେ ବିଲ୍ଡର ବ୍ୟବହାର କରି ଆପଣ ଯେତେବେଳେ ତିଆରି କରିଥିବା ଏକ ଅବସ୍ଥିତ ରେଜ୍ୟୁମେକୁ ଆୟାତ କରି, ଯେଉଁଠାରୁ ଛାଡିଥିଲେ ସେଠାରୁ ଜାରି ରଖନ୍ତୁ। ସମର୍ଥିତ ଫର୍ମାଟ୍‌ଗୁଡିକରେ PDF, Microsoft Word, ଏବଂ Reactive Resume ରୁ JSON ଫାଇଲ୍ ଅନ୍ତର୍ଭୁକ୍ତ।"
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Reactive Resume କିମ୍ବା ଅନ୍ୟ କୌଣସି ରେଜ୍ୟୁମେ ବିଲ୍ଡର ବ୍ୟବହାର କରି ଆପଣ "
+"ଯେତେବେଳେ ତିଆରି କରିଥିବା ଏକ ଅବସ୍ଥିତ ରେଜ୍ୟୁମେକୁ ଆୟାତ କରି, ଯେଉଁଠାରୁ "
+"ଛାଡିଥିଲେ ସେଠାରୁ ଜାରି ରଖନ୍ତୁ। ସମର୍ଥିତ ଫର୍ମାଟ୍‌ଗୁଡିକରେ PDF, Microsoft "
+"Word, ଏବଂ Reactive Resume ରୁ JSON ଫାଇଲ୍ ଅନ୍ତର୍ଭୁକ୍ତ।"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "ଅନୁଦାନଗୁଡିକ ଆପ୍‌କୁ ସୁଚାଳିତ ରଖିବା ପାଇଁ ବଗ୍ ସୁଧାର, ସୁରକ୍ଷା ଅଦ୍ୟତନ ଏବଂ ଅବିରତ ଉନ୍ନତିର ଅର୍ଥ ଯୋଗାଇ ଥାଏ।"
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "ଅନୁଦାନଗୁଡିକ ଆପ୍‌କୁ ସୁଚାଳିତ ରଖିବା ପାଇଁ ବଗ୍ ସୁଧାର, ସୁରକ୍ଷା ଅଦ୍ୟତନ ଏବଂ "
+"ଅବିରତ ଉନ୍ନତିର ଅର୍ଥ ଯୋଗାଇ ଥାଏ।"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -777,7 +851,8 @@ msgstr "କପି କରନ୍ତୁ"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy and store these backup codes in case you lose your device."
-msgstr "ଯନ୍ତ୍ରଟି ହରାଇ ଯାଇଥିଲେ ବୋଲି ଭାବି, ଏହି ବ୍ୟାକଅପ୍ କୋଡଗୁଡିକୁ କପି କରି ସଞ୍ଚୟ କରନ୍ତୁ।"
+msgstr "ଯନ୍ତ୍ରଟି ହରାଇ ଯାଇଥିଲେ ବୋଲି ଭାବି, ଏହି ବ୍ୟାକଅପ୍ କୋଡଗୁଡିକୁ କପି କରି ସଞ୍ଚୟ "
+"କରନ୍ତୁ।"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy Backup Codes"
@@ -788,8 +863,10 @@ msgid "Copy JSON"
 msgstr "JSON କପି କରନ୍ତୁ"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "ଏହି ଗୁପ୍ତ କିକୁ କପି କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଆପ୍ଲିକେସନ୍‌ରେ ଆପଣଙ୍କ ତଥ୍ୟ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।"
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "ଏହି ଗୁପ୍ତ କିକୁ କପି କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଆପ୍ଲିକେସନ୍‌ରେ ଆପଣଙ୍କ ତଥ୍ୟ ଆକ୍ସେସ୍ "
+"କରିବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -800,7 +877,8 @@ msgstr "URL କପି କରନ୍ତୁ"
 #: src/dialogs/resume/import.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Could not reach the AI provider. Please try again."
-msgstr "AI ପ୍ରଦାନକାରୀ ସହ ସଂଯୋଗ ସ୍ଥାପନ କରାଯାଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "AI ପ୍ରଦାନକାରୀ ସହ ସଂଯୋଗ ସ୍ଥାପନ କରାଯାଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Could not restore this patch."
@@ -937,6 +1015,10 @@ msgstr "ଏବେ ଗୋଟିଏ ତିଆରି କରନ୍ତୁ"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "ବିକଳ୍ପ ସହ ରେଜ୍ୟୁମେ ସୃଷ୍ଟି କରନ୍ତୁ"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1221,26 @@ msgid "Download"
 msgstr "ଡାଉନଲୋଡ୍"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଏକ ପ୍ରତିକୁ Word ଡକ୍ୟୁମେଣ୍ଟ ଭାବେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ। Microsoft Word କିମ୍ବା Google Docs ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଆହୁରି ଅନୁକୂଳ କରିବା ପାଇଁ ଏହି ଫାଇଲ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଏକ ପ୍ରତିକୁ Word ଡକ୍ୟୁମେଣ୍ଟ ଭାବେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ। "
+"Microsoft Word କିମ୍ବା Google Docs ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଆହୁରି ଅନୁକୂଳ "
+"କରିବା ପାଇଁ ଏହି ଫାଇଲ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "JSON ଫର୍ମାଟ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଗୋଟିଏ ନକଲି ଡାଉନଲୋଡ୍ କରନ୍ତୁ। ଏହି ଫାଇଲ୍‌କୁ ବ୍ୟାକଅପ୍ ପାଇଁ କିମ୍ବା AI ସହାୟକମାନଙ୍କୁ ସହିତ ସହ ଅନ୍ୟ ଆପ୍ଲିକେସନ୍‌ଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଆୟାତ କରିବାକୁ ବ୍ୟବହାର କରନ୍ତୁ।"
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "JSON ଫର୍ମାଟ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଗୋଟିଏ ନକଲି ଡାଉନଲୋଡ୍ କରନ୍ତୁ। ଏହି "
+"ଫାଇଲ୍‌କୁ ବ୍ୟାକଅପ୍ ପାଇଁ କିମ୍ବା AI ସହାୟକମାନଙ୍କୁ ସହିତ ସହ ଅନ୍ୟ "
+"ଆପ୍ଲିକେସନ୍‌ଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଆୟାତ କରିବାକୁ ବ୍ୟବହାର କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "PDF ଫର୍ମାଟ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଗୋଟିଏ ନକଲି ଡାଉନଲୋଡ୍ କରନ୍ତୁ। ଏହି ଫାଇଲ୍‌କୁ ପ୍ରିଣ୍ଟ କରିବାକୁ କିମ୍ବା ନିଯୁକ୍ତିକାରୀମାନଙ୍କ ସହ ସହଜରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ସେୟାର କରିବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।"
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "PDF ଫର୍ମାଟ୍‌ରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଗୋଟିଏ ନକଲି ଡାଉନଲୋଡ୍ କରନ୍ତୁ। ଏହି "
+"ଫାଇଲ୍‌କୁ ପ୍ରିଣ୍ଟ କରିବାକୁ କିମ୍ବା ନିଯୁକ୍ତିକାରୀମାନଙ୍କ ସହ ସହଜରେ ଆପଣଙ୍କ "
+"ରେଜ୍ୟୁମେ ସେୟାର କରିବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1193,7 +1285,8 @@ msgstr "ରେଜ୍ୟୁମେ ନକଲ କରନ୍ତୁ"
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicate your resume to create a new one, just like the original."
-msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ନକଲ କରନ୍ତୁ ଯାହା ମୂଳର ସଦୃଶ ଗୋଟିଏ ନୂତନ ରେଜ୍ୟୁମେ ସୃଷ୍ଟି କରିବ।"
+msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ନକଲ କରନ୍ତୁ ଯାହା ମୂଳର ସଦୃଶ ଗୋଟିଏ ନୂତନ ରେଜ୍ୟୁମେ ସୃଷ୍ଟି "
+"କରିବ।"
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicating your resume..."
@@ -1274,7 +1367,8 @@ msgid "English (United Kingdom)"
 msgstr "ଇଂରାଜୀ (ଯୁକ୍ତରାଜ୍ୟ)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "ଅତିରିକ୍ତ ସୁରକ୍ଷା ସ୍ତର ସହିତ ଆପଣଙ୍କ ଆକାଉଣ୍ଟର ସୁରକ୍ଷାକୁ ବଢାନ୍ତୁ।"
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1283,7 +1377,8 @@ msgstr "ଆପଣଙ୍କ ପାସକି ପାଇଁ ଏକ ନାମ ଲେ�
 
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Enter one of your saved backup codes to access your account"
-msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ସଜାଇ ରଖିଥିବା ବ୍ୟାକଅପ୍ କୋଡ୍‌ଗୁଡିକ ମଧ୍ୟରୁ ଗୋଟିଏକୁ ପ୍ରବେଶ କରନ୍ତୁ"
+msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ସଜାଇ ରଖିଥିବା ବ୍ୟାକଅପ୍ କୋଡ୍‌ଗୁଡିକ "
+"ମଧ୍ୟରୁ ଗୋଟିଏକୁ ପ୍ରବେଶ କରନ୍ତୁ"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Enter the URL to link to"
@@ -1295,23 +1390,36 @@ msgstr "ଆପଣଙ୍କ ପରିଚୟ ପ୍ରମାଣିକରଣ ଆପ
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Enter your current password and a new password to update your account."
-msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ଅଦ୍ୟତନ କରିବା ପାଇଁ ବର୍ତ୍ତମାନର ପାସୱାର୍ଡ ଏବଂ ଏକ ନୂତନ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ।"
+msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ଅଦ୍ୟତନ କରିବା ପାଇଁ ବର୍ତ୍ତମାନର ପାସୱାର୍ଡ ଏବଂ ଏକ ନୂତନ "
+"ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ।"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "ଦ୍ୱି-ଘଟକ ପରିଚୟ ପ୍ରମାଣିକରଣ ସେଟ୍‌ଆପ୍ କରିବାକୁ ନିଶ୍ଚିତିକରଣ ପାଇଁ ଆପଣଙ୍କ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ। ସକ୍ରିୟ କରାଯାଇଥିଲେ, ପ୍ରତ୍ୟେକ ବେଳେ ଲଗଇନ୍ କଲେ ଆପଣଙ୍କୁ ଆପଣଙ୍କ ପରିଚୟ ପ୍ରମାଣିକରଣ ଆପ୍‌ରୁ ଗୋଟିଏ କୋଡ୍ ପ୍ରବେଶ କରିବାକୁ ପଡିବ।"
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "ଦ୍ୱି-ଘଟକ ପରିଚୟ ପ୍ରମାଣିକରଣ ସେଟ୍‌ଆପ୍ କରିବାକୁ ନିଶ୍ଚିତିକରଣ ପାଇଁ ଆପଣଙ୍କ "
+"ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ। ସକ୍ରିୟ କରାଯାଇଥିଲେ, ପ୍ରତ୍ୟେକ ବେଳେ ଲଗଇନ୍ କଲେ "
+"ଆପଣଙ୍କୁ ଆପଣଙ୍କ ପରିଚୟ ପ୍ରମାଣିକରଣ ଆପ୍‌ରୁ ଗୋଟିଏ କୋଡ୍ ପ୍ରବେଶ କରିବାକୁ ପଡିବ।"
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "ଦ୍ୱି-ଘଟକ ପରିଚୟ ପ୍ରମାଣିକରଣ ଅସକ୍ରିୟ କରିବା ପାଇଁ ଆପଣଙ୍କ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ। 2FA ସକ୍ରିୟ ନ ଥିଲେ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ କମ୍ ସୁରକ୍ଷିତ ହେବ।"
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "ଦ୍ୱି-ଘଟକ ପରିଚୟ ପ୍ରମାଣିକରଣ ଅସକ୍ରିୟ କରିବା ପାଇଁ ଆପଣଙ୍କ ପାସୱାର୍ଡ ପ୍ରବେଶ "
+"କରନ୍ତୁ। 2FA ସକ୍ରିୟ ନ ଥିଲେ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ କମ୍ ସୁରକ୍ଷିତ ହେବ।"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "ପ୍ରତ୍ୟେକ ଅବଦାନ, ବଡ଼ କିମ୍ବା ଛୋଟ, ପ୍ରକଳ୍ପ ପାଇଁ ବିଶେଷ ପରିବର୍ତ୍ତନ ଆଣେ।<0/>ଆପଣଙ୍କ ସମର୍ଥନ ପାଇଁ ଧନ୍ୟବାଦ!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "ପ୍ରତ୍ୟେକ ଅବଦାନ, ବଡ଼ କିମ୍ବା ଛୋଟ, ପ୍ରକଳ୍ପ ପାଇଁ ବିଶେଷ ପରିବର୍ତ୍ତନ "
+"ଆଣେ।<0/>ଆପଣଙ୍କ ସମର୍ଥନ ପାଇଁ ଧନ୍ୟବାଦ!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "ପେଶାଦାର ରେଜ୍ୟୁମେ ତିଆରି, କଷ୍ଟମାଇଜ୍ ଏବଂ ସେୟାର କରିବାକୁ ଆପଣଙ୍କୁ ଯାହା କିଛି ଆବଶ୍ୟକ ସମସ୍ତ ଏଥିରେ ଅଛି। ଗୋପନୀୟତା ଧ୍ୟାନରେ ରଖି ନିର୍ମିତ, ଖୋଲା‑ମୂଳ ଦ୍ୱାରା ଶକ୍ତିଶାଳୀ ହୋଇଛି, ଏବଂ ସଂପୂର୍ଣ୍ଣ ଭାବରେ ସଦା ପାଇଁ ନିଶୁଳ୍କ।"
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "ପେଶାଦାର ରେଜ୍ୟୁମେ ତିଆରି, କଷ୍ଟମାଇଜ୍ ଏବଂ ସେୟାର କରିବାକୁ ଆପଣଙ୍କୁ ଯାହା କିଛି "
+"ଆବଶ୍ୟକ ସମସ୍ତ ଏଥିରେ ଅଛି। ଗୋପନୀୟତା ଧ୍ୟାନରେ ରଖି ନିର୍ମିତ, ଖୋଲା‑ମୂଳ ଦ୍ୱାରା "
+"ଶକ୍ତିଶାଳୀ ହୋଇଛି, ଏବଂ ସଂପୂର୍ଣ୍ଣ ଭାବରେ ସଦା ପାଇଁ ନିଶୁଳ୍କ।"
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1441,20 @@ msgid "Expires on {0}"
 msgstr "{0} ରେ ମେୟାଦ ସମାପ୍ତ ହେବ"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "ବିଭିନ୍ନ ଶୈଳୀ, ପେଶା ଏବଂ ବ୍ୟକ୍ତିତ୍ୱ ପାଇଁ ଡିଜାଇନ୍ ହୋଇଥିବା ଆମ ଵିଭିନ୍ନ ପ୍ରକାରର ଟେମ୍ପ୍ଲେଟ୍ ସଙ୍ଗ୍ରହକୁ ଅନୁସନ୍ଧାନ କରନ୍ତୁ। Reactive Resume ବର୍ତ୍ତମାନ 12ଟି ଟେମ୍ପ୍ଲେଟ୍ ଯୋଗାଇ ଦେଉଛି, ଆଉ ଅଧିକ ରାସ୍ତାରେ ଅଛି।"
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "ବିଭିନ୍ନ ଶୈଳୀ, ପେଶା ଏବଂ ବ୍ୟକ୍ତିତ୍ୱ ପାଇଁ ଡିଜାଇନ୍ ହୋଇଥିବା ଆମ ଵିଭିନ୍ନ "
+"ପ୍ରକାରର ଟେମ୍ପ୍ଲେଟ୍ ସଙ୍ଗ୍ରହକୁ ଅନୁସନ୍ଧାନ କରନ୍ତୁ। Reactive Resume "
+"ବର୍ତ୍ତମାନ 12ଟି ଟେମ୍ପ୍ଲେଟ୍ ଯୋଗାଇ ଦେଉଛି, ଆଉ ଅଧିକ ରାସ୍ତାରେ ଅଛି।"
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Reactive Resume କୁ ଆପଣଙ୍କ ଆପ୍ଲିକେସନ୍‌ଗୁଡିକ ସହିତ ସମିକ୍ତ କରିବା ବିଷୟରେ ଜାଣିବା ପାଇଁ API ଦଳିଲପତ୍ରକୁ ଅନୁସନ୍ଧାନ କରନ୍ତୁ। ଏଠାରେ ବିସ୍ତୃତ ଏଣ୍ଡପଏଣ୍ଟ, ଅନୁରୋଧ ଉଦାହରଣ ଏବଂ ପରିଚୟ ପ୍ରମାଣିକରଣ ପ୍ରଣାଳୀ ଦେଖନ୍ତୁ।"
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Reactive Resume କୁ ଆପଣଙ୍କ ଆପ୍ଲିକେସନ୍‌ଗୁଡିକ ସହିତ ସମିକ୍ତ କରିବା ବିଷୟରେ "
+"ଜାଣିବା ପାଇଁ API ଦଳିଲପତ୍ରକୁ ଅନୁସନ୍ଧାନ କରନ୍ତୁ। ଏଠାରେ ବିସ୍ତୃତ ଏଣ୍ଡପଏଣ୍ଟ, "
+"ଅନୁରୋଧ ଉଦାହରଣ ଏବଂ ପରିଚୟ ପ୍ରମାଣିକରଣ ପ୍ରଣାଳୀ ଦେଖନ୍ତୁ।"
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1462,12 @@ msgstr "ନିର୍ଯ୍ୟାତ"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "ଅପେକ୍ଷା କିମ୍ବା ବିଳମ୍ବ ନକରି ଆପଣଙ୍କର ରିଜ୍ୟୁମକୁ ତୁରନ୍ତ PDF ରେ ରପ୍ତାନି କରନ୍ତୁ।"
+msgstr "ଅପେକ୍ଷା କିମ୍ବା ବିଳମ୍ବ ନକରି ଆପଣଙ୍କର ରିଜ୍ୟୁମକୁ ତୁରନ୍ତ PDF ରେ ରପ୍ତାନି "
+"କରନ୍ତୁ।"
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1398,12 +1519,14 @@ msgstr "ଆପଣଙ୍କ ଖାତା ବିଲୋପ କରିବାରେ �
 #. Fallback toast when disabling two-factor authentication fails
 #: src/dialogs/auth/disable-two-factor.tsx
 msgid "Failed to disable two-factor authentication. Please try again."
-msgstr "ଦୁଇ-ସ୍ତରୀୟ ପ୍ରମାଣିକରଣ ନିଷ୍କ୍ରିୟ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "ଦୁଇ-ସ୍ତରୀୟ ପ୍ରମାଣିକରଣ ନିଷ୍କ୍ରିୟ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #. Fallback toast when enabling two-factor authentication fails
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to enable two-factor authentication. Please try again."
-msgstr "ଦୁଇ-ସ୍ତରୀୟ ପ୍ରମାଣିକରଣ ସକ୍ରିୟ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "ଦୁଇ-ସ୍ତରୀୟ ପ୍ରମାଣିକରଣ ସକ୍ରିୟ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #. Fallback toast when linking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
@@ -1423,7 +1546,8 @@ msgstr "ପାସକିର ନାମ ପରିବର୍ତ୍ତନ କରିବ
 #. Fallback toast when requesting email change confirmation fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to request email change. Please try again."
-msgstr "ଇମେଲ୍ ପରିବର୍ତ୍ତନ ପାଇଁ ଅନୁରୋଧ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "ଇମେଲ୍ ପରିବର୍ତ୍ତନ ପାଇଁ ଅନୁରୋଧ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #. Fallback toast when resending account verification email fails
 #: src/features/settings/pages/profile.tsx
@@ -1502,7 +1626,8 @@ msgstr "ପାସୱାର୍ଡ ସତ୍ୟାପନ କରିବାରେ ବ
 #. Fallback toast when verifying a backup two-factor authentication code fails
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Failed to verify your backup code. Please try again."
-msgstr "ଆପଣଙ୍କ ବ୍ୟାକଅପ୍ କୋଡ୍ ସତ୍ୟାପନ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "ଆପଣଙ୍କ ବ୍ୟାକଅପ୍ କୋଡ୍ ସତ୍ୟାପନ କରିବାରେ ବିଫଳ ହେଲା। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #. Fallback toast when verifying a two-factor authentication code fails
 #. Fallback toast when verifying two-factor setup code fails
@@ -1520,8 +1645,10 @@ msgid "Filter by"
 msgstr "ଏହା ଦ୍ୱାରା ଫିଲ୍ଟର୍ କରନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "ଦୁର୍ବଳ ବୁଲେଟ୍ ଖୋଜନ୍ତୁ ଏବଂ ସେଗୁଡ଼ିକୁ ଅଧିକ ଶକ୍ତିଶାଳୀ ଫଳାଫଳ, ସଂଖ୍ୟା, ପରିସର ଏବଂ ଅଧିକ ତୀକ୍ଷ୍ଣ କ୍ରିୟା ସହିତ ପୁନଃଲେଖନ କରନ୍ତୁ।"
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "ଦୁର୍ବଳ ବୁଲେଟ୍ ଖୋଜନ୍ତୁ ଏବଂ ସେଗୁଡ଼ିକୁ ଅଧିକ ଶକ୍ତିଶାଳୀ ଫଳାଫଳ, ସଂଖ୍ୟା, ପରିସର "
+"ଏବଂ ଅଧିକ ତୀକ୍ଷ୍ଣ କ୍ରିୟା ସହିତ ପୁନଃଲେଖନ କରନ୍ତୁ।"
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1683,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "ସୁରକ୍ଷିତ ଏବଂ ବିକ୍ଷିପ୍ତତା-ହୀନ ଅନୁଭବ ପାଇଁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "ଉଦାହରଣ ସ୍ୱରୂପ, କେଉଁ କମ୍ପାନୀମାନଙ୍କୁ ଆପଣ ଏହି ରେଜ୍ୟୁମେ ପଠାଇଥିଲେ କିମ୍ବା ଚାକିରି ବିବରଣୀମାନଙ୍କ ଲିଙ୍କ୍ ସମ୍ପର୍କିତ ସୂଚନା ଏଠାରେ ଲେଖି ରଖିପାରିବେ।"
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "ଉଦାହରଣ ସ୍ୱରୂପ, କେଉଁ କମ୍ପାନୀମାନଙ୍କୁ ଆପଣ ଏହି ରେଜ୍ୟୁମେ ପଠାଇଥିଲେ କିମ୍ବା "
+"ଚାକିରି ବିବରଣୀମାନଙ୍କ ଲିଙ୍କ୍ ସମ୍ପର୍କିତ ସୂଚନା ଏଠାରେ ଲେଖି ରଖିପାରିବେ।"
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1741,18 @@ msgid "German"
 msgstr "ଜର୍ମାନ୍"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "ସମଗ୍ର ସ୍କୋର, ଶକ୍ତି ଏବଂ କାର୍ଯ୍ୟକର ପରାମର୍ଶ ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଏକ ସମୀକ୍ଷା ପାଆନ୍ତୁ।"
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "ସମଗ୍ର ସ୍କୋର, ଶକ୍ତି ଏବଂ କାର୍ଯ୍ୟକର ପରାମର୍ଶ ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଏକ ସମୀକ୍ଷା "
+"ପାଆନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "ସମଗ୍ର ସ୍କୋର, ମୁଖ୍ୟ ଶକ୍ତି ଏବଂ ବ୍ୟବହାରିକ ପରାମର୍ଶ ସହ AI-ଚାଳିତ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ଏକ ଗଭୀର ସମୀକ୍ଷା ପାଆନ୍ତୁ। ଏହି ବୈଶିଷ୍ଟ୍ୟକୁ ସକ୍ରିୟ କରିବା ପାଇଁ, ଦୟାକରି ଆପଣଙ୍କ AI ସେଟିଂସ୍ ଅଦ୍ୟତନ କରନ୍ତୁ।"
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "ସମଗ୍ର ସ୍କୋର, ମୁଖ୍ୟ ଶକ୍ତି ଏବଂ ବ୍ୟବହାରିକ ପରାମର୍ଶ ସହ AI-ଚାଳିତ ଆପଣଙ୍କ "
+"ରେଜ୍ୟୁମେର ଏକ ଗଭୀର ସମୀକ୍ଷା ପାଆନ୍ତୁ। ଏହି ବୈଶିଷ୍ଟ୍ୟକୁ ସକ୍ରିୟ କରିବା ପାଇଁ, "
+"ଦୟାକରି ଆପଣଙ୍କ AI ସେଟିଂସ୍ ଅଦ୍ୟତନ କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1854,25 @@ msgid "Hebrew"
 msgstr "ହିବ୍ରୁ"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "ଅଧିକ ଅଭିଜ୍ଞତା ଥିବା ଅବଦାନକାରୀମାନଙ୍କୁ ଦଳରେ ଆଣିବାରେ ମତେ ସାହାଯ୍ୟ କରନ୍ତୁ, ଯାହା ଏକ ମାତ୍ର ରକ୍ଷଣାବେକ୍ଷକ ଉପରେ ଥିବା ଭାରକୁ କମାଇବ ଏବଂ ବିକାଶକୁ ତ୍ୱରାନ୍ୱିତ କରିବ।"
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "ଅଧିକ ଅଭିଜ୍ଞତା ଥିବା ଅବଦାନକାରୀମାନଙ୍କୁ ଦଳରେ ଆଣିବାରେ ମତେ ସାହାଯ୍ୟ କରନ୍ତୁ, "
+"ଯାହା ଏକ ମାତ୍ର ରକ୍ଷଣାବେକ୍ଷକ ଉପରେ ଥିବା ଭାରକୁ କମାଇବ ଏବଂ ବିକାଶକୁ ତ୍ୱରାନ୍ୱିତ "
+"କରିବ।"
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "ଆପ୍‌ଟିକୁ ଆପଣଙ୍କ ଭାଷାକୁ ଅନୁବାଦ କରିବାରେ ସାହାଯ୍ୟ କରନ୍ତୁ"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "ଏଠାରେ ବିଭିନ୍ନ ପେଶା ଏବଂ ବ୍ୟକ୍ତିତ୍ୱ ପାଇଁ ରେଜ୍ୟୁମେ ଟେମ୍ପ୍ଲେଟ୍‌ର ଏକ ଶ୍ରେଣୀ ଅଛି। ଆପଣ ଆଧୁନିକ କିମ୍ବା ପାରମ୍ପରିକ, ଦୃଢ଼ କିମ୍ବା ସରଳ କଉଣସି ଗୁଡିକୁ ପସନ୍ଦ କଲେ ମଧ୍ୟ, ଆପଣଙ୍କ ସହ ମେଳ ହେବ ଏମିତି ଡିଜାଇନ୍ ଅଛି। ତଳେ ଥିବା ବିକଳ୍ପଗୁଡିକୁ ଦେଖନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଶୈଳୀସହ ମେଳ ହେଉଥିବା ଗୋଟିଏ ଟେମ୍ପ୍ଲେଟ୍ ଚୟନ କରନ୍ତୁ।"
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "ଏଠାରେ ବିଭିନ୍ନ ପେଶା ଏବଂ ବ୍ୟକ୍ତିତ୍ୱ ପାଇଁ ରେଜ୍ୟୁମେ ଟେମ୍ପ୍ଲେଟ୍‌ର ଏକ ଶ୍ରେଣୀ "
+"ଅଛି। ଆପଣ ଆଧୁନିକ କିମ୍ବା ପାରମ୍ପରିକ, ଦୃଢ଼ କିମ୍ବା ସରଳ କଉଣସି ଗୁଡିକୁ ପସନ୍ଦ "
+"କଲେ ମଧ୍ୟ, ଆପଣଙ୍କ ସହ ମେଳ ହେବ ଏମିତି ଡିଜାଇନ୍ ଅଛି। ତଳେ ଥିବା ବିକଳ୍ପଗୁଡିକୁ "
+"ଦେଖନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଶୈଳୀସହ ମେଳ ହେଉଥିବା ଗୋଟିଏ ଟେମ୍ପ୍ଲେଟ୍ ଚୟନ କରନ୍ତୁ।"
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1967,10 @@ msgid "Icon"
 msgstr "ଆଇକନ୍"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "ଆବେଦନକାରୀ ଟ୍ରାକିଂ ସିଷ୍ଟମ ପାଇଁ ଖାଲି ସ୍ଥାନ ଚିହ୍ନଟ କରନ୍ତୁ ଏବଂ କେବଳ ଉଚ୍ଚ-ଆତ୍ମବିଶ୍ୱାସୀ କୀୱାର୍ଡ ଉନ୍ନତି ପ୍ରୟୋଗ କରନ୍ତୁ।"
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "ଆବେଦନକାରୀ ଟ୍ରାକିଂ ସିଷ୍ଟମ ପାଇଁ ଖାଲି ସ୍ଥାନ ଚିହ୍ନଟ କରନ୍ତୁ ଏବଂ କେବଳ "
+"ଉଚ୍ଚ-ଆତ୍ମବିଶ୍ୱାସୀ କୀୱାର୍ଡ ଉନ୍ନତି ପ୍ରୟୋଗ କରନ୍ତୁ।"
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1989,10 @@ msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଆୟାତ ହେଉଛି
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "ଆମଦାନି କରାଯାଉଛି…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2057,10 @@ msgstr "ଇଟାଲିକ୍"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "ଜାପାନୀ"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2091,7 +2245,8 @@ msgstr "ଏଜେଣ୍ଟ ୱାର୍କସ୍ପେସ୍ ଲୋଡ୍ ହେ
 
 #: src/dialogs/resume/import.tsx
 msgid "Loading AI providers. Please try again in a moment."
-msgstr "AI ପ୍ରଦାନକାରୀଙ୍କୁ ଲୋଡ୍ କରାଯାଉଛି। ଦୟାକରି କିଛି ସମୟ ମଧ୍ୟରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+msgstr "AI ପ୍ରଦାନକାରୀଙ୍କୁ ଲୋଡ୍ କରାଯାଉଛି। ଦୟାକରି କିଛି ସମୟ ମଧ୍ୟରେ ପୁଣି ଚେଷ୍ଟା "
+"କରନ୍ତୁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 #: src/routes/agent/-components/new-thread-setup.tsx
@@ -2155,8 +2310,10 @@ msgid "Main navigation"
 msgstr "ମୁଖ୍ୟ ନାଭିଗେସନ୍"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "ଅଭିଜ୍ଞତା ବିଭାଗକୁ ଅଧିକ ଫଳାଫଳ-ଭିତ୍ତିକ କରନ୍ତୁ ଏବଂ ଅସ୍ପଷ୍ଟ ଦାୟିତ୍ୱ ଦୂର କରନ୍ତୁ।"
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "ଅଭିଜ୍ଞତା ବିଭାଗକୁ ଅଧିକ ଫଳାଫଳ-ଭିତ୍ତିକ କରନ୍ତୁ ଏବଂ ଅସ୍ପଷ୍ଟ ଦାୟିତ୍ୱ ଦୂର "
+"କରନ୍ତୁ।"
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2335,10 @@ msgstr "ମାର୍ଜିନ୍ (ଅନୁପ୍ରାସ୍ଥିତ)"
 msgid "Margin (Vertical)"
 msgstr "ମାର୍ଜିନ୍ (ଉର୍ଦ୍ଧ୍ୱାଧର)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2348,10 @@ msgstr "ମଧ୍ୟମ"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2396,10 @@ msgid "Network"
 msgstr "ନେଟୱର୍କ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "ନୂତନ ବିଶେଷତା ନିରନ୍ତର ଭାବେ ଯୋଡାଯାଉଛି ଏବଂ ଉନ୍ନତି କରାଯାଉଛି, ସେହିପରି ଯଥା ସମୟରେ ଫେରି ଯାଞ୍ଚ କରନ୍ତୁ।"
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "ନୂତନ ବିଶେଷତା ନିରନ୍ତର ଭାବେ ଯୋଡାଯାଉଛି ଏବଂ ଉନ୍ନତି କରାଯାଉଛି, ସେହିପରି ଯଥା "
+"ସମୟରେ ଫେରି ଯାଞ୍ଚ କରନ୍ତୁ।"
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2431,10 @@ msgstr "ବିଜ୍ଞାପନ ନାହିଁ, ଟ୍ରାକିଂ ନା�
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "AI ପ୍ରଦାନକାରୀରୁ କୌଣସି ତଥ୍ୟ ଫେରିଆସିଲା ନାହିଁ।"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2526,14 @@ msgid "opens in new tab"
 msgstr "ନୂତନ ଟାବ୍‌ରେ ଖୋଲେ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "ଇଚ୍ଛାକୃତ ଭାବେ, ଏକ ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ ଯାହାଦ୍ୱାରା କେବଳ ପାସୱାର୍ଡ ଥିବା ଲୋକମାନେ ଲିଙ୍କ ମାଧ୍ୟମରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଦେଖିପାରିବେ।"
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "ଇଚ୍ଛାକୃତ ଭାବେ, ଏକ ପାସୱାର୍ଡ ସେଟ୍ କରନ୍ତୁ ଯାହାଦ୍ୱାରା କେବଳ ପାସୱାର୍ଡ ଥିବା "
+"ଲୋକମାନେ ଲିଙ୍କ ମାଧ୍ୟମରେ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ଦେଖିପାରିବେ।"
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "କିମ୍ବା ସହ ଜାରି ରଖନ୍ତୁ"
 
@@ -2443,6 +2617,10 @@ msgstr "ପାସୱାର୍ଡ ସୁରକ୍ଷା ଅସକ୍ରିୟ କ
 msgid "Password protection has been enabled."
 msgstr "ପାସୱାର୍ଡ ସୁରକ୍ଷା ସକ୍ରିୟ କରାଯାଇଛି।"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "ପ୍ୟାଚ୍ ଲାଗୁ କରାଯାଇଛି"
@@ -2484,8 +2662,10 @@ msgid "Persian"
 msgstr "ପର୍ସିଆନ୍"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "ଆପଣଙ୍କ ଅନୁସାରେ ରଙ୍ଗ, ଫଣ୍ଟ କିମ୍ବା ଡିଜାଇନ୍ ବ୍ୟବହାର କରି ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ବ୍ୟକ୍ତିଗତ କରନ୍ତୁ।"
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "ଆପଣଙ୍କ ଅନୁସାରେ ରଙ୍ଗ, ଫଣ୍ଟ କିମ୍ବା ଡିଜାଇନ୍ ବ୍ୟବହାର କରି ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ "
+"ବ୍ୟକ୍ତିଗତ କରନ୍ତୁ।"
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2681,10 @@ msgid "Please enter a new password for your account"
 msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପାଇଁ ଦୟାକରି ଏକ ନୂତନ ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "ଦୟାକରି ରେଜ୍ୟୁମେ ମାଲିକଙ୍କ ଦ୍ୱାରା ଆପଣଙ୍କ ସହ ସେୟାର କରାଯାଇଥିବା ପାସୱାର୍ଡ ପ୍ରବେଶ କରନ୍ତୁ।"
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "ଦୟାକରି ରେଜ୍ୟୁମେ ମାଲିକଙ୍କ ଦ୍ୱାରା ଆପଣଙ୍କ ସହ ସେୟାର କରାଯାଇଥିବା ପାସୱାର୍ଡ "
+"ପ୍ରବେଶ କରନ୍ତୁ।"
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2734,20 @@ msgid "Preferences"
 msgstr "ପସନ୍ଦ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "ମୋର କ୍ୟାରିଅର ବର୍ଣ୍ଣନାକୁ ପରିବର୍ତ୍ତନ ନକରି ସ୍ପଷ୍ଟତାକୁ ଉନ୍ନତ କରୁଥିବା ଏକ ରକ୍ଷଣଶୀଳ ପ୍ୟାଚ୍ ପ୍ରସ୍ତୁତ କରନ୍ତୁ।"
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "ମୋର କ୍ୟାରିଅର ବର୍ଣ୍ଣନାକୁ ପରିବର୍ତ୍ତନ ନକରି ସ୍ପଷ୍ଟତାକୁ ଉନ୍ନତ କରୁଥିବା ଏକ "
+"ରକ୍ଷଣଶୀଳ ପ୍ୟାଚ୍ ପ୍ରସ୍ତୁତ କରନ୍ତୁ।"
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "ପ୍ରିସେଟ୍‌ଗୁଡିକ"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "ଏହି କୀୱାର୍ଡ ଯୋଡ଼ିବା କିମ୍ବା ସଂରକ୍ଷଣ କରିବା ପାଇଁ <0>{RETURN_KEY}</0> କିମ୍ବା <1>{COMMA_KEY}</1> ଦବାନ୍ତୁ।"
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "ଏହି କୀୱାର୍ଡ ଯୋଡ଼ିବା କିମ୍ବା ସଂରକ୍ଷଣ କରିବା ପାଇଁ <0>{RETURN_KEY}</0> "
+"କିମ୍ବା <1>{COMMA_KEY}</1> ଦବାନ୍ତୁ।"
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2789,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ଅନଧିକୃତ ଆକ୍ସେସ୍ ଠାରୁ ପାସୱାର୍ଡ ଦ୍ୱାରା ସୁରକ୍ଷିତ କରନ୍ତୁ"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "ପାସୱାର୍ଡ ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସୁରକ୍ଷିତ କରନ୍ତୁ, ଏବଂ କେବଳ ପାସୱାର୍ଡ ଥିବା ଲୋକମାନଙ୍କୁ ଏହା ଦେଖିବାକୁ ଦିଅନ୍ତୁ।"
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "ପାସୱାର୍ଡ ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସୁରକ୍ଷିତ କରନ୍ତୁ, ଏବଂ କେବଳ ପାସୱାର୍ଡ ଥିବା "
+"ଲୋକମାନଙ୍କୁ ଏହା ଦେଖିବାକୁ ଦିଅନ୍ତୁ।"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2812,10 @@ msgstr "ପ୍ରକାଶନଗୁଡିକ"
 msgid "Publisher"
 msgstr "ପ୍ରକାଶକ"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - ହୋମ୍ପେଜ୍‌କୁ ଯାଆନ୍ତୁ"
@@ -2634,24 +2826,47 @@ msgid "Reactive Resume (JSON)"
 msgstr "Reactive Resume (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume ସଜିବ ସମୁଦାୟ ଦ୍ୱାରା ନିରନ୍ତର ଭାବେ ବଢ଼ିବାକୁ ଲାଗିଛି। ଏହି ପ୍ରକଳ୍ପ ଏକ ଆନେକ ବ୍ୟକ୍ତିଙ୍କୁ କୃତଜ୍ଞ ଯେଉଁମାନେ ଏହାକୁ ଭଲ କରିବାକୁ ତାଙ୍କର ସମୟ ଏବଂ ଦକ୍ଷତା ଦାନ କରିଛନ୍ତି। ଆମେ ସେହି କୋଡର୍‌ମାନଙ୍କୁ ଉତ୍ସବ କରୁଛୁ ଯେଉଁମାନେ GitHub ରେ ଏହାର ବିଶେଷତାଗୁଡିକୁ ଉନ୍ନତ କରିଛନ୍ତି, ସେହି ଭାଷାବିଦ୍‌ମାନେ ଯାହାଙ୍କ Crowdin ରେ ଅନୁବାଦ ଏହାକୁ ବିସ୍ତୃତ ସ୍ୱର୍ଣ୍ଣମଧ୍ୟମ ପାଇଁ ପହଁଚାଇଛି, ଏବଂ ସେମାନେ ଯେଉଁମାନେ ଏହାର ଅବିରତ ବିକାଶକୁ ସମର୍ଥନ କରିବାକୁ ଦାନ କରିଛନ୍ତି।"
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume ସଜିବ ସମୁଦାୟ ଦ୍ୱାରା ନିରନ୍ତର ଭାବେ ବଢ଼ିବାକୁ ଲାଗିଛି। ଏହି "
+"ପ୍ରକଳ୍ପ ଏକ ଆନେକ ବ୍ୟକ୍ତିଙ୍କୁ କୃତଜ୍ଞ ଯେଉଁମାନେ ଏହାକୁ ଭଲ କରିବାକୁ ତାଙ୍କର ସମୟ "
+"ଏବଂ ଦକ୍ଷତା ଦାନ କରିଛନ୍ତି। ଆମେ ସେହି କୋଡର୍‌ମାନଙ୍କୁ ଉତ୍ସବ କରୁଛୁ ଯେଉଁମାନେ "
+"GitHub ରେ ଏହାର ବିଶେଷତାଗୁଡିକୁ ଉନ୍ନତ କରିଛନ୍ତି, ସେହି ଭାଷାବିଦ୍‌ମାନେ ଯାହାଙ୍କ "
+"Crowdin ରେ ଅନୁବାଦ ଏହାକୁ ବିସ୍ତୃତ ସ୍ୱର୍ଣ୍ଣମଧ୍ୟମ ପାଇଁ ପହଁଚାଇଛି, ଏବଂ ସେମାନେ "
+"ଯେଉଁମାନେ ଏହାର ଅବିରତ ବିକାଶକୁ ସମର୍ଥନ କରିବାକୁ ଦାନ କରିଛନ୍ତି।"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ପ୍ରକଳ୍ପ, ଭଲପାଇବା ସହିତ ନିର୍ମିତ ଏବଂ ମୋ ଏବଂ ଗୋଟିଏ ଅବଦାନକାରୀ ସମୁଦାୟ ଦ୍ୱାରା ପରିଚାଳିତ। ଆପଣଙ୍କ ଦାନ ଆଲୋକ ଜଳି ରହିବାକୁ ଏବଂ କୋଡ୍ ପ୍ରବାହିତ ରହିବାକୁ ସାହାଯ୍ୟ କରେ।"
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ପ୍ରକଳ୍ପ, ଭଲପାଇବା ସହିତ ନିର୍ମିତ "
+"ଏବଂ ମୋ ଏବଂ ଗୋଟିଏ ଅବଦାନକାରୀ ସମୁଦାୟ ଦ୍ୱାରା ପରିଚାଳିତ। ଆପଣଙ୍କ ଦାନ ଆଲୋକ ଜଳି "
+"ରହିବାକୁ ଏବଂ କୋଡ୍ ପ୍ରବାହିତ ରହିବାକୁ ସାହାଯ୍ୟ କରେ।"
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ରେଜ୍ୟୁମେ ବିଲ୍ଡର, ଯାହା ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ତିଆରି, ଅଦ୍ୟତନ ଏବଂ ସେୟାର କରିବା ପ୍ରକ୍ରିୟାକୁ ସହଜ କରେ।"
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume ଏକ ନିଶୁଳ୍କ ଏବଂ ଖୋଲା‑ମୂଳ ରେଜ୍ୟୁମେ ବିଲ୍ଡର, ଯାହା ଆପଣଙ୍କ "
+"ରେଜ୍ୟୁମେ ତିଆରି, ଅଦ୍ୟତନ ଏବଂ ସେୟାର କରିବା ପ୍ରକ୍ରିୟାକୁ ସହଜ କରେ।"
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "ପ୍ରତିକ୍ରିୟାଶୀଳ ରିଜ୍ୟୁମ୍ ମାଗଣା ଏବଂ ଖୋଲା ଉତ୍ସ। ଯଦି ଏହା ଆପଣଙ୍କୁ ସାହାଯ୍ୟ କରିଛି, ଦୟାକରି ଦାନ କରିବାକୁ ବିଚାର କରନ୍ତୁ।"
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "ପ୍ରତିକ୍ରିୟାଶୀଳ ରିଜ୍ୟୁମ୍ ମାଗଣା ଏବଂ ଖୋଲା ଉତ୍ସ। ଯଦି ଏହା ଆପଣଙ୍କୁ ସାହାଯ୍ୟ "
+"କରିଛି, ଦୟାକରି ଦାନ କରିବାକୁ ବିଚାର କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume ଖୋଲା‑ମୂଳ, ଗୋପନୀୟତା‑କେନ୍ଦ୍ରିତ ଏବଂ ସଂପୂର୍ଣ୍ଣ ଭାବରେ ନିଶୁଳ୍କ। ଅନ୍ୟ ରେଜ୍ୟୁମେ ବିଲ୍ଡରଗୁଡିକ ଭଳି ଏହା ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ, ଆପଣଙ୍କ ତଥ୍ୟକୁ ଟ୍ରାକ୍ କରେ ନାହିଁ, କିମ୍ବା ପେୱାଲ୍ ପଛରେ ବିଶେଷତାଗୁଡିକୁ ଆଟକାଇ ରଖେ ନାହିଁ।"
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume ଖୋଲା‑ମୂଳ, ଗୋପନୀୟତା‑କେନ୍ଦ୍ରିତ ଏବଂ ସଂପୂର୍ଣ୍ଣ ଭାବରେ "
+"ନିଶୁଳ୍କ। ଅନ୍ୟ ରେଜ୍ୟୁମେ ବିଲ୍ଡରଗୁଡିକ ଭଳି ଏହା ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ, ଆପଣଙ୍କ "
+"ତଥ୍ୟକୁ ଟ୍ରାକ୍ କରେ ନାହିଁ, କିମ୍ବା ପେୱାଲ୍ ପଛରେ ବିଶେଷତାଗୁଡିକୁ ଆଟକାଇ ରଖେ "
+"ନାହିଁ।"
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2980,10 @@ msgid "Restore"
 msgstr "ପୁନଃସ୍ଥାପନ କରନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "ଏହି ପ୍ୟାଚ୍ ପୂର୍ବରୁ ଥିବା ରିଜ୍ୟୁମ୍ ପୁନଃସ୍ଥାପିତ କରିବେ କି? ଏହା ଏହି ପ୍ୟାଚ୍ ଏବଂ ଏହା ପରେ ଲାଗୁ ହୋଇଥିବା ଯେକୌଣସି ପ୍ୟାଚ୍‌କୁ ରୋଲ୍‌ବ୍ୟାକ୍ କରିବ।"
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "ଏହି ପ୍ୟାଚ୍ ପୂର୍ବରୁ ଥିବା ରିଜ୍ୟୁମ୍ ପୁନଃସ୍ଥାପିତ କରିବେ କି? ଏହା ଏହି ପ୍ୟାଚ୍ "
+"ଏବଂ ଏହା ପରେ ଲାଗୁ ହୋଇଥିବା ଯେକୌଣସି ପ୍ୟାଚ୍‌କୁ ରୋଲ୍‌ବ୍ୟାକ୍ କରିବ।"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +3014,22 @@ msgid "Retry"
 msgstr "ପୁନଃଚେଷ୍ଟା କରନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "ଚାକିରି ବର୍ଣ୍ଣନା ସହିତ ଜୀବନ ଜୀବିକା ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ଅନିଶ୍ଚିତ ବିଭାଗ ପରିବର୍ତ୍ତନ କରିବା ପୂର୍ବରୁ ମୋତେ ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ।"
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "ଚାକିରି ବର୍ଣ୍ଣନା ସହିତ ଜୀବନ ଜୀବିକା ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ଅନିଶ୍ଚିତ ବିଭାଗ "
+"ପରିବର୍ତ୍ତନ କରିବା ପୂର୍ବରୁ ମୋତେ ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ।"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "ସାଧାରଣ ଶବ୍ଦ ନ ଶୁଣାଇ ଜଣେ ବରିଷ୍ଠ ଇଞ୍ଜିନିୟରିଂ ପରିଚାଳକ ଭୂମିକାକୁ ଲକ୍ଷ୍ୟ କରି ସାରାଂଶକୁ ପୁନଃନିର୍ମାଣ କରନ୍ତୁ।"
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "ସାଧାରଣ ଶବ୍ଦ ନ ଶୁଣାଇ ଜଣେ ବରିଷ୍ଠ ଇଞ୍ଜିନିୟରିଂ ପରିଚାଳକ ଭୂମିକାକୁ ଲକ୍ଷ୍ୟ କରି "
+"ସାରାଂଶକୁ ପୁନଃନିର୍ମାଣ କରନ୍ତୁ।"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "ଏକ ଷ୍ଟାର୍ଟଅପ୍ ପ୍ରତିଷ୍ଠାତା-ରୁ-ଉତ୍ପାଦ-ନେତା ପରିବର୍ତ୍ତନ ପାଇଁ ଏହି ରିଜ୍ୟୁମକୁ ପୁନଃଲେଖନ କରନ୍ତୁ ଯାହା ସ୍ପଷ୍ଟ ବ୍ୟବସାୟିକ ପ୍ରଭାବ ପକାଇବ।"
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "ଏକ ଷ୍ଟାର୍ଟଅପ୍ ପ୍ରତିଷ୍ଠାତା-ରୁ-ଉତ୍ପାଦ-ନେତା ପରିବର୍ତ୍ତନ ପାଇଁ ଏହି ରିଜ୍ୟୁମକୁ "
+"ପୁନଃଲେଖନ କରନ୍ତୁ ଯାହା ସ୍ପଷ୍ଟ ବ୍ୟବସାୟିକ ପ୍ରଭାବ ପକାଇବ।"
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3056,10 @@ msgid "rules"
 msgstr "ନିୟମ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "ସ୍କୋରକାର୍ଡ, ଶକ୍ତି ଏବଂ ପ୍ରାଥମିକତାଭିତ୍ତିକ ପରାମର୍ଶ ପାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ରଥମ ବିଶ୍ଳେଷଣ ଚଲାନ୍ତୁ।"
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "ସ୍କୋରକାର୍ଡ, ଶକ୍ତି ଏବଂ ପ୍ରାଥମିକତାଭିତ୍ତିକ ପରାମର୍ଶ ପାଇବା ପାଇଁ ଆପଣଙ୍କ ପ୍ରଥମ "
+"ବିଶ୍ଳେଷଣ ଚଲାନ୍ତୁ।"
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3095,11 @@ msgid "Save Provider"
 msgstr "ସେଭ୍ ପ୍ରଦାତା"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "ତଳେ ଥିବା QR କୋଡ୍‌ଟିକୁ ଆପଣଙ୍କ ପସନ୍ଦର ପରିଚୟ ପ୍ରମାଣିକରଣ ଆପ୍‌ ସହ ସ୍କାନ୍ କରନ୍ତୁ। ଆପଣ ତଳେ ଥିବା ଗୁପ୍ତ ସଙ୍କେତକୁ କପି କରି ଆପଣଙ୍କ ଆପ୍‌ରେ ପେଷ୍ଟ କରି ପାରିବେ।"
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "ତଳେ ଥିବା QR କୋଡ୍‌ଟିକୁ ଆପଣଙ୍କ ପସନ୍ଦର ପରିଚୟ ପ୍ରମାଣିକରଣ ଆପ୍‌ ସହ ସ୍କାନ୍ "
+"କରନ୍ତୁ। ଆପଣ ତଳେ ଥିବା ଗୁପ୍ତ ସଙ୍କେତକୁ କପି କରି ଆପଣଙ୍କ ଆପ୍‌ରେ ପେଷ୍ଟ କରି "
+"ପାରିବେ।"
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3142,7 @@ msgid "Section Type"
 msgstr "ବିଭାଗ ପ୍ରକାର"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "ଏକ ରିଜ୍ୟୁମ୍ ଚୟନ କରନ୍ତୁ"
 
@@ -2983,7 +3212,8 @@ msgstr "ଛାୟା ପ୍ରସ୍ଥ"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Share your resume with a public URL, and let others view it."
-msgstr "ସାର୍ବଜନିକ URL ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସେୟାର କରନ୍ତୁ, ଏବଂ ଅନ୍ୟମାନଙ୍କୁ ଏହାକୁ ଦେଖିବାକୁ ଦିଅନ୍ତୁ।"
+msgstr "ସାର୍ବଜନିକ URL ସହ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସେୟାର କରନ୍ତୁ, ଏବଂ ଅନ୍ୟମାନଙ୍କୁ ଏହାକୁ "
+"ଦେଖିବାକୁ ଦିଅନ୍ତୁ।"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Shareable Links"
@@ -3078,27 +3308,42 @@ msgid "Signing up..."
 msgstr "ସାଇନ୍ ଅପ୍ ହେଉଛି..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "ଏକ ମ୍ୟାଜେଣ୍ଟା ବାମ ବର୍ଡର୍ ଆକ୍ସେଣ୍ଟ ସହ ଏକକ‑କଲମ୍; ପ୍ରବେଶ‑ସ୍ତର କିମ୍ବା ଇଣ୍ଟର୍ନଶିପ୍ ଆବେଦନ ପାଇଁ ସଂକ୍ଷିପ୍ତ ଏବଂ କାର୍ଯ୍ୟକ୍ଷମ।"
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "ଏକ ମ୍ୟାଜେଣ୍ଟା ବାମ ବର୍ଡର୍ ଆକ୍ସେଣ୍ଟ ସହ ଏକକ‑କଲମ୍; ପ୍ରବେଶ‑ସ୍ତର କିମ୍ବା "
+"ଇଣ୍ଟର୍ନଶିପ୍ ଆବେଦନ ପାଇଁ ସଂକ୍ଷିପ୍ତ ଏବଂ କାର୍ଯ୍ୟକ୍ଷମ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "ଅତ୍ୟନ୍ତ ଲଘୁ ଶୀର୍ଷ ହେଡର୍ ଏବଂ ଅଧିକ ଖାଲି ସ୍ଥାନ ସହ ଏକକ‑କଲମ୍; ଡିଜାଇନର୍ କିମ୍ବା ବିଷୟବସ୍ତୁ ସୃଷ୍ଟାମାନଙ୍କ ପାଇଁ ସଫା ଏବଂ ଆଧୁନିକ।"
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "ଅତ୍ୟନ୍ତ ଲଘୁ ଶୀର୍ଷ ହେଡର୍ ଏବଂ ଅଧିକ ଖାଲି ସ୍ଥାନ ସହ ଏକକ‑କଲମ୍; ଡିଜାଇନର୍ "
+"କିମ୍ବା ବିଷୟବସ୍ତୁ ସୃଷ୍ଟାମାନଙ୍କ ପାଇଁ ସଫା ଏବଂ ଆଧୁନିକ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "ସାଇଡବାର୍ ଏବଂ ସଫା ଗ୍ରିଡ୍ ଲେଆଉଟ୍ ସହ ଏକକ‑କଲମ୍; କୌଣସି ପେଶାଜୀବୀ କିମ୍ବା ଟେକ୍ନିକାଲ୍ ଭୂମିକା ପାଇଁ ବହୁଦ୍ଦେଶୀୟ।"
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "ସାଇଡବାର୍ ଏବଂ ସଫା ଗ୍ରିଡ୍ ଲେଆଉଟ୍ ସହ ଏକକ‑କଲମ୍; କୌଣସି ପେଶାଜୀବୀ କିମ୍ବା "
+"ଟେକ୍ନିକାଲ୍ ଭୂମିକା ପାଇଁ ବହୁଦ୍ଦେଶୀୟ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "ଇନ୍‌ଲାଇନ୍ ତିନି-ସ୍ତମ୍ଭ ଏଣ୍ଟ୍ରି ହେଡର୍ (ପଦବୀ · ସଂସ୍ଥା · ସମୟାବଧି) ସହ ଏକକ-ସ୍ତମ୍ଭ; ସଂକ୍ଷିପ୍ତ ଏବଂ ATS-ଅନୁକୂଳ, ଏସିଆଇ ରେଜ୍ୟୁମେ ପ୍ରଚଳନ (CN/JP/KR) ପାଇଁ ବହୁତ ଉପଯୁକ୍ତ।"
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "ଇନ୍‌ଲାଇନ୍ ତିନି-ସ୍ତମ୍ଭ ଏଣ୍ଟ୍ରି ହେଡର୍ (ପଦବୀ · ସଂସ୍ଥା · ସମୟାବଧି) ସହ "
+"ଏକକ-ସ୍ତମ୍ଭ; ସଂକ୍ଷିପ୍ତ ଏବଂ ATS-ଅନୁକୂଳ, ଏସିଆଇ ରେଜ୍ୟୁମେ ପ୍ରଚଳନ (CN/JP/KR) "
+"ପାଇଁ ବହୁତ ଉପଯୁକ୍ତ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାରେ ବଡ଼ ଅକ୍ଷର ବିଭାଗ ଶୀର୍ଷକ ଏବଂ ଏକ ପ୍ରାଥମିକ ରଙ୍ଗର ଶୀର୍ଷ ନିୟମ ସହିତ ଏକକ ସ୍ତମ୍ଭ; କାର୍ଯ୍ୟନିର୍ବାହୀ, ପରାମର୍ଶଦାତା, କିମ୍ବା ଷ୍ଟାର୍ଟଅପ୍ ରିଜ୍ୟୁମ୍ ପାଇଁ ପଲିଶ୍ କରାଯାଇଛି।"
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାରେ ବଡ଼ ଅକ୍ଷର ବିଭାଗ ଶୀର୍ଷକ ଏବଂ ଏକ ପ୍ରାଥମିକ ରଙ୍ଗର ଶୀର୍ଷ "
+"ନିୟମ ସହିତ ଏକକ ସ୍ତମ୍ଭ; କାର୍ଯ୍ୟନିର୍ବାହୀ, ପରାମର୍ଶଦାତା, କିମ୍ବା ଷ୍ଟାର୍ଟଅପ୍ "
+"ରିଜ୍ୟୁମ୍ ପାଇଁ ପଲିଶ୍ କରାଯାଇଛି।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
 msgstr "ଏକକ‑କଲମ୍; ବରିଷ୍ଠ କିମ୍ବା ଉଦ୍ୟମ‑ସ୍ତରର ପଦବୀମାନଙ୍କ ପାଇଁ ମଜାଇଦାର ଏବଂ ଗୁଭୀର।"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
@@ -3272,11 +3517,34 @@ msgstr "ଟ୍ୟାଗଗୁଡିକ"
 
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
-msgstr "ଟ୍ୟାଗଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ କୀୱାର୍ଡ ଦ୍ୱାରା ବର୍ଗୀକୃତ କରିବାକୁ ବ୍ୟବହାର କରିହୋଇପାରେ।"
+msgstr "ଟ୍ୟାଗଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ କୀୱାର୍ଡ ଦ୍ୱାରା ବର୍ଗୀକୃତ କରିବାକୁ ବ୍ୟବହାର "
+"କରିହୋଇପାରେ।"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "ଏହି ରିଜ୍ୟୁମକୁ ପ୍ରଡକ୍ଟ ମ୍ୟାନେଜର ଚାକିରି ବର୍ଣ୍ଣନା ଅନୁସାରେ ସଜାନ୍ତୁ ଏବଂ ରୋଡମ୍ୟାପ୍ ମାଲିକାନା, ଅଂଶୀଦାରଙ୍କ ଯୋଗାଯୋଗ ଏବଂ ମାପଯୋଗ୍ୟ ଲଞ୍ଚ ଫଳାଫଳ ଉପରେ ଗୁରୁତ୍ୱ ଦିଅନ୍ତୁ।"
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "ଏହି ରିଜ୍ୟୁମକୁ ପ୍ରଡକ୍ଟ ମ୍ୟାନେଜର ଚାକିରି ବର୍ଣ୍ଣନା ଅନୁସାରେ ସଜାନ୍ତୁ ଏବଂ "
+"ରୋଡମ୍ୟାପ୍ ମାଲିକାନା, ଅଂଶୀଦାରଙ୍କ ଯୋଗାଯୋଗ ଏବଂ ମାପଯୋଗ୍ୟ ଲଞ୍ଚ ଫଳାଫଳ ଉପରେ "
+"ଗୁରୁତ୍ୱ ଦିଅନ୍ତୁ।"
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,8 +3601,10 @@ msgid "The API key has been deleted successfully."
 msgstr "API କି ସଫଳତାର ସହ ବିଲୋପ କରାଯାଇଛି।"
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "API କି ବିଲୋପ କରାଯାଇବା ପରେ ଆପଣଙ୍କ ତଥ୍ୟକୁ ଆରମ୍ଭରୁ ଆକ୍ସେସ୍ କରିପାରିବ ନାହିଁ। ଏହି କାର୍ଯ୍ୟ ପୁନଃ କରିହୋଇପାରିବ ନାହିଁ।"
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "API କି ବିଲୋପ କରାଯାଇବା ପରେ ଆପଣଙ୍କ ତଥ୍ୟକୁ ଆରମ୍ଭରୁ ଆକ୍ସେସ୍ କରିପାରିବ ନାହିଁ। "
+"ଏହି କାର୍ଯ୍ୟ ପୁନଃ କରିହୋଇପାରିବ ନାହିଁ।"
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3344,7 +3614,8 @@ msgstr "ଆପଣ ଯେ କମାଣ୍ଡଟି ଖୋଜୁଛନ୍ତି �
 #. Error shown when AI parsing returns invalid resume structure during import
 #: src/dialogs/resume/import.tsx
 msgid "The imported file could not be parsed into a valid resume."
-msgstr "ଆମଦାନି କରାଯାଇଥିବା ଫାଇଲ୍‌ଟିକୁ ଏକ ବୈଧ ରେଜ୍ୟୁମେରେ parse କରାଯାଇପାରିଲା ନାହିଁ।"
+msgstr "ଆମଦାନି କରାଯାଇଥିବା ଫାଇଲ୍‌ଟିକୁ ଏକ ବୈଧ ରେଜ୍ୟୁମେରେ parse କରାଯାଇପାରିଲା "
+"ନାହିଁ।"
 
 #: src/features/auth/pages/resume-password.tsx
 msgid "The password you entered is incorrect"
@@ -3360,7 +3631,8 @@ msgstr "ଆପଣ ଦେଇଥିବା URL ଟି ସଠିକ୍ ନୁହେ�
 
 #: src/routes/agent/$threadId.tsx
 msgid "The working resume was deleted. This thread is read-only."
-msgstr "କାର୍ଯ୍ୟ କରୁଥିବା ରିଜ୍ୟୁମକୁ ଡିଲିଟ୍ କରିଦିଆଗଲା। ଏହି ଥ୍ରେଡ୍ କେବଳ ପଢ଼ିବା ପାଇଁ ଅଟେ।"
+msgstr "କାର୍ଯ୍ୟ କରୁଥିବା ରିଜ୍ୟୁମକୁ ଡିଲିଟ୍ କରିଦିଆଗଲା। ଏହି ଥ୍ରେଡ୍ କେବଳ ପଢ଼ିବା ପାଇଁ "
+"ଅଟେ।"
 
 #. Menu item that opens appearance theme selection submenu
 #: src/features/command-palette/pages/preferences/theme.tsx
@@ -3371,7 +3643,8 @@ msgstr "ଥିମ୍"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Then, enter the 6 digit code that the app provides to continue."
-msgstr "ତାପରେ, ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଆପ୍ ଯାହା 6 ଅଙ୍କର କୋଡ୍ ଯୋଗାଇ ଦେଉଛି ସେଥିରେ ପ୍ରବେଶ କରନ୍ତୁ।"
+msgstr "ତାପରେ, ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଆପ୍ ଯାହା 6 ଅଙ୍କର କୋଡ୍ ଯୋଗାଇ ଦେଉଛି ସେଥିରେ ପ୍ରବେଶ "
+"କରନ୍ତୁ।"
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
@@ -3397,39 +3670,55 @@ msgstr "ଏହି କାର୍ଯ୍ୟ ପୁନଃ କରିହୋଇପାର
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "ଏହି କାର୍ଯ୍ୟ ପୁନଃ କରିହୋଇପାରିବ ନାହିଁ। ଆପଣଙ୍କ ସମସ୍ତ ତଥ୍ୟ ସ୍ଥାୟୀଭାବରେ ବିଲୋପ ହେବ।"
+msgstr "ଏହି କାର୍ଯ୍ୟ ପୁନଃ କରିହୋଇପାରିବ ନାହିଁ। ଆପଣଙ୍କ ସମସ୍ତ ତଥ୍ୟ ସ୍ଥାୟୀଭାବରେ ବିଲୋପ "
+"ହେବ।"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "ଏହି କାର୍ଯ୍ୟକୁ ପୂର୍ବବତ୍ କରାଯାଇପାରିବ ନାହିଁ। ବାର୍ତ୍ତାଳାପ ମେସେଜ୍ ଏବଂ ଅପଲୋଡ୍ ହୋଇଥିବା ଆଟାଚମେଣ୍ଟଗୁଡ଼ିକୁ କାଢ଼ି ଦିଆଯିବ। କାର୍ଯ୍ୟରତ ରିଜ୍ୟୁମ୍ ଡ୍ରାଫ୍ଟ ଆପଣଙ୍କ ଡ୍ୟାସବୋର୍ଡରେ ରହିଛି ଏବଂ ଏହାକୁ ପୃଥକ ଭାବରେ ଡିଲିଟ୍ କରାଯାଇପାରିବ।"
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "ଏହି କାର୍ଯ୍ୟକୁ ପୂର୍ବବତ୍ କରାଯାଇପାରିବ ନାହିଁ। ବାର୍ତ୍ତାଳାପ ମେସେଜ୍ ଏବଂ ଅପଲୋଡ୍ "
+"ହୋଇଥିବା ଆଟାଚମେଣ୍ଟଗୁଡ଼ିକୁ କାଢ଼ି ଦିଆଯିବ। କାର୍ଯ୍ୟରତ ରିଜ୍ୟୁମ୍ ଡ୍ରାଫ୍ଟ "
+"ଆପଣଙ୍କ ଡ୍ୟାସବୋର୍ଡରେ ରହିଛି ଏବଂ ଏହାକୁ ପୃଥକ ଭାବରେ ଡିଲିଟ୍ କରାଯାଇପାରିବ।"
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "ଏହି କାର୍ଯ୍ୟକୁ ପୂର୍ବବତ୍ କରାଯାଇପାରିବ ନାହିଁ। ମେସେଜ୍ ଏବଂ ଥ୍ରେଡ୍ ସଂଲଗ୍ନଗୁଡ଼ିକୁ ଅପସାରିତ କରାଯିବ।"
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "ଏହି କାର୍ଯ୍ୟକୁ ପୂର୍ବବତ୍ କରାଯାଇପାରିବ ନାହିଁ। ମେସେଜ୍ ଏବଂ ଥ୍ରେଡ୍ "
+"ସଂଲଗ୍ନଗୁଡ଼ିକୁ ଅପସାରିତ କରାଯିବ।"
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "ଏହି ଏଜେଣ୍ଟ ଥ୍ରେଡ୍ ଖୋଲାଯାଇପାରିଲା ନାହିଁ।"
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "ଏହି ବୈଶିଷ୍ଟ୍ୟ ପାଇଁ ଏକ ପରୀକ୍ଷିତ AI ପ୍ରଦାତା ଆବଶ୍ୟକ। ଦୟାକରି ସେଟିଂସରେ ଗୋଟିଏ ଯୋଡନ୍ତୁ।"
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "ଏହି ବୈଶିଷ୍ଟ୍ୟ ପାଇଁ ଏକ ପରୀକ୍ଷିତ AI ପ୍ରଦାତା ଆବଶ୍ୟକ। ଦୟାକରି ସେଟିଂସରେ ଗୋଟିଏ "
+"ଯୋଡନ୍ତୁ।"
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "ଏହା ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ପାଇଁ URL‑ଫ୍ରେଣ୍ଡଲି ନାମ।"
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "AI ପ୍ରଦାନକାରୀଙ୍କ ପ୍ରତିକ୍ରିୟା ଉପରେ ନିର୍ଭର କରି, ଏହାକୁ କିଛି ମିନିଟ୍ ଲାଗିପାରେ। ଦୟାକରି ଉଇଣ୍ଡୋଟିକୁ ବନ୍ଦ କରନ୍ତୁ ନାହିଁ କିମ୍ବା ପେଜ୍‌ଟିକୁ ରିଫ୍ରେଶ କରନ୍ତୁ ନାହିଁ।"
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "AI ପ୍ରଦାନକାରୀଙ୍କ ପ୍ରତିକ୍ରିୟା ଉପରେ ନିର୍ଭର କରି, ଏହାକୁ କିଛି ମିନିଟ୍ "
+"ଲାଗିପାରେ। ଦୟାକରି ଉଇଣ୍ଡୋଟିକୁ ବନ୍ଦ କରନ୍ତୁ ନାହିଁ କିମ୍ବା ପେଜ୍‌ଟିକୁ ରିଫ୍ରେଶ "
+"କରନ୍ତୁ ନାହିଁ।"
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "ଏହି ରେଜ୍ୟୁମେଟି ଲକ୍ ହୋଇଛି ଏବଂ ଅଦ୍ୟତନ କରିହୋଇପାରିବ ନାହିଁ।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "ଏହି ବିଭାଗଟି ଏହି ରେଜ୍ୟୁମେ ସମ୍ପର୍କିତ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଟିପ୍ପଣୀ ପାଇଁ ରଖାଯାଇଛି। ଏଠାରେ ଥିବା ବିଷୟବସ୍ତୁ ଗୋପନୀୟ ରହେ ଏବଂ ଅନ୍ୟ କାହା ସହିତ ସେୟାର ହୋଇନାହିଁ।"
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "ଏହି ବିଭାଗଟି ଏହି ରେଜ୍ୟୁମେ ସମ୍ପର୍କିତ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଟିପ୍ପଣୀ ପାଇଁ "
+"ରଖାଯାଇଛି। ଏଠାରେ ଥିବା ବିଷୟବସ୍ତୁ ଗୋପନୀୟ ରହେ ଏବଂ ଅନ୍ୟ କାହା ସହିତ ସେୟାର "
+"ହୋଇନାହିଁ।"
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3733,23 @@ msgid "This thread is read-only"
 msgstr "ଏହି ଥ୍ରେଡ୍ କେବଳ ପଢ଼ିବା ପାଇଁ ଅଟେ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "ଏହି ଥ୍ରେଡ୍ କେବଳ ପଠନଯୋଗ୍ୟ କାରଣ କାର୍ଯ୍ୟରତ ରିଜ୍ୟୁମ୍ କିମ୍ବା AI ପ୍ରଦାନକାରୀ ଉପଲବ୍ଧ ନାହିଁ।"
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "ଏହି ଥ୍ରେଡ୍ କେବଳ ପଠନଯୋଗ୍ୟ କାରଣ କାର୍ଯ୍ୟରତ ରିଜ୍ୟୁମ୍ କିମ୍ବା AI ପ୍ରଦାନକାରୀ "
+"ଉପଲବ୍ଧ ନାହିଁ।"
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "ଏହାReactive Resume API କୁ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ଏକ ନୂତନ API କି ସୃଷ୍ଟି କରିବ, ଯାହା ଯନ୍ତ୍ରଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ତଥ୍ୟ ସହ ଓହ୍ଲାହଲା କରିବାକୁ ଅନୁମତି ଦେଉଛି।"
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "ଏହାReactive Resume API କୁ ଆକ୍ସେସ୍ କରିବା ପାଇଁ ଏକ ନୂତନ API କି ସୃଷ୍ଟି "
+"କରିବ, ଯାହା ଯନ୍ତ୍ରଗୁଡିକୁ ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ତଥ୍ୟ ସହ ଓହ୍ଲାହଲା କରିବାକୁ ଅନୁମତି "
+"ଦେଉଛି।"
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "ଯଦି ଆପଣ ଅନେକ ପାସକି ରଖିବାକୁ ଯୋଜନା କରୁଛନ୍ତି, ତେବେ ପରେ ଏହାକୁ ଚିହ୍ନଟ କରିବାରେ ଏହା ସାହାଯ୍ୟ କରିବ।"
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "ଯଦି ଆପଣ ଅନେକ ପାସକି ରଖିବାକୁ ଯୋଜନା କରୁଛନ୍ତି, ତେବେ ପରେ ଏହାକୁ ଚିହ୍ନଟ "
+"କରିବାରେ ଏହା ସାହାଯ୍ୟ କରିବ।"
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,20 +3774,31 @@ msgid "Threads"
 msgstr "ଥ୍ରେଡ୍‌ଗୁଡ଼ିକ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "ଦକ୍ଷତା ବିଭାଗକୁ କଡ଼ାକଡ଼ି କରନ୍ତୁ ଯାହା ଦ୍ଵାରା ଏହା ଏକ କୀୱାର୍ଡ ଡମ୍ପ ପରି ପଢିବା ପରିବର୍ତ୍ତେ ଟାର୍ଗେଟ ଭୂମିକାକୁ ସମର୍ଥନ କରେ।"
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "ଦକ୍ଷତା ବିଭାଗକୁ କଡ଼ାକଡ଼ି କରନ୍ତୁ ଯାହା ଦ୍ଵାରା ଏହା ଏକ କୀୱାର୍ଡ ଡମ୍ପ ପରି "
+"ପଢିବା ପରିବର୍ତ୍ତେ ଟାର୍ଗେଟ ଭୂମିକାକୁ ସମର୍ଥନ କରେ।"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "Reactive Resume ସହ ଏକ ରେଜ୍ୟୁମେ ତିଆରି କରିବାର ଟାଇମଲାପ୍ସ ପ୍ରଦର୍ଶନ"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "ଟିପ୍: ଆପଣଙ୍କ API କିକୁ ଯେଉଁ ଉଦ୍ଦେଶ୍ୟ ପାଇଁ ଆପଣ ଏହାକୁ ବ୍ୟବହାର କରିବେ ତାହା ସହ ସମ୍ପର୍କିତ ନାମ ଦିଅନ୍ତୁ, ଯାହା ଆଗାମୀରେ ଏହାକୁ ଠିକ୍ ଭାବେ ପହିଚାରିତ କରିବାରେ ସାହାଯ୍ୟ କରିବ।"
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "ଟିପ୍: ଆପଣଙ୍କ API କିକୁ ଯେଉଁ ଉଦ୍ଦେଶ୍ୟ ପାଇଁ ଆପଣ ଏହାକୁ ବ୍ୟବହାର କରିବେ ତାହା "
+"ସହ ସମ୍ପର୍କିତ ନାମ ଦିଅନ୍ତୁ, ଯାହା ଆଗାମୀରେ ଏହାକୁ ଠିକ୍ ଭାବେ ପହିଚାରିତ କରିବାରେ "
+"ସାହାଯ୍ୟ କରିବ।"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
-msgstr "ଟିପ୍: ଆପଣ ଯେ ପଦବୀ ପାଇଁ ଆବେଦନ କରୁଛନ୍ତି, ତାହା ଆଧାରରେ ଆପଣ ରେଜ୍ୟୁମେକୁ ନାମ ଦେଇ ପାରିବେ।"
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
+msgstr "ଟିପ୍: ଆପଣ ଯେ ପଦବୀ ପାଇଁ ଆବେଦନ କରୁଛନ୍ତି, ତାହା ଆଧାରରେ ଆପଣ ରେଜ୍ୟୁମେକୁ ନାମ "
+"ଦେଇ ପାରିବେ।"
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -3501,8 +3808,10 @@ msgid "Title"
 msgstr "ଶିରୋନାମା"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ବିଲୋପ କରିବା ପାଇଁ, ଆପଣକୁ ନିଶ୍ଚିତିକରଣ ପାଠ୍ୟ ପ୍ରବେଶ କରି ତଳେ ଥିବା ବଟନ୍‌କୁ କ୍ଲିକ୍ କରିବାକୁ ପଡିବ।"
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ବିଲୋପ କରିବା ପାଇଁ, ଆପଣକୁ ନିଶ୍ଚିତିକରଣ ପାଠ୍ୟ ପ୍ରବେଶ କରି ତଳେ "
+"ଥିବା ବଟନ୍‌କୁ କ୍ଲିକ୍ କରିବାକୁ ପଡିବ।"
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3849,65 @@ msgid "Turkish"
 msgstr "ତୁର୍କିଶ୍"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ କେତେଥର ଦେଖାଯାଇଛି କିମ୍ବା ଡାଉନଲୋଡ୍ ହୋଇଛି ତାହାକୁ ଟ୍ରାକ୍ କରିବା ପାଇଁ ସାର୍ବଜନିକ ସେୟାରିଂ ଅନ୍ କରନ୍ତୁ। କେବଳ ଆପଣ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ସଂଖ୍ୟାତ୍ମକ ତଥ୍ୟ ଦେଖିପାରିବେ।"
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ କେତେଥର ଦେଖାଯାଇଛି କିମ୍ବା ଡାଉନଲୋଡ୍ ହୋଇଛି ତାହାକୁ ଟ୍ରାକ୍ "
+"କରିବା ପାଇଁ ସାର୍ବଜନିକ ସେୟାରିଂ ଅନ୍ କରନ୍ତୁ। କେବଳ ଆପଣ ଆପଣଙ୍କ ରେଜ୍ୟୁମେର "
+"ସଂଖ୍ୟାତ୍ମକ ତଥ୍ୟ ଦେଖିପାରିବେ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "ଦୃଢ଼ ରଙ୍ଗର ସାଇଡବାର୍ ଏବଂ କୌଶଳ ବାର୍‌ଗୁଡିକ ସହ ଦ୍ୱି‑କଲମ୍; ଯେଉଁଠାରେ ଭିଜୁଆଲ୍ ଆକର୍ଷଣ ସ୍ୱାଗତ ଯୋଗ୍ୟ, ସେଠାରେ ସୃଜନାତ୍ମକ କିମ୍ବା ପ୍ରଯୁକ୍ତି ପଦବୀ ପାଇଁ ଉତ୍ତମ।"
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "ଦୃଢ଼ ରଙ୍ଗର ସାଇଡବାର୍ ଏବଂ କୌଶଳ ବାର୍‌ଗୁଡିକ ସହ ଦ୍ୱି‑କଲମ୍; ଯେଉଁଠାରେ ଭିଜୁଆଲ୍ "
+"ଆକର୍ଷଣ ସ୍ୱାଗତ ଯୋଗ୍ୟ, ସେଠାରେ ସୃଜନାତ୍ମକ କିମ୍ବା ପ୍ରଯୁକ୍ତି ପଦବୀ ପାଇଁ ଉତ୍ତମ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "ଡାର୍କ ଟିଲ୍ ସାଇଡବାର୍ ଏବଂ କୌଶଳ ଗ୍ରିଡ୍ ସହ ଦ୍ୱି‑କଲମ୍; ଡେଭେଲପର୍, ଡାଟା ସାଇଞ୍ସଟିଷ୍ଟ କିମ୍ବା ଟେକ୍ନିକାଲ୍ PMମାନଙ୍କ ପାଇଁ ଆଧୁନିକ ଅନୁଭବ।"
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "ଡାର୍କ ଟିଲ୍ ସାଇଡବାର୍ ଏବଂ କୌଶଳ ଗ୍ରିଡ୍ ସହ ଦ୍ୱି‑କଲମ୍; ଡେଭେଲପର୍, ଡାଟା "
+"ସାଇଞ୍ସଟିଷ୍ଟ କିମ୍ବା ଟେକ୍ନିକାଲ୍ PMମାନଙ୍କ ପାଇଁ ଆଧୁନିକ ଅନୁଭବ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "ବାମ ମାର୍ଜିନ୍ ରଙ୍ଗ ସହ ଦ୍ୱି‑କଲମ୍; ସୃଜନାତ୍ମକ, ସମ୍ପାଦକୀୟ କିମ୍ବା କନିଷ୍ଠ ଭୂମିକା ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ସରଳ ଏବଂ ସହଜ।"
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "ବାମ ମାର୍ଜିନ୍ ରଙ୍ଗ ସହ ଦ୍ୱି‑କଲମ୍; ସୃଜନାତ୍ମକ, ସମ୍ପାଦକୀୟ କିମ୍ବା କନିଷ୍ଠ "
+"ଭୂମିକା ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ସରଳ ଏବଂ ସହଜ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "ନିର୍ମଳ ରଙ୍ଗର ସାଇଡବାର୍ ସହ ଦ୍ୱି‑କଲମ୍; ପୃଥିବୀସଂପର୍କିତ ଏବଂ ସାନ୍ତବ୍ୟ, ସସ୍ୟତା, ସ୍ୱାସ୍ଥ୍ୟ ସେବା କିମ୍ବା ନନ୍‑ପ୍ରଫିଟ୍ ଖାତ୍ରଗୁଡିକ ସହିତ ମେଳ ହୁଏ।"
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "ନିର୍ମଳ ରଙ୍ଗର ସାଇଡବାର୍ ସହ ଦ୍ୱି‑କଲମ୍; ପୃଥିବୀସଂପର୍କିତ ଏବଂ ସାନ୍ତବ୍ୟ, "
+"ସସ୍ୟତା, ସ୍ୱାସ୍ଥ୍ୟ ସେବା କିମ୍ବା ନନ୍‑ପ୍ରଫିଟ୍ ଖାତ୍ରଗୁଡିକ ସହିତ ମେଳ ହୁଏ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "ନରମ ହେଡର୍ ଆକ୍ସେଣ୍ଟ ଏବଂ ଗୋଲାକାର ପ୍ରୋଫାଇଲ୍ ଫୋଟୋ ସହ ଦ୍ୱି‑କଲମ୍; ମାର୍କେଟିଂ, HR, କିମ୍ବା କ୍ଲାୟେଣ୍ଟ ସମ୍ମୁଖୀ ଭୂମିକା ପାଇଁ ଉପଯୁକ୍ତ।"
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "ନରମ ହେଡର୍ ଆକ୍ସେଣ୍ଟ ଏବଂ ଗୋଲାକାର ପ୍ରୋଫାଇଲ୍ ଫୋଟୋ ସହ ଦ୍ୱି‑କଲମ୍; ମାର୍କେଟିଂ, "
+"HR, କିମ୍ବା କ୍ଲାୟେଣ୍ଟ ସମ୍ମୁଖୀ ଭୂମିକା ପାଇଁ ଉପଯୁକ୍ତ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "ଆକ୍ସେଣ୍ଟ ରଙ୍ଗ ଏବଂ ସଫା ଟାଇପୋଗ୍ରାଫି ସହ ବ୍ୟାଲେନ୍ସ୍ ଥିବା ଦ୍ୱି‑କଲମ୍; ବିଜନେସ୍ ଆନାଲିଷ୍ଟ କିମ୍ବା ଅପରେସନ୍‌ସ ଭୂମିକା ପାଇଁ ସଂତୁଳିତ ପସନ୍ଦ।"
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "ଆକ୍ସେଣ୍ଟ ରଙ୍ଗ ଏବଂ ସଫା ଟାଇପୋଗ୍ରାଫି ସହ ବ୍ୟାଲେନ୍ସ୍ ଥିବା ଦ୍ୱି‑କଲମ୍; ବିଜନେସ୍ "
+"ଆନାଲିଷ୍ଟ କିମ୍ବା ଅପରେସନ୍‌ସ ଭୂମିକା ପାଇଁ ସଂତୁଳିତ ପସନ୍ଦ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "ସୂକ୍ଷ୍ମ ବିଭାଗ ବିଭାଜକ ସହ ଦ୍ୱି‑କଲମ୍, ସଫା ଏବଂ ପେଶାଦାର; କର୍ପୋରେଟ୍, ଅର୍ଥ କିମ୍ବା କନସାଲ୍ଟିଂ ପଦବୀଗୁଡିକ ପାଇଁ ଉପଯୁକ୍ତ।"
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "ସୂକ୍ଷ୍ମ ବିଭାଗ ବିଭାଜକ ସହ ଦ୍ୱି‑କଲମ୍, ସଫା ଏବଂ ପେଶାଦାର; କର୍ପୋରେଟ୍, ଅର୍ଥ "
+"କିମ୍ବା କନସାଲ୍ଟିଂ ପଦବୀଗୁଡିକ ପାଇଁ ଉପଯୁକ୍ତ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "କୌଣସି ସଜାର ଉପାଦାନ ନଥିବା, ସ୍ୱଳ୍ପ ପାଠ୍ୟ‑ଘନତା ଓ ଲଘୁ ଦ୍ୱି‑କଲମ୍; ପାରମ୍ପରିକ ଶିଳ୍ପ କିମ୍ବା ATS‑ଭାରୀ ଆବେଦନ ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ।"
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "କୌଣସି ସଜାର ଉପାଦାନ ନଥିବା, ସ୍ୱଳ୍ପ ପାଠ୍ୟ‑ଘନତା ଓ ଲଘୁ ଦ୍ୱି‑କଲମ୍; ପାରମ୍ପରିକ "
+"ଶିଳ୍ପ କିମ୍ବା ATS‑ଭାରୀ ଆବେଦନ ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ।"
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "ହାଲୁକା ଧୂସର ସାଇଡବାର୍ ଏବଂ ସୂକ୍ଷ୍ମ ଆଇକନ୍ ସହ ଲଘୁ, ଦ୍ୱି‑କଲମ୍; ଆଇନ, ଅର୍ଥ କିମ୍ବା କର୍ମକାରୀ ପଦବୀଗୁଡିକ ପାଇଁ ପେଶାଦାର ଏବଂ ସଂୟତ।"
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "ହାଲୁକା ଧୂସର ସାଇଡବାର୍ ଏବଂ ସୂକ୍ଷ୍ମ ଆଇକନ୍ ସହ ଲଘୁ, ଦ୍ୱି‑କଲମ୍; ଆଇନ, ଅର୍ଥ "
+"କିମ୍ବା କର୍ମକାରୀ ପଦବୀଗୁଡିକ ପାଇଁ ପେଶାଦାର ଏବଂ ସଂୟତ।"
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3979,10 @@ msgstr "ନାମହୀନ ପାସକି"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "ପରୀକ୍ଷିତ ନୁହେଁ"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4065,10 @@ msgid "Update Password"
 msgstr "ପାସୱାର୍ଡ ଅଦ୍ୟତନ କରନ୍ତୁ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "ନେତୃତ୍ୱ, ପ୍ରତିବନ୍ଧକ, ସମନ୍ୱୟ ଏବଂ ମାପଯୋଗ୍ୟ ଫଳାଫଳ ଦେଖାଇବା ପାଇଁ ପ୍ରୋଜେକ୍ଟ ବୁଲେଟ୍‌ଗୁଡ଼ିକୁ ଅପଡେଟ୍ କରନ୍ତୁ।"
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "ନେତୃତ୍ୱ, ପ୍ରତିବନ୍ଧକ, ସମନ୍ୱୟ ଏବଂ ମାପଯୋଗ୍ୟ ଫଳାଫଳ ଦେଖାଇବା ପାଇଁ ପ୍ରୋଜେକ୍ଟ "
+"ବୁଲେଟ୍‌ଗୁଡ଼ିକୁ ଅପଡେଟ୍ କରନ୍ତୁ।"
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3896,24 +4232,42 @@ msgid "X (Twitter)"
 msgstr "X (ଟ୍ୱିଟର)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "ହଁ, Reactive Resume ଅନେକ ଭାଷାରେ ଉପଲବ୍ଧ। ଆପଣ ସେଟିଂସ୍ ପେଜ୍‌ରେ, କିମ୍ବା ଡାହାଣ ପର୍ଯ୍ୟନ୍ତ ଉପର କୋଣରେ ଥିବା ଭାଷା ସ୍ୱିଚ୍‌ର ବ୍ୟବହାର କରି ପସନ୍ଦକ୍ରାତ ଭାଷା ଚୟନ କରିପାରିବେ। ଯଦି ଆପଣ ଆପଣଙ୍କ ଭାଷାକୁ ଦେଖୁନଥିବେ, କିମ୍ବା ଅବସ୍ଥିତ ଅନୁବାଦଗୁଡିକୁ ଉନ୍ନତ କରିବାକୁ ଚାହାଁନ୍ତି, ତେବେ ଆପଣ <0>Crowdin ରେ ଅନୁବାଦଗୁଡିକୁ ଅବଦାନ ଦେଇପାରିବେ<1> (ନୂତନ ଟାବ୍‌ରେ ଖୋଲେ)</1></0>।"
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "ହଁ, Reactive Resume ଅନେକ ଭାଷାରେ ଉପଲବ୍ଧ। ଆପଣ ସେଟିଂସ୍ ପେଜ୍‌ରେ, କିମ୍ବା "
+"ଡାହାଣ ପର୍ଯ୍ୟନ୍ତ ଉପର କୋଣରେ ଥିବା ଭାଷା ସ୍ୱିଚ୍‌ର ବ୍ୟବହାର କରି ପସନ୍ଦକ୍ରାତ "
+"ଭାଷା ଚୟନ କରିପାରିବେ। ଯଦି ଆପଣ ଆପଣଙ୍କ ଭାଷାକୁ ଦେଖୁନଥିବେ, କିମ୍ବା ଅବସ୍ଥିତ "
+"ଅନୁବାଦଗୁଡିକୁ ଉନ୍ନତ କରିବାକୁ ଚାହାଁନ୍ତି, ତେବେ ଆପଣ <0>Crowdin ରେ "
+"ଅନୁବାଦଗୁଡିକୁ ଅବଦାନ ଦେଇପାରିବେ<1> (ନୂତନ ଟାବ୍‌ରେ ଖୋଲେ)</1></0>।"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "ହଁ! Reactive Resume ସଂପୂର୍ଣ୍ଣ ଭାବରେ ନିଶୁଳ୍କ, କୌଣସି ଲୁଚା ଖର୍ଚ୍ଚ, ପ୍ରିମିୟମ ସ୍ତର କିମ୍ବା ସବ୍ସକ୍ରିପ୍ସନ୍ ଶୁଳ୍କ ନାହିଁ। ଏହା ଖୋଲା‑ମୂଳ ଏବଂ ସଦା ପାଇଁ ନିଶୁଳ୍କ ରହିବ।"
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "ହଁ! Reactive Resume ସଂପୂର୍ଣ୍ଣ ଭାବରେ ନିଶୁଳ୍କ, କୌଣସି ଲୁଚା ଖର୍ଚ୍ଚ, "
+"ପ୍ରିମିୟମ ସ୍ତର କିମ୍ବା ସବ୍ସକ୍ରିପ୍ସନ୍ ଶୁଳ୍କ ନାହିଁ। ଏହା ଖୋଲା‑ମୂଳ ଏବଂ ସଦା "
+"ପାଇଁ ନିଶୁଳ୍କ ରହିବ।"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "ଆପଣ ମଧ୍ୟ Docker ଇମେଜ୍ ବ୍ୟବହାର କରି ଆପଣଙ୍କ ନିଜ ସର୍ଭରଗୁଡିକରେ ଡିପ୍ଲଏ କରିବାକୁ ବିକଳ୍ପ ରଖିଛନ୍ତି।"
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "ଆପଣ ମଧ୍ୟ Docker ଇମେଜ୍ ବ୍ୟବହାର କରି ଆପଣଙ୍କ ନିଜ ସର୍ଭରଗୁଡିକରେ ଡିପ୍ଲଏ "
+"କରିବାକୁ ବିକଳ୍ପ ରଖିଛନ୍ତି।"
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "ଆପଣ ଆପଣଙ୍କ ଯୁଜରନେମ୍ ବ୍ୟବହାର କରି ମଧ୍ୟ ଲଗଇନ୍ କରିପାରିବେ।"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "ଆପଣ ଏକ ଅଦ୍ୱିତୀୟ ସାର୍ବଜନିକ URL ଦ୍ୱାରା ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସେୟାର କରିପାରିବେ, ପାସୱାର୍ଡ ସହ ଏହାକୁ ସୁରକ୍ଷିତ କରିପାରିବେ, କିମ୍ବା ସରାସରି ସେୟାର କରିବା ପାଇଁ ଏହାକୁ PDF ଭାବରେ ଡାଉନ଴ଲୋଡ୍ କରିପାରିବେ। ପସନ୍ଦ ଆପଣଙ୍କର!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "ଆପଣ ଏକ ଅଦ୍ୱିତୀୟ ସାର୍ବଜନିକ URL ଦ୍ୱାରା ଆପଣଙ୍କ ରେଜ୍ୟୁମେକୁ ସେୟାର କରିପାରିବେ, "
+"ପାସୱାର୍ଡ ସହ ଏହାକୁ ସୁରକ୍ଷିତ କରିପାରିବେ, କିମ୍ବା ସରାସରି ସେୟାର କରିବା ପାଇଁ "
+"ଏହାକୁ PDF ଭାବରେ ଡାଉନ଴ଲୋଡ୍ କରିପାରିବେ। ପସନ୍ଦ ଆପଣଙ୍କର!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3938,19 +4292,26 @@ msgstr "ଆପଣଙ୍କ ପରିବର୍ତ୍ତନଗୁଡିକ ସ୍�
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "ଆପଣଙ୍କ ତଥ୍ୟ ସୁରକ୍ଷିତ ଅଛି, ଏବଂ କାହା ସହିତ ଓହ୍ଲାହଲା କିମ୍ବା ବିକ୍ରି ହୋଇନାହିଁ।"
+msgstr "ଆପଣଙ୍କ ତଥ୍ୟ ସୁରକ୍ଷିତ ଅଛି, ଏବଂ କାହା ସହିତ ଓହ୍ଲାହଲା କିମ୍ବା ବିକ୍ରି "
+"ହୋଇନାହିଁ।"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "ଆପଣଙ୍କ ତଥ୍ୟ ସୁରକ୍ଷିତ ଭାବରେ ସଞ୍ଚୟ ହୋଇଛି ଏବଂ କେବେ ମଧ୍ୟ ତୃତୀୟ ପକ୍ଷ ସହ ସେୟାର ହୋଇନାହିଁ। ଆପଣ ଆପଣଙ୍କ ତଥ୍ୟ ଉପରେ ପୂର୍ଣ୍ଣ ନିୟନ୍ତ୍ରଣ ପାଇଁ ଆପଣଙ୍କ ନିଜ ସର୍ଭରଗୁଡିକରେ Reactive Resume କୁ ସ୍ୱୟଂ‑ହୋଷ୍ଟ କରିପାରିବେ।"
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "ଆପଣଙ୍କ ତଥ୍ୟ ସୁରକ୍ଷିତ ଭାବରେ ସଞ୍ଚୟ ହୋଇଛି ଏବଂ କେବେ ମଧ୍ୟ ତୃତୀୟ ପକ୍ଷ ସହ "
+"ସେୟାର ହୋଇନାହିଁ। ଆପଣ ଆପଣଙ୍କ ତଥ୍ୟ ଉପରେ ପୂର୍ଣ୍ଣ ନିୟନ୍ତ୍ରଣ ପାଇଁ ଆପଣଙ୍କ ନିଜ "
+"ସର୍ଭରଗୁଡିକରେ Reactive Resume କୁ ସ୍ୱୟଂ‑ହୋଷ୍ଟ କରିପାରିବେ।"
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "ଆପଣଙ୍କର ନବୀନତମ ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ସେଭ୍ କରାଯାଇପାରିଲା ନାହିଁ।"
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "ଆପଣଙ୍କ ପାସୱାର୍ଡ ସଫଳତାର ସହ ପୁନଃ ସେଟ୍ କରାଯାଇଛି। ଆପଣ ଏବେ ନୂତନ ପାସୱାର୍ଡ ସହ ସାଇନ୍ ଇନ୍ କରିପାରିବେ।"
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "ଆପଣଙ୍କ ପାସୱାର୍ଡ ସଫଳତାର ସହ ପୁନଃ ସେଟ୍ କରାଯାଇଛି। ଆପଣ ଏବେ ନୂତନ ପାସୱାର୍ଡ ସହ "
+"ସାଇନ୍ ଇନ୍ କରିପାରିବେ।"
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4344,20 @@ msgid "Your resume has been updated successfully."
 msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେ ସଫଳତାର ସହ ଅଦ୍ୟତନ ହୋଇଛି।"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ ଲିଙ୍କ ବର୍ତ୍ତମାନ ପାସୱାର୍ଡ ଦ୍ୱାରା ସୁରକ୍ଷିତ। କେବଳ ଆପଣ ଭରସା କରୁଥିବା ଲୋକମାନଙ୍କ ସହ ପାସୱାର୍ଡ ସେୟାର କରନ୍ତୁ।"
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "ଆପଣଙ୍କ ରେଜ୍ୟୁମେର ସାର୍ବଜନିକ ଲିଙ୍କ ବର୍ତ୍ତମାନ ପାସୱାର୍ଡ ଦ୍ୱାରା ସୁରକ୍ଷିତ। "
+"କେବଳ ଆପଣ ଭରସା କରୁଥିବା ଲୋକମାନଙ୍କ ସହ ପାସୱାର୍ଡ ସେୟାର କରନ୍ତୁ।"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "ଆପଣଙ୍କ ସମର୍ଥନ ପ୍ରକଳ୍ପକୁ ଏବେ ଏବଂ ଭବିଷ୍ୟତରେ ସମସ୍ତଙ୍କ ପାଇଁ ନିଶୁଳ୍କ ଏବଂ ଉପଲବ୍ଧ ରଖିବାକୁ ନିଶ୍ଚିତ କରେ।"
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "ଆପଣଙ୍କ ସମର୍ଥନ ପ୍ରକଳ୍ପକୁ ଏବେ ଏବଂ ଭବିଷ୍ୟତରେ ସମସ୍ତଙ୍କ ପାଇଁ ନିଶୁଳ୍କ ଏବଂ "
+"ଉପଲବ୍ଧ ରଖିବାକୁ ନିଶ୍ଚିତ କରେ।"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4374,3 @@ msgstr "ଜୁମ୍ ଆଉଟ୍ କରନ୍ତୁ"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "ଜୁଲୁ"
-

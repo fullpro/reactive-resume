@@ -58,13 +58,23 @@ msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>Akhirnya,</0><1>Pembina resume percuma dan sumber terbuka</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Soalan</0><1>Lazim</1><2>Ditanya</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Terima kasih kerana menggunakan Reactive Resume! Aplikasi ini adalah hasil kerja penuh minat, kebanyakannya dibangunkan pada masa lapang saya, dengan sokongan hebat daripada penyumbang sumber terbuka di seluruh dunia.</0><1>Jika Reactive Resume telah membantu anda dan anda ingin membantunya kekal percuma dan terbuka untuk semua orang, sila pertimbangkan untuk membuat derma. Setiap sumbangan amat dihargai!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Terima kasih kerana menggunakan Reactive Resume! Aplikasi ini adalah "
+"hasil kerja penuh minat, kebanyakannya dibangunkan pada masa lapang "
+"saya, dengan sokongan hebat daripada penyumbang sumber terbuka di "
+"seluruh dunia.</0><1>Jika Reactive Resume telah membantu anda dan anda "
+"ingin membantunya kekal percuma dan terbuka untuk semua orang, sila "
+"pertimbangkan untuk membuat derma. Setiap sumbangan amat dihargai!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +97,16 @@ msgid "6 months"
 msgstr "6 bulan"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Pautan pengesahan telah dihantar ke alamat e-mel semasa anda. Sila semak peti masuk anda untuk mengesahkan perubahan tersebut."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Pautan pengesahan telah dihantar ke alamat e-mel semasa anda. Sila "
+"semak peti masuk anda untuk mengesahkan perubahan tersebut."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Sebuah pembina resume percuma dan sumber terbuka yang menyederhanakan proses mencipta, mengemas kini dan berkongsi resume anda."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "Sebuah pembina resume percuma dan sumber terbuka yang menyederhanakan "
+"proses mencipta, mengemas kini dan berkongsi resume anda."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +114,21 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "Pautan ke resume anda telah disalin ke papan keratan."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Ramai orang telah menulis kepada saya selama bertahun-tahun untuk berkongsi pengalaman mereka dengan Reactive Resume dan bagaimana ia telah membantu mereka, dan saya tidak pernah jemu membacanya. Jika anda mempunyai kisah untuk dikongsi, beritahu saya dengan menghantar e-mel ke <0>{email}</0>."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Ramai orang telah menulis kepada saya selama bertahun-tahun untuk "
+"berkongsi pengalaman mereka dengan Reactive Resume dan bagaimana ia "
+"telah membantu mereka, dan saya tidak pernah jemu membacanya. Jika anda "
+"mempunyai kisah untuk dikongsi, beritahu saya dengan menghantar e-mel "
+"ke <0>{email}</0>."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Pautan pengesahan baharu telah dihantar ke alamat e-mel anda. Sila semak peti masuk anda untuk mengesahkan akaun anda."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Pautan pengesahan baharu telah dihantar ke alamat e-mel anda. Sila "
+"semak peti masuk anda untuk mengesahkan akaun anda."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,8 +139,11 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Sudah tentu! Anda boleh mengeksport resume anda ke PDF dengan satu klik sahaja. PDF yang dieksport akan mengekalkan semua pemformatan dan gaya anda dengan sempurna."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Sudah tentu! Anda boleh mengeksport resume anda ke PDF dengan satu klik "
+"sahaja. PDF yang dieksport akan mengekalkan semua pemformatan dan gaya "
+"anda dengan sempurna."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
@@ -215,7 +241,8 @@ msgstr "Tambah kata kunci"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add multiple roles to show career progression at the same company."
-msgstr "Tambah pelbagai peranan untuk menunjukkan kemajuan kerjaya di syarikat yang sama."
+msgstr "Tambah pelbagai peranan untuk menunjukkan kemajuan kerjaya di syarikat "
+"yang sama."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
@@ -238,8 +265,10 @@ msgid "Add Row Before"
 msgstr "Tambah Baris Sebelum"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Laraskan resume untuk peranan jarak jauh yang mengutamakan komunikasi dan pemilikan asinkron."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Laraskan resume untuk peranan jarak jauh yang mengutamakan komunikasi "
+"dan pemilikan asinkron."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,25 +282,26 @@ msgstr "Ejen"
 msgid "Agent ready"
 msgstr "Ejen sedia"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Ejen"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "AI"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Persediaan ejen AI tidak tersedia sekarang. Sila cuba lagi sebentar lagi."
+msgstr "Persediaan ejen AI tidak tersedia sekarang. Sila cuba lagi sebentar "
+"lagi."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Persediaan ejen AI tidak tersedia sehingga REDIS_URL dan ENCRYPTION_SECRET dikonfigurasikan."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "Persediaan ejen AI tidak tersedia sehingga REDIS_URL dan "
+"ENCRYPTION_SECRET dikonfigurasikan."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Pengurusan penyedia AI tidak tersedia sehingga REDIS_URL dan ENCRYPTION_SECRET dikonfigurasikan."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "Pengurusan penyedia AI tidak tersedia sehingga REDIS_URL dan "
+"ENCRYPTION_SECRET dikonfigurasikan."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
@@ -287,7 +317,16 @@ msgstr "Penyedia AI"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "Penyedia AI memerlukan REDIS_URL dan ENCRYPTION_SECRET dikonfigurasikan."
+msgstr "Penyedia AI memerlukan REDIS_URL dan ENCRYPTION_SECRET "
+"dikonfigurasikan."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +354,10 @@ msgstr "Ralat telah berlaku semasa memuatkan halaman."
 msgid "An unknown error occurred while importing your resume."
 msgstr "Ralat tidak diketahui telah berlaku semasa mengimport resume anda."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "Analisis Resume"
@@ -332,12 +375,16 @@ msgid "Anthropic Claude"
 msgstr "Anthropic Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Sesiapa yang melawat URL awam resume ini mesti memasukkan kata laluan ini untuk mengaksesnya."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Sesiapa yang melawat URL awam resume ini mesti memasukkan kata laluan "
+"ini untuk mengaksesnya."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Sesiapa yang mempunyai URL awam resume ini akan dapat melihat dan memuat turun resume anda tanpa memasukkan kata laluan."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Sesiapa yang mempunyai URL awam resume ini akan dapat melihat dan "
+"memuat turun resume anda tanpa memasukkan kata laluan."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
@@ -359,7 +406,8 @@ msgstr "Kunci API"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "Kekunci API disulitkan pada pelayan dan tidak akan dipaparkan lagi selepas disimpan."
+msgstr "Kekunci API disulitkan pada pelayan dan tidak akan dipaparkan lagi "
+"selepas disimpan."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -457,8 +505,10 @@ msgid "Authentication"
 msgstr "Pengesahan"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
-msgstr "Tersedia dalam pelbagai bahasa. Jika anda ingin memberi sumbangan, lihat di Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
+msgstr "Tersedia dalam pelbagai bahasa. Jika anda ingin memberi sumbangan, "
+"lihat di Crowdin."
 
 #: src/dialogs/resume/sections/award.tsx
 msgctxt "(noun) person, organization, or entity that gives an award"
@@ -542,6 +592,14 @@ msgstr "Bulgarian"
 msgid "Bullet List"
 msgstr "Senarai Berbulet"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +647,8 @@ msgstr "Batal"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Tidak dapat memulihkan; resume telah berubah sejak suntingan ini digunakan."
+msgstr "Tidak dapat memulihkan; resume telah berubah sejak suntingan ini "
+"digunakan."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -623,7 +682,8 @@ msgstr "Tukar tema kepada…"
 
 #: src/dialogs/resume/index.tsx
 msgid "Changed your mind? Rename your resume to something more descriptive."
-msgstr "Berubah fikiran? Tukar nama resume anda kepada sesuatu yang lebih deskriptif."
+msgstr "Berubah fikiran? Tukar nama resume anda kepada sesuatu yang lebih "
+"deskriptif."
 
 #: src/routes/_home/-sections/footer.tsx
 msgid "Changelog"
@@ -664,8 +724,10 @@ msgid "Choose a resume"
 msgstr "Pilih resume"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Pilih perbualan sedia ada daripada bar sisi atau mulakan thread berfokus draf baharu."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Pilih perbualan sedia ada daripada bar sisi atau mulakan thread "
+"berfokus draf baharu."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +776,10 @@ msgid "Company"
 msgstr "Syarikat"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Bandingkan resume ini dengan URL peranan ini dan kemas kini kata kunci sambil mengekalkan suara yang ringkas dan boleh dipercayai."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Bandingkan resume ini dengan URL peranan ini dan kemas kini kata kunci "
+"sambil mengekalkan suara yang ringkas dan boleh dipercayai."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +818,19 @@ msgid "Continue where you left off"
 msgstr "Sambung dari tempat anda berhenti"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Sambung dari tempat anda berhenti dengan mengimport resume sedia ada yang anda cipta menggunakan Reactive Resume atau mana-mana pembina resume lain. Format yang disokong termasuk PDF, Microsoft Word serta fail JSON daripada Reactive Resume."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Sambung dari tempat anda berhenti dengan mengimport resume sedia ada "
+"yang anda cipta menggunakan Reactive Resume atau mana-mana pembina "
+"resume lain. Format yang disokong termasuk PDF, Microsoft Word serta "
+"fail JSON daripada Reactive Resume."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Sumbangan membiayai pembaikan pepijat, kemas kini keselamatan dan penambahbaikan berterusan untuk memastikan aplikasi berjalan lancar."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Sumbangan membiayai pembaikan pepijat, kemas kini keselamatan dan "
+"penambahbaikan berterusan untuk memastikan aplikasi berjalan lancar."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -777,7 +848,8 @@ msgstr "Salin"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy and store these backup codes in case you lose your device."
-msgstr "Salin dan simpan kod sandaran ini sekiranya anda kehilangan peranti anda."
+msgstr "Salin dan simpan kod sandaran ini sekiranya anda kehilangan peranti "
+"anda."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy Backup Codes"
@@ -788,8 +860,10 @@ msgid "Copy JSON"
 msgstr "Salin JSON"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Salin kunci rahsia ini dan gunakan dalam aplikasi anda untuk mengakses data anda."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Salin kunci rahsia ini dan gunakan dalam aplikasi anda untuk mengakses "
+"data anda."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1011,10 @@ msgstr "Buat satu sekarang"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Buat resume dengan pilihan"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1217,25 @@ msgid "Download"
 msgstr "Muat turun"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Muat turun salinan resume anda sebagai dokumen Word. Gunakan fail ini untuk menyesuaikan resume anda dengan lebih lanjut dalam Microsoft Word atau Google Docs."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Muat turun salinan resume anda sebagai dokumen Word. Gunakan fail ini "
+"untuk menyesuaikan resume anda dengan lebih lanjut dalam Microsoft Word "
+"atau Google Docs."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Muat turun salinan resume anda dalam format JSON. Gunakan fail ini untuk sandaran atau untuk mengimport resume anda ke dalam aplikasi lain, termasuk pembantu AI."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Muat turun salinan resume anda dalam format JSON. Gunakan fail ini "
+"untuk sandaran atau untuk mengimport resume anda ke dalam aplikasi "
+"lain, termasuk pembantu AI."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Muat turun salinan resume anda dalam format PDF. Gunakan fail ini untuk dicetak atau untuk berkongsi resume anda dengan perekrut dengan mudah."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Muat turun salinan resume anda dalam format PDF. Gunakan fail ini untuk "
+"dicetak atau untuk berkongsi resume anda dengan perekrut dengan mudah."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1193,7 +1280,8 @@ msgstr "Duplikat Resume"
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicate your resume to create a new one, just like the original."
-msgstr "Duplikasi resume anda untuk mencipta yang baharu, sama seperti yang asal."
+msgstr "Duplikasi resume anda untuk mencipta yang baharu, sama seperti yang "
+"asal."
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicating your resume..."
@@ -1274,7 +1362,8 @@ msgid "English (United Kingdom)"
 msgstr "Bahasa Inggeris (United Kingdom)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "Tingkatkan keselamatan akaun anda dengan lapisan perlindungan tambahan."
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1283,7 +1372,8 @@ msgstr "Masukkan nama untuk kunci laluan anda."
 
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Enter one of your saved backup codes to access your account"
-msgstr "Masukkan salah satu kod sandaran yang disimpan untuk mengakses akaun anda"
+msgstr "Masukkan salah satu kod sandaran yang disimpan untuk mengakses akaun "
+"anda"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Enter the URL to link to"
@@ -1295,23 +1385,36 @@ msgstr "Masukkan kod pengesahan daripada aplikasi pengesah anda"
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Enter your current password and a new password to update your account."
-msgstr "Masukkan kata laluan semasa anda dan kata laluan baharu untuk mengemas kini akaun anda."
+msgstr "Masukkan kata laluan semasa anda dan kata laluan baharu untuk mengemas "
+"kini akaun anda."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Masukkan kata laluan anda untuk mengesahkan penyediaan pengesahan dua faktor. Apabila diaktifkan, anda perlu memasukkan kod daripada aplikasi pengesah anda setiap kali anda log masuk."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Masukkan kata laluan anda untuk mengesahkan penyediaan pengesahan dua "
+"faktor. Apabila diaktifkan, anda perlu memasukkan kod daripada aplikasi "
+"pengesah anda setiap kali anda log masuk."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Masukkan kata laluan anda untuk melumpuhkan pengesahan dua faktor. Akaun anda akan menjadi kurang selamat tanpa 2FA diaktifkan."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Masukkan kata laluan anda untuk melumpuhkan pengesahan dua faktor. "
+"Akaun anda akan menjadi kurang selamat tanpa 2FA diaktifkan."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Setiap sumbangan, besar atau kecil, memberi perbezaan besar kepada projek ini.<0/>Terima kasih atas sokongan anda!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Setiap sumbangan, besar atau kecil, memberi perbezaan besar kepada "
+"projek ini.<0/>Terima kasih atas sokongan anda!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Segala yang anda perlukan untuk mencipta, menyesuaikan dan berkongsi resume profesional. Dibina dengan mengambil kira privasi, dikuasakan oleh sumber terbuka dan benar-benar percuma selama-lamanya."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Segala yang anda perlukan untuk mencipta, menyesuaikan dan berkongsi "
+"resume profesional. Dibina dengan mengambil kira privasi, dikuasakan "
+"oleh sumber terbuka dan benar-benar percuma selama-lamanya."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1436,20 @@ msgid "Expires on {0}"
 msgstr "Tamat pada {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Terokai pilihan templat kami yang pelbagai, setiap satu direka untuk memenuhi gaya, profesion dan personaliti yang berbeza. Reactive Resume kini menawarkan 12 templat, dengan lebih banyak lagi akan datang."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Terokai pilihan templat kami yang pelbagai, setiap satu direka untuk "
+"memenuhi gaya, profesion dan personaliti yang berbeza. Reactive Resume "
+"kini menawarkan 12 templat, dengan lebih banyak lagi akan datang."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Terokai dokumentasi API untuk mempelajari cara menyepadukan Reactive Resume dengan aplikasi anda. Dapatkan butiran titik akhir, contoh permintaan dan kaedah pengesahan."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Terokai dokumentasi API untuk mempelajari cara menyepadukan Reactive "
+"Resume dengan aplikasi anda. Dapatkan butiran titik akhir, contoh "
+"permintaan dan kaedah pengesahan."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1457,12 @@ msgstr "Eksport"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Eksport resume anda ke PDF serta-merta, tanpa sebarang menunggu atau berlengah."
+msgstr "Eksport resume anda ke PDF serta-merta, tanpa sebarang menunggu atau "
+"berlengah."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1520,8 +1636,10 @@ msgid "Filter by"
 msgstr "Tapis mengikut"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Cari poin yang lemah dan tulis semula dengan hasil, nombor, skop dan kata kerja yang lebih kukuh."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Cari poin yang lemah dan tulis semula dengan hasil, nombor, skop dan "
+"kata kerja yang lebih kukuh."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1674,11 @@ msgid "For a secure and distraction-free experience."
 msgstr "Untuk pengalaman yang selamat dan bebas gangguan."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "Sebagai contoh, maklumat mengenai syarikat-syarikat yang anda hantar resume ini atau pautan-pautan ke huraian pekerjaan boleh dicatatkan di sini."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "Sebagai contoh, maklumat mengenai syarikat-syarikat yang anda hantar "
+"resume ini atau pautan-pautan ke huraian pekerjaan boleh dicatatkan di "
+"sini."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1733,18 @@ msgid "German"
 msgstr "Bahasa Jerman"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Dapatkan ulasan resume anda dengan skor keseluruhan, kekuatan, dan cadangan yang boleh diambil tindakan."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Dapatkan ulasan resume anda dengan skor keseluruhan, kekuatan, dan "
+"cadangan yang boleh diambil tindakan."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Dapatkan ulasan terperinci yang dikuasakan oleh AI untuk resume anda dengan skor keseluruhan, kekuatan utama, dan cadangan praktikal. Untuk mengaktifkan ciri ini, sila kemas kini tetapan AI anda."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Dapatkan ulasan terperinci yang dikuasakan oleh AI untuk resume anda "
+"dengan skor keseluruhan, kekuatan utama, dan cadangan praktikal. Untuk "
+"mengaktifkan ciri ini, sila kemas kini tetapan AI anda."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1846,25 @@ msgid "Hebrew"
 msgstr "Ibrani"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Bantu saya membawa lebih ramai penyumbang berpengalaman, mengurangkan beban ke atas seorang penyelenggara sahaja dan mempercepatkan pembangunan."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Bantu saya membawa lebih ramai penyumbang berpengalaman, mengurangkan "
+"beban ke atas seorang penyelenggara sahaja dan mempercepatkan "
+"pembangunan."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Bantu terjemahkan apl ke bahasa anda"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Berikut ialah rangkaian templat resume untuk pelbagai profesion dan personaliti. Sama ada anda menggemari gaya moden atau klasik, berani atau ringkas, ada reka bentuk yang sesuai untuk anda. Lihat pilihan di bawah dan pilih templat yang sesuai dengan gaya anda."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Berikut ialah rangkaian templat resume untuk pelbagai profesion dan "
+"personaliti. Sama ada anda menggemari gaya moden atau klasik, berani "
+"atau ringkas, ada reka bentuk yang sesuai untuk anda. Lihat pilihan di "
+"bawah dan pilih templat yang sesuai dengan gaya anda."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1959,10 @@ msgid "Icon"
 msgstr "Ikon"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Kenal pasti jurang untuk sistem penjejakan pemohon dan gunakan hanya penambahbaikan kata kunci berkeyakinan tinggi."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Kenal pasti jurang untuk sistem penjejakan pemohon dan gunakan hanya "
+"penambahbaikan kata kunci berkeyakinan tinggi."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1981,10 @@ msgstr "Mengimport resume anda..."
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "Mengimport…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2049,10 @@ msgstr "Condong"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Jepun"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,8 +2301,10 @@ msgid "Main navigation"
 msgstr "Navigasi utama"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Jadikan bahagian pengalaman lebih berorientasikan hasil dan singkirkan tanggungjawab yang samar-samar."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Jadikan bahagian pengalaman lebih berorientasikan hasil dan singkirkan "
+"tanggungjawab yang samar-samar."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2326,10 @@ msgstr "Margin (Mengufuk)"
 msgid "Margin (Vertical)"
 msgstr "Margin (Menegak)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2339,10 @@ msgstr "Sederhana"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2387,10 @@ msgid "Network"
 msgstr "Rangkaian"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "Ciri baharu sentiasa ditambah dan dipertingkatkan, jadi pastikan anda kembali semula dengan kerap."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "Ciri baharu sentiasa ditambah dan dipertingkatkan, jadi pastikan anda "
+"kembali semula dengan kerap."
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2422,10 @@ msgstr "Tiada Pengiklanan, Tiada Penjejakan"
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "Tiada data dikembalikan daripada penyedia AI."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2517,14 @@ msgid "opens in new tab"
 msgstr "dibuka dalam tab baharu"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Secara pilihan, tetapkan kata laluan supaya hanya orang yang mempunyai kata laluan boleh melihat resume anda melalui pautan tersebut."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "Secara pilihan, tetapkan kata laluan supaya hanya orang yang mempunyai "
+"kata laluan boleh melihat resume anda melalui pautan tersebut."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "atau teruskan dengan"
 
@@ -2443,6 +2608,10 @@ msgstr "Perlindungan kata laluan telah dilumpuhkan."
 msgid "Password protection has been enabled."
 msgstr "Perlindungan kata laluan telah diaktifkan."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Tampalan telah digunakan"
@@ -2484,8 +2653,10 @@ msgid "Persian"
 msgstr "Parsi"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Peribadikan resume anda dengan sebarang warna, fon atau reka bentuk dan jadikannya benar-benar milik anda."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Peribadikan resume anda dengan sebarang warna, fon atau reka bentuk dan "
+"jadikannya benar-benar milik anda."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2672,10 @@ msgid "Please enter a new password for your account"
 msgstr "Sila masukkan kata laluan baharu untuk akaun anda"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Sila masukkan kata laluan yang dikongsi dengan anda oleh pemilik resume untuk meneruskan."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Sila masukkan kata laluan yang dikongsi dengan anda oleh pemilik resume "
+"untuk meneruskan."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2725,20 @@ msgid "Preferences"
 msgstr "Keutamaan"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Sediakan tampalan konservatif yang meningkatkan kejelasan tanpa mengubah naratif kerjaya saya."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Sediakan tampalan konservatif yang meningkatkan kejelasan tanpa "
+"mengubah naratif kerjaya saya."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Praset"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Tekan <0>{RETURN_KEY}</0> atau <1>{COMMA_KEY}</1> untuk menambah atau menyimpan kata kunci semasa."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Tekan <0>{RETURN_KEY}</0> atau <1>{COMMA_KEY}</1> untuk menambah atau "
+"menyimpan kata kunci semasa."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2780,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "Lindungi resume anda daripada akses tanpa kebenaran dengan kata laluan"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Lindungi resume anda dengan kata laluan, dan benarkan hanya orang yang mempunyai kata laluan melihatnya."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Lindungi resume anda dengan kata laluan, dan benarkan hanya orang yang "
+"mempunyai kata laluan melihatnya."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2803,10 @@ msgstr "Penerbitan"
 msgid "Publisher"
 msgstr "Penerbit"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - Pergi ke laman utama"
@@ -2634,24 +2817,50 @@ msgid "Reactive Resume (JSON)"
 msgstr "Resume Reaktif (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume terus berkembang hasil daripada komuniti yang bertenaga. Projek ini berhutang kemajuannya kepada ramai individu yang telah mendedikasikan masa dan kemahiran mereka untuk menambah baiknya. Kami meraikan pengkod yang telah menambah baik ciri-cirinya di GitHub, ahli bahasa yang terjemahan mereka di Crowdin telah menjadikannya boleh diakses oleh audiens yang lebih luas, dan mereka yang telah menderma untuk menyokong pembangunan berterusan projek ini."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume terus berkembang hasil daripada komuniti yang "
+"bertenaga. Projek ini berhutang kemajuannya kepada ramai individu yang "
+"telah mendedikasikan masa dan kemahiran mereka untuk menambah baiknya. "
+"Kami meraikan pengkod yang telah menambah baik ciri-cirinya di GitHub, "
+"ahli bahasa yang terjemahan mereka di Crowdin telah menjadikannya boleh "
+"diakses oleh audiens yang lebih luas, dan mereka yang telah menderma "
+"untuk menyokong pembangunan berterusan projek ini."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume ialah projek percuma dan sumber terbuka, dibina dengan penuh kasih sayang dan diselenggara oleh saya serta komuniti penyumbang. Derma anda membantu mengekalkan operasi dan pembangunan kod."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume ialah projek percuma dan sumber terbuka, dibina dengan "
+"penuh kasih sayang dan diselenggara oleh saya serta komuniti "
+"penyumbang. Derma anda membantu mengekalkan operasi dan pembangunan "
+"kod."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume ialah pembina resume percuma dan sumber terbuka yang menyederhanakan proses mencipta, mengemas kini dan berkongsi resume anda."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume ialah pembina resume percuma dan sumber terbuka yang "
+"menyederhanakan proses mencipta, mengemas kini dan berkongsi resume "
+"anda."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Resume Reaktif adalah percuma dan sumber terbuka. Jika ia telah membantu anda, sila pertimbangkan untuk menderma."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Resume Reaktif adalah percuma dan sumber terbuka. Jika ia telah "
+"membantu anda, sila pertimbangkan untuk menderma."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume ialah sumber terbuka, berfokuskan privasi dan benar-benar percuma. Tidak seperti pembina resume yang lain, ia tidak memaparkan iklan, menjejak data anda atau mengehadkan ciri di sebalik dinding bayaran."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume ialah sumber terbuka, berfokuskan privasi dan "
+"benar-benar percuma. Tidak seperti pembina resume yang lain, ia tidak "
+"memaparkan iklan, menjejak data anda atau mengehadkan ciri di sebalik "
+"dinding bayaran."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2974,10 @@ msgid "Restore"
 msgstr "Pulihkan"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Pulihkan resume ke tahap sebelum tampalan ini? Ini akan mengembalikan tampalan ini dan sebarang tampalan yang digunakan selepasnya."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Pulihkan resume ke tahap sebelum tampalan ini? Ini akan mengembalikan "
+"tampalan ini dan sebarang tampalan yang digunakan selepasnya."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +3008,22 @@ msgid "Retry"
 msgstr "Cuba semula"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Semak resume berdasarkan huraian kerja dan ajukan soalan kepada saya sebelum menukar bahagian yang tidak pasti."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Semak resume berdasarkan huraian kerja dan ajukan soalan kepada saya "
+"sebelum menukar bahagian yang tidak pasti."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Ubah suai ringkasan supaya ia menyasarkan peranan pengurus kejuruteraan kanan tanpa kedengaran generik."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Ubah suai ringkasan supaya ia menyasarkan peranan pengurus kejuruteraan "
+"kanan tanpa kedengaran generik."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Tulis semula resume ini untuk peralihan pengasas syarikat baharu kepada produk peneraju dengan impak perniagaan yang jelas."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Tulis semula resume ini untuk peralihan pengasas syarikat baharu kepada "
+"produk peneraju dengan impak perniagaan yang jelas."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3050,10 @@ msgid "rules"
 msgstr "peraturan"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Jalankan analisis pertama anda untuk mendapatkan kad skor, kekuatan, dan cadangan yang diutamakan."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Jalankan analisis pertama anda untuk mendapatkan kad skor, kekuatan, "
+"dan cadangan yang diutamakan."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3089,10 @@ msgid "Save Provider"
 msgstr "Simpan Pembekal"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Imbas kod QR di bawah dengan aplikasi pengesah pilihan anda. Anda juga boleh menyalin rahsia di bawah dan menampalnya ke dalam aplikasi anda."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Imbas kod QR di bawah dengan aplikasi pengesah pilihan anda. Anda juga "
+"boleh menyalin rahsia di bawah dan menampalnya ke dalam aplikasi anda."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3135,7 @@ msgid "Section Type"
 msgstr "Jenis Seksyen"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Pilih resume"
 
@@ -3078,28 +3300,44 @@ msgid "Signing up..."
 msgstr "Mendaftar..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Satu kolum dengan aksen sempadan kiri magenta; padat dan cekap untuk permohonan peringkat permulaan atau latihan industri."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Satu kolum dengan aksen sempadan kiri magenta; padat dan cekap untuk "
+"permohonan peringkat permulaan atau latihan industri."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Satu kolum dengan pengepala atas minimum dan ruang putih yang banyak; kemas dan moden untuk pereka atau pencipta kandungan."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Satu kolum dengan pengepala atas minimum dan ruang putih yang banyak; "
+"kemas dan moden untuk pereka atau pencipta kandungan."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Satu kolum dengan panel sisi dan tataletak grid yang kemas; serba boleh untuk sebarang peranan profesional atau teknikal."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Satu kolum dengan panel sisi dan tataletak grid yang kemas; serba boleh "
+"untuk sebarang peranan profesional atau teknikal."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Satu lajur dengan tajuk kemasukan tiga lajur bersepadu (posisi · organisasi · tempoh); padat dan mesra ATS, sesuai untuk konvensyen resume Asia (CN/JP/KR)."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Satu lajur dengan tajuk kemasukan tiga lajur bersepadu (posisi · "
+"organisasi · tempoh); padat dan mesra ATS, sesuai untuk konvensyen "
+"resume Asia (CN/JP/KR)."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Lajur tunggal dengan tajuk bahagian huruf besar dan peraturan atas berwarna utama pada setiap halaman; digilap untuk resume eksekutif, perundingan atau syarikat baharu."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Lajur tunggal dengan tajuk bahagian huruf besar dan peraturan atas "
+"berwarna utama pada setiap halaman; digilap untuk resume eksekutif, "
+"perundingan atau syarikat baharu."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
-msgstr "Satu kolum; kemas dan serius untuk jawatan kanan atau peringkat perusahaan."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
+msgstr "Satu kolum; kemas dan serius untuk jawatan kanan atau peringkat "
+"perusahaan."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Size"
@@ -3178,7 +3416,8 @@ msgstr "Berikan bintang kepada kami di GitHub (dibuka dalam tab baharu)"
 #. placeholder {0}: starCount.toLocaleString()
 #: src/components/input/github-stars-button.tsx
 msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Berikan bintang kepada kami di GitHub, kini {0} bintang (dibuka dalam tab baharu)"
+msgstr "Berikan bintang kepada kami di GitHub, kini {0} bintang (dibuka dalam "
+"tab baharu)"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Start a new thread"
@@ -3272,11 +3511,34 @@ msgstr "Tag"
 
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
-msgstr "Tag boleh digunakan untuk mengkategorikan resume anda mengikut kata kunci."
+msgstr "Tag boleh digunakan untuk mengkategorikan resume anda mengikut kata "
+"kunci."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Sesuaikan resume ini dengan huraian kerja pengurus produk dan tekankan pemilikan pelan tindakan, komunikasi pihak berkepentingan dan hasil pelancaran yang boleh diukur."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Sesuaikan resume ini dengan huraian kerja pengurus produk dan tekankan "
+"pemilikan pelan tindakan, komunikasi pihak berkepentingan dan hasil "
+"pelancaran yang boleh diukur."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,8 +3595,10 @@ msgid "The API key has been deleted successfully."
 msgstr "Kunci API telah berjaya dipadamkan."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "Kunci API ini tidak lagi boleh mengakses data anda selepas dipadamkan. Tindakan ini tidak boleh dibatalkan."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "Kunci API ini tidak lagi boleh mengakses data anda selepas dipadamkan. "
+"Tindakan ini tidak boleh dibatalkan."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3371,7 +3635,8 @@ msgstr "Tema"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Then, enter the 6 digit code that the app provides to continue."
-msgstr "Kemudian, masukkan kod 6 digit yang diberikan oleh apl untuk meneruskan."
+msgstr "Kemudian, masukkan kod 6 digit yang diberikan oleh apl untuk "
+"meneruskan."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
@@ -3397,39 +3662,54 @@ msgstr "Tindakan ini tidak boleh dibatalkan."
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Tindakan ini tidak boleh dibatalkan. Semua data anda akan dipadamkan secara kekal."
+msgstr "Tindakan ini tidak boleh dibatalkan. Semua data anda akan dipadamkan "
+"secara kekal."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Tindakan ini tidak boleh dibuat asal. Mesej perbualan dan lampiran yang dimuat naik akan dialih keluar. Draf resume kerja kekal dalam papan pemuka anda dan boleh dipadamkan secara berasingan."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Tindakan ini tidak boleh dibuat asal. Mesej perbualan dan lampiran yang "
+"dimuat naik akan dialih keluar. Draf resume kerja kekal dalam papan "
+"pemuka anda dan boleh dipadamkan secara berasingan."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Tindakan ini tidak boleh dibuat asal. Mesej dan lampiran thread akan dialih keluar."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Tindakan ini tidak boleh dibuat asal. Mesej dan lampiran thread akan "
+"dialih keluar."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Utas ejen ini tidak dapat dibuka."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Ciri ini memerlukan penyedia AI yang telah diuji. Sila tambahkan satu dalam tetapan."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Ciri ini memerlukan penyedia AI yang telah diuji. Sila tambahkan satu "
+"dalam tetapan."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Ini ialah nama mesra URL untuk resume anda."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Ini mungkin mengambil masa beberapa minit, bergantung pada respons penyedia AI. Sila jangan tutup tetingkap atau segarkan semula halaman."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Ini mungkin mengambil masa beberapa minit, bergantung pada respons "
+"penyedia AI. Sila jangan tutup tetingkap atau segarkan semula halaman."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "Resume ini dikunci dan tidak boleh dikemas kini."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Seksyen ini adalah untuk catatan peribadi anda yang khusus untuk resume ini. Kandungan di sini kekal peribadi dan tidak dikongsi dengan sesiapa pun."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Seksyen ini adalah untuk catatan peribadi anda yang khusus untuk resume "
+"ini. Kandungan di sini kekal peribadi dan tidak dikongsi dengan sesiapa "
+"pun."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3724,22 @@ msgid "This thread is read-only"
 msgstr "Utas ini hanya untuk bacaan sahaja"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Utas ini hanya untuk bacaan sahaja kerana resume kerja atau penyedia AI tidak tersedia."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Utas ini hanya untuk bacaan sahaja kerana resume kerja atau penyedia AI "
+"tidak tersedia."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Ini akan menjana kunci API baharu untuk mengakses API Reactive Resume bagi membolehkan mesin berinteraksi dengan data resume anda."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Ini akan menjana kunci API baharu untuk mengakses API Reactive Resume "
+"bagi membolehkan mesin berinteraksi dengan data resume anda."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Ini akan membantu anda mengenalinya kemudian, jika anda merancang untuk mempunyai beberapa kunci akses."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Ini akan membantu anda mengenalinya kemudian, jika anda merancang untuk "
+"mempunyai beberapa kunci akses."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,20 +3764,30 @@ msgid "Threads"
 msgstr "Benang"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Ketatkan bahagian kemahiran supaya ia menyokong peranan sasaran dan bukannya terbaca seperti lambakan kata kunci."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Ketatkan bahagian kemahiran supaya ia menyokong peranan sasaran dan "
+"bukannya terbaca seperti lambakan kata kunci."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "Demonstrasi timelapse membina resume dengan Reactive Resume"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Petua: Beri nama pada kunci API anda, selaras dengan tujuan kunci tersebut, untuk membantu anda mengenalinya kemudian hari."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Petua: Beri nama pada kunci API anda, selaras dengan tujuan kunci "
+"tersebut, untuk membantu anda mengenalinya kemudian hari."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
-msgstr "Cadangan: Anda boleh memberi nama resume merujuk kepada jawatan yang anda memohon."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
+msgstr "Cadangan: Anda boleh memberi nama resume merujuk kepada jawatan yang "
+"anda memohon."
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -3501,8 +3797,10 @@ msgid "Title"
 msgstr "Tajuk"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Untuk memadam akaun anda, anda perlu memasukkan teks pengesahan dan klik butang di bawah."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "Untuk memadam akaun anda, anda perlu memasukkan teks pengesahan dan "
+"klik butang di bawah."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3838,66 @@ msgid "Turkish"
 msgstr "Turki"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Hidupkan perkongsian awam untuk menjejak berapa kali resume anda telah dilihat atau dimuat turun. Hanya anda boleh melihat statistik resume anda."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Hidupkan perkongsian awam untuk menjejak berapa kali resume anda telah "
+"dilihat atau dimuat turun. Hanya anda boleh melihat statistik resume "
+"anda."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "Dua kolum dengan panel sisi berwarna terang dan bar kemahiran; sesuai untuk peranan kreatif atau teknologi di mana gaya visual dialu-alukan."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "Dua kolum dengan panel sisi berwarna terang dan bar kemahiran; sesuai "
+"untuk peranan kreatif atau teknologi di mana gaya visual dialu-alukan."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "Dua kolum dengan panel sisi teal gelap dan grid kemahiran; rasa moden untuk pembangun, saintis data atau PM teknikal."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "Dua kolum dengan panel sisi teal gelap dan grid kemahiran; rasa moden "
+"untuk pembangun, saintis data atau PM teknikal."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "Dua kolum dengan warna margin kiri; ringkas dan mesra untuk peranan kreatif, editorial atau peranan junior."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "Dua kolum dengan warna margin kiri; ringkas dan mesra untuk peranan "
+"kreatif, editorial atau peranan junior."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "Dua kolum dengan panel sisi berwarna suram; tona bumi dan tenang, sesuai untuk sektor kelestarian, penjagaan kesihatan atau bukan untung."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "Dua kolum dengan panel sisi berwarna suram; tona bumi dan tenang, "
+"sesuai untuk sektor kelestarian, penjagaan kesihatan atau bukan untung."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "Dua kolum dengan aksen pengepala lembut dan foto profil bulat; sesuai untuk pemasaran, Sumber Manusia atau peranan berdepan pelanggan."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "Dua kolum dengan aksen pengepala lembut dan foto profil bulat; sesuai "
+"untuk pemasaran, Sumber Manusia atau peranan berdepan pelanggan."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "Dua kolum dengan warna aksen dan tipografi yang kemas; pilihan seimbang untuk penganalisis perniagaan atau peranan operasi."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "Dua kolum dengan warna aksen dan tipografi yang kemas; pilihan seimbang "
+"untuk penganalisis perniagaan atau peranan operasi."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "Dua kolum, kemas dan profesional dengan pemisah seksyen yang halus; sesuai untuk jawatan korporat, kewangan atau perundingan."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "Dua kolum, kemas dan profesional dengan pemisah seksyen yang halus; "
+"sesuai untuk jawatan korporat, kewangan atau perundingan."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "Dua kolum, minimum dan padat teks tanpa elemen hiasan; sempurna untuk industri tradisional atau permohonan yang sangat bergantung pada ATS."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "Dua kolum, minimum dan padat teks tanpa elemen hiasan; sempurna untuk "
+"industri tradisional atau permohonan yang sangat bergantung pada ATS."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "Dua kolum, minimum dengan panel sisi kelabu muda dan ikon halus; profesional dan sederhana untuk peranan undang-undang, kewangan atau eksekutif."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "Dua kolum, minimum dengan panel sisi kelabu muda dan ikon halus; "
+"profesional dan sederhana untuk peranan undang-undang, kewangan atau "
+"eksekutif."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3969,10 @@ msgstr "Kunci laluan tanpa nama"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Belum diuji"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4055,10 @@ msgid "Update Password"
 msgstr "Kemas Kini Kata Laluan"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Kemas kini bulet projek untuk menunjukkan kepimpinan, kekangan, pertukaran dan hasil yang boleh diukur."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Kemas kini bulet projek untuk menunjukkan kepimpinan, kekangan, "
+"pertukaran dan hasil yang boleh diukur."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3832,7 +4158,8 @@ msgstr "Mengesahkan kata laluan..."
 
 #: src/features/auth/pages/register.tsx
 msgid "Verifying your email is required when resetting your password."
-msgstr "Mengesahkan e-mel anda diperlukan apabila menetapkan semula kata laluan anda."
+msgstr "Mengesahkan e-mel anda diperlukan apabila menetapkan semula kata laluan "
+"anda."
 
 #: src/libs/locale.ts
 msgid "Vietnamese"
@@ -3871,7 +4198,8 @@ msgstr "Apakah nama baharu yang anda mahu berikan kepada seksyen ini?"
 
 #: src/routes/_home/-sections/faq.tsx
 msgid "What makes Reactive Resume different from other resume builders?"
-msgstr "Apa yang menjadikan Reactive Resume berbeza daripada pembina resume yang lain?"
+msgstr "Apa yang menjadikan Reactive Resume berbeza daripada pembina resume "
+"yang lain?"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "What's new in the latest version?"
@@ -3896,24 +4224,42 @@ msgid "X (Twitter)"
 msgstr "X (Twitter)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Ya, Reactive Resume tersedia dalam pelbagai bahasa. Anda boleh memilih bahasa pilihan anda di halaman tetapan, atau menggunakan penukar bahasa di penjuru kanan atas. Jika anda tidak melihat bahasa anda, atau anda ingin menambah baik terjemahan sedia ada, anda boleh <0>menyumbang kepada terjemahan di Crowdin<1> (dibuka dalam tab baharu)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Ya, Reactive Resume tersedia dalam pelbagai bahasa. Anda boleh memilih "
+"bahasa pilihan anda di halaman tetapan, atau menggunakan penukar bahasa "
+"di penjuru kanan atas. Jika anda tidak melihat bahasa anda, atau anda "
+"ingin menambah baik terjemahan sedia ada, anda boleh <0>menyumbang "
+"kepada terjemahan di Crowdin<1> (dibuka dalam tab baharu)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Ya! Reactive Resume adalah benar-benar percuma untuk digunakan, tanpa kos tersembunyi, tahap premium atau yuran langganan. Ia adalah sumber terbuka dan akan sentiasa kekal percuma."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Ya! Reactive Resume adalah benar-benar percuma untuk digunakan, tanpa "
+"kos tersembunyi, tahap premium atau yuran langganan. Ia adalah sumber "
+"terbuka dan akan sentiasa kekal percuma."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Anda juga mempunyai pilihan untuk melancarkan pada pelayan anda sendiri menggunakan imej Docker."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Anda juga mempunyai pilihan untuk melancarkan pada pelayan anda sendiri "
+"menggunakan imej Docker."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "Anda juga boleh menggunakan nama pengguna anda untuk log masuk."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Anda boleh berkongsi resume anda melalui URL awam unik, melindunginya dengan kata laluan, atau memuat turunnya sebagai PDF untuk dikongsi secara terus. Pilihan di tangan anda!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Anda boleh berkongsi resume anda melalui URL awam unik, melindunginya "
+"dengan kata laluan, atau memuat turunnya sebagai PDF untuk dikongsi "
+"secara terus. Pilihan di tangan anda!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3938,19 +4284,26 @@ msgstr "Perubahan anda disimpan secara automatik."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "Data anda adalah selamat, dan tidak pernah dikongsi atau dijual kepada sesiapa."
+msgstr "Data anda adalah selamat, dan tidak pernah dikongsi atau dijual kepada "
+"sesiapa."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Data anda disimpan dengan selamat dan tidak pernah dikongsi dengan pihak ketiga. Anda juga boleh menghoskan sendiri Reactive Resume pada pelayan anda untuk kawalan penuh ke atas data anda."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Data anda disimpan dengan selamat dan tidak pernah dikongsi dengan "
+"pihak ketiga. Anda juga boleh menghoskan sendiri Reactive Resume pada "
+"pelayan anda untuk kawalan penuh ke atas data anda."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "Perubahan terkini anda tidak dapat disimpan."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Kata laluan anda telah berjaya ditetapkan semula. Anda kini boleh log masuk dengan kata laluan baharu anda."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Kata laluan anda telah berjaya ditetapkan semula. Anda kini boleh log "
+"masuk dengan kata laluan baharu anda."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4336,20 @@ msgid "Your resume has been updated successfully."
 msgstr "Resume anda telah berjaya dikemas kini."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Pautan awam resume anda kini dilindungi oleh kata laluan. Kongsikan kata laluan hanya dengan orang yang anda percayai."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Pautan awam resume anda kini dilindungi oleh kata laluan. Kongsikan "
+"kata laluan hanya dengan orang yang anda percayai."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Sokongan anda memastikan projek ini kekal percuma dan boleh diakses oleh semua orang, sekarang dan pada masa hadapan."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Sokongan anda memastikan projek ini kekal percuma dan boleh diakses "
+"oleh semua orang, sekarang dan pada masa hadapan."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4366,3 @@ msgstr "Zum keluar"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Zulu"
-

@@ -55,16 +55,27 @@ msgstr "{column, plural, one {# Στήλη} other {# Στήλες}}"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
-msgstr "<0>Επιτέλους,</0><1>ένας δωρεάν και ανοικτού κώδικα κατασκευαστής βιογραφικών σημειωμάτων</1>"
+msgstr "<0>Επιτέλους,</0><1>ένας δωρεάν και ανοικτού κώδικα κατασκευαστής "
+"βιογραφικών σημειωμάτων</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Συχνές</0><1>Ερωτήσεις</1><2>Χρηστών</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Σας ευχαριστώ που χρησιμοποιείτε το Reactive Resume! Αυτή η εφαρμογή είναι έργο αγάπης, δημιουργημένη κυρίως στον ελεύθερο χρόνο μου, με υπέροχη υποστήριξη από συνεισφέροντες ανοικτού κώδικα σε όλο τον κόσμο.</0><1>Εάν το Reactive Resume σας βοήθησε και θα θέλατε να συμβάλετε ώστε να παραμείνει δωρεάν και ανοικτό για όλους, σκεφτείτε να κάνετε μια δωρεά. Κάθε μικρή συμβολή εκτιμάται!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Σας ευχαριστώ που χρησιμοποιείτε το Reactive Resume! Αυτή η εφαρμογή "
+"είναι έργο αγάπης, δημιουργημένη κυρίως στον ελεύθερο χρόνο μου, με "
+"υπέροχη υποστήριξη από συνεισφέροντες ανοικτού κώδικα σε όλο τον "
+"κόσμο.</0><1>Εάν το Reactive Resume σας βοήθησε και θα θέλατε να "
+"συμβάλετε ώστε να παραμείνει δωρεάν και ανοικτό για όλους, σκεφτείτε να "
+"κάνετε μια δωρεά. Κάθε μικρή συμβολή εκτιμάται!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,25 +98,39 @@ msgid "6 months"
 msgstr "6 μήνες"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Ένας σύνδεσμος επιβεβαίωσης στάλθηκε στην τρέχουσα διεύθυνση email σας. Ελέγξτε τα εισερχόμενά σας για να επιβεβαιώσετε την αλλαγή."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Ένας σύνδεσμος επιβεβαίωσης στάλθηκε στην τρέχουσα διεύθυνση email σας. "
+"Ελέγξτε τα εισερχόμενά σας για να επιβεβαιώσετε την αλλαγή."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Ένας δωρεάν κατασκευαστής βιογραφικών σημειωμάτων ανοικτού κώδικα που απλοποιεί τη διαδικασία δημιουργίας, ενημέρωσης και κοινοποίησης του βιογραφικού σας σημειώματος."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "Ένας δωρεάν κατασκευαστής βιογραφικών σημειωμάτων ανοικτού κώδικα που "
+"απλοποιεί τη διαδικασία δημιουργίας, ενημέρωσης και κοινοποίησης του "
+"βιογραφικού σας σημειώματος."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "A link to your resume has been copied to clipboard."
-msgstr "Ένας σύνδεσμος προς το βιογραφικό σας σημείωμα αντιγράφηκε στο πρόχειρο."
+msgstr "Ένας σύνδεσμος προς το βιογραφικό σας σημείωμα αντιγράφηκε στο "
+"πρόχειρο."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Πολλοί άνθρωποι μου έχουν γράψει όλα αυτά τα χρόνια για να μοιραστούν τις εμπειρίες τους με το Reactive Resume και πώς τους βοήθησε, και δεν κουράζομαι ποτέ να τα διαβάζω. Αν έχετε μια ιστορία να μοιραστείτε, ενημερώστε με στέλνοντάς μου ένα email στο <0>{email}</0>."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Πολλοί άνθρωποι μου έχουν γράψει όλα αυτά τα χρόνια για να μοιραστούν "
+"τις εμπειρίες τους με το Reactive Resume και πώς τους βοήθησε, και δεν "
+"κουράζομαι ποτέ να τα διαβάζω. Αν έχετε μια ιστορία να μοιραστείτε, "
+"ενημερώστε με στέλνοντάς μου ένα email στο <0>{email}</0>."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Ένας νέος σύνδεσμος επαλήθευσης στάλθηκε στη διεύθυνση email σας. Ελέγξτε τα εισερχόμενά σας για να επαληθεύσετε τον λογαριασμό σας."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Ένας νέος σύνδεσμος επαλήθευσης στάλθηκε στη διεύθυνση email σας. "
+"Ελέγξτε τα εισερχόμενά σας για να επαληθεύσετε τον λογαριασμό σας."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,12 +141,16 @@ msgid "A4"
 msgstr "Α4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Φυσικά! Μπορείτε να εξαγάγετε το βιογραφικό σας σημείωμα σε PDF με ένα μόνο κλικ. Το εξαγόμενο PDF διατηρεί άψογα όλη τη μορφοποίηση και το στυλ σας."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Φυσικά! Μπορείτε να εξαγάγετε το βιογραφικό σας σημείωμα σε PDF με ένα "
+"μόνο κλικ. Το εξαγόμενο PDF διατηρεί άψογα όλη τη μορφοποίηση και το "
+"στυλ σας."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
-msgstr "Αποκτήστε πρόσβαση στα βιογραφικά σημειώματά σας και στα δεδομένα σας προγραμματιστικά χρησιμοποιώντας το API."
+msgstr "Αποκτήστε πρόσβαση στα βιογραφικά σημειώματά σας και στα δεδομένα σας "
+"προγραμματιστικά χρησιμοποιώντας το API."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Add a custom field"
@@ -199,7 +228,8 @@ msgstr "Προσθέστε και δοκιμάστε έναν πάροχο πρ�
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Add and test a provider before starting an agent thread."
-msgstr "Προσθέστε και δοκιμάστε έναν πάροχο πριν ξεκινήσετε ένα νήμα εκπροσώπου."
+msgstr "Προσθέστε και δοκιμάστε έναν πάροχο πριν ξεκινήσετε ένα νήμα "
+"εκπροσώπου."
 
 #: src/components/input/rich-input.tsx
 msgid "Add Column After"
@@ -215,7 +245,8 @@ msgstr "Προσθέστε λέξη-κλειδί"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add multiple roles to show career progression at the same company."
-msgstr "Προσθέστε πολλαπλούς ρόλους για να εμφανίσετε την επαγγελματική εξέλιξη στην ίδια εταιρεία."
+msgstr "Προσθέστε πολλαπλούς ρόλους για να εμφανίσετε την επαγγελματική εξέλιξη "
+"στην ίδια εταιρεία."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
@@ -238,8 +269,11 @@ msgid "Add Row Before"
 msgstr "Προσθήκη γραμμής πριν"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Προσαρμόστε το βιογραφικό σας για έναν ρόλο με προτεραιότητα από απόσταση που δίνει έμφαση στην ασύγχρονη επικοινωνία και την ανάληψη ευθύνης."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Προσαρμόστε το βιογραφικό σας για έναν ρόλο με προτεραιότητα από "
+"απόσταση που δίνει έμφαση στην ασύγχρονη επικοινωνία και την ανάληψη "
+"ευθύνης."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,33 +287,36 @@ msgstr "Μέσο"
 msgid "Agent ready"
 msgstr "Πράκτορας έτοιμος"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Πράκτορες"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "ΤΝ"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Η ρύθμιση του παράγοντα τεχνητής νοημοσύνης δεν είναι διαθέσιμη αυτήν τη στιγμή. Δοκιμάστε ξανά σε λίγο."
+msgstr "Η ρύθμιση του παράγοντα τεχνητής νοημοσύνης δεν είναι διαθέσιμη αυτήν "
+"τη στιγμή. Δοκιμάστε ξανά σε λίγο."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Η ρύθμιση του παράγοντα AI δεν είναι διαθέσιμη μέχρι να ρυθμιστούν οι παράμετροι REDIS_URL και ENCRYPTION_SECRET."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "Η ρύθμιση του παράγοντα AI δεν είναι διαθέσιμη μέχρι να ρυθμιστούν οι "
+"παράμετροι REDIS_URL και ENCRYPTION_SECRET."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Η διαχείριση παρόχων τεχνητής νοημοσύνης δεν είναι διαθέσιμη μέχρι να ρυθμιστούν οι παράμετροι REDIS_URL και ENCRYPTION_SECRET."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "Η διαχείριση παρόχων τεχνητής νοημοσύνης δεν είναι διαθέσιμη μέχρι να "
+"ρυθμιστούν οι παράμετροι REDIS_URL και ENCRYPTION_SECRET."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
-msgstr "Η διαχείριση παρόχων τεχνητής νοημοσύνης δεν είναι διαθέσιμη. Δοκιμάστε ξανά."
+msgstr "Η διαχείριση παρόχων τεχνητής νοημοσύνης δεν είναι διαθέσιμη. Δοκιμάστε "
+"ξανά."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider saved. Test it before use."
-msgstr "Ο πάροχος τεχνητής νοημοσύνης αποθηκεύτηκε. Δοκιμάστε τον πριν από τη χρήση."
+msgstr "Ο πάροχος τεχνητής νοημοσύνης αποθηκεύτηκε. Δοκιμάστε τον πριν από τη "
+"χρήση."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI Providers"
@@ -287,7 +324,16 @@ msgstr "Πάροχοι Τεχνητής Νοημοσύνης"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "Οι πάροχοι τεχνητής νοημοσύνης απαιτούν τη διαμόρφωση των REDIS_URL και ENCRYPTION_SECRET."
+msgstr "Οι πάροχοι τεχνητής νοημοσύνης απαιτούν τη διαμόρφωση των REDIS_URL και "
+"ENCRYPTION_SECRET."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -313,7 +359,12 @@ msgstr "Προέκυψε σφάλμα κατά τη φόρτωση της σελ
 #. Fallback toast when importing a resume fails for an unknown reason
 #: src/dialogs/resume/import.tsx
 msgid "An unknown error occurred while importing your resume."
-msgstr "Προέκυψε άγνωστο σφάλμα κατά την εισαγωγή του βιογραφικού σας σημειώματος."
+msgstr "Προέκυψε άγνωστο σφάλμα κατά την εισαγωγή του βιογραφικού σας "
+"σημειώματος."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
@@ -332,16 +383,23 @@ msgid "Anthropic Claude"
 msgstr "Ανθρωπική Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Όποιος επισκέπτεται το δημόσιο URL του βιογραφικού σημειώματος πρέπει να εισαγάγει αυτόν τον κωδικό πρόσβασης για να αποκτήσει πρόσβαση σε αυτό."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Όποιος επισκέπτεται το δημόσιο URL του βιογραφικού σημειώματος πρέπει "
+"να εισαγάγει αυτόν τον κωδικό πρόσβασης για να αποκτήσει πρόσβαση σε "
+"αυτό."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Όποιος έχει το δημόσιο URL του βιογραφικού σημειώματος θα μπορεί να βλέπει και να κατεβάζει το βιογραφικό σας σημείωμα χωρίς να εισάγει κωδικό πρόσβασης."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Όποιος έχει το δημόσιο URL του βιογραφικού σημειώματος θα μπορεί να "
+"βλέπει και να κατεβάζει το βιογραφικό σας σημείωμα χωρίς να εισάγει "
+"κωδικό πρόσβασης."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
-msgstr "Οποιοσδήποτε διαθέτει τον σύνδεσμο μπορεί να δει και να κατεβάσει το βιογραφικό σημείωμα."
+msgstr "Οποιοσδήποτε διαθέτει τον σύνδεσμο μπορεί να δει και να κατεβάσει το "
+"βιογραφικό σημείωμα."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "API Access"
@@ -359,7 +417,8 @@ msgstr "Κλειδιά API"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "Τα κλειδιά API κρυπτογραφούνται στον διακομιστή και δεν εμφανίζονται ποτέ ξανά μετά την αποθήκευση."
+msgstr "Τα κλειδιά API κρυπτογραφούνται στον διακομιστή και δεν εμφανίζονται "
+"ποτέ ξανά μετά την αποθήκευση."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -420,7 +479,8 @@ msgstr "Είστε βέβαιοι ότι θέλετε να κλειδώσετε 
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Are you sure you want to remove password protection?"
-msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε την προστασία με κωδικό πρόσβασης;"
+msgstr "Είστε βέβαιοι ότι θέλετε να καταργήσετε την προστασία με κωδικό "
+"πρόσβασης;"
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "Are you sure you want to reset this section?"
@@ -457,7 +517,8 @@ msgid "Authentication"
 msgstr "Έλεγχος ταυτότητας"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
 msgstr "Διαθέσιμη σε πολλές γλώσσες. Αν θέλετε να συμβάλετε, δείτε το Crowdin."
 
 #: src/dialogs/resume/sections/award.tsx
@@ -542,6 +603,14 @@ msgstr "Βουλγαρικά"
 msgid "Bullet List"
 msgstr "Λίστα κουκκίδων"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +658,8 @@ msgstr "Ακύρωση"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Δεν είναι δυνατή η επαναφορά. Το βιογραφικό έχει αλλάξει από τότε που εφαρμόστηκε αυτή η επεξεργασία."
+msgstr "Δεν είναι δυνατή η επαναφορά. Το βιογραφικό έχει αλλάξει από τότε που "
+"εφαρμόστηκε αυτή η επεξεργασία."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -623,7 +693,8 @@ msgstr "Αλλαγή θέματος σε…"
 
 #: src/dialogs/resume/index.tsx
 msgid "Changed your mind? Rename your resume to something more descriptive."
-msgstr "Αλλάξατε γνώμη; Μετονομάστε το βιογραφικό σας σημείωμα σε κάτι πιο περιγραφικό."
+msgstr "Αλλάξατε γνώμη; Μετονομάστε το βιογραφικό σας σημείωμα σε κάτι πιο "
+"περιγραφικό."
 
 #: src/routes/_home/-sections/footer.tsx
 msgid "Changelog"
@@ -635,7 +706,8 @@ msgstr "Κουβέντα"
 
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Check your email for a link to reset your password."
-msgstr "Ελέγξτε το email σας για έναν σύνδεσμο επαναφοράς του κωδικού πρόσβασης."
+msgstr "Ελέγξτε το email σας για έναν σύνδεσμο επαναφοράς του κωδικού "
+"πρόσβασης."
 
 #: src/features/auth/pages/register.tsx
 msgid "Check your email for a link to verify your account."
@@ -664,8 +736,10 @@ msgid "Choose a resume"
 msgstr "Επιλέξτε ένα βιογραφικό"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Επιλέξτε μια υπάρχουσα συζήτηση από την πλαϊνή γραμμή ή ξεκινήστε ένα νέο νήμα που εστιάζει σε προσχέδια."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Επιλέξτε μια υπάρχουσα συζήτηση από την πλαϊνή γραμμή ή ξεκινήστε ένα "
+"νέο νήμα που εστιάζει σε προσχέδια."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +788,11 @@ msgid "Company"
 msgstr "Εταιρεία"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Συγκρίνετε αυτό το βιογραφικό με τη διεύθυνση URL αυτής της θέσης και ενημερώστε τις λέξεις-κλειδιά διατηρώντας παράλληλα τη φωνή σας συνοπτική και αξιόπιστη."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Συγκρίνετε αυτό το βιογραφικό με τη διεύθυνση URL αυτής της θέσης και "
+"ενημερώστε τις λέξεις-κλειδιά διατηρώντας παράλληλα τη φωνή σας "
+"συνοπτική και αξιόπιστη."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +831,20 @@ msgid "Continue where you left off"
 msgstr "Συνεχίστε από εκεί που σταματήσατε"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Συνεχίστε από εκεί που σταματήσατε, εισάγοντας ένα υπάρχον βιογραφικό σημείωμα που δημιουργήσατε με το Reactive Resume ή οποιονδήποτε άλλο κατασκευαστή βιογραφικών σημειωμάτων. Οι υποστηριζόμενες μορφές περιλαμβάνουν PDF, Microsoft Word, καθώς και αρχεία JSON από το Reactive Resume."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Συνεχίστε από εκεί που σταματήσατε, εισάγοντας ένα υπάρχον βιογραφικό "
+"σημείωμα που δημιουργήσατε με το Reactive Resume ή οποιονδήποτε άλλο "
+"κατασκευαστή βιογραφικών σημειωμάτων. Οι υποστηριζόμενες μορφές "
+"περιλαμβάνουν PDF, Microsoft Word, καθώς και αρχεία JSON από το "
+"Reactive Resume."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Οι συνεισφορές χρηματοδοτούν διορθώσεις σφαλμάτων, ενημερώσεις ασφαλείας και συνεχείς βελτιώσεις ώστε η εφαρμογή να λειτουργεί ομαλά."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Οι συνεισφορές χρηματοδοτούν διορθώσεις σφαλμάτων, ενημερώσεις "
+"ασφαλείας και συνεχείς βελτιώσεις ώστε η εφαρμογή να λειτουργεί ομαλά."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -777,7 +862,8 @@ msgstr "Αντιγραφή"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy and store these backup codes in case you lose your device."
-msgstr "Αντιγράψτε και αποθηκεύστε αυτούς τους εφεδρικούς κωδικούς σε περίπτωση που χάσετε τη συσκευή σας."
+msgstr "Αντιγράψτε και αποθηκεύστε αυτούς τους εφεδρικούς κωδικούς σε περίπτωση "
+"που χάσετε τη συσκευή σας."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy Backup Codes"
@@ -788,8 +874,10 @@ msgid "Copy JSON"
 msgstr "Αντιγραφή JSON"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Αντιγράψτε αυτό το μυστικό κλειδί και χρησιμοποιήστε το στις εφαρμογές σας για να αποκτήσετε πρόσβαση στα δεδομένα σας."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Αντιγράψτε αυτό το μυστικό κλειδί και χρησιμοποιήστε το στις εφαρμογές "
+"σας για να αποκτήσετε πρόσβαση στα δεδομένα σας."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1025,10 @@ msgstr "Δημιουργήστε ένα τώρα"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Δημιουργία βιογραφικού σημειώματος με επιλογές"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1231,27 @@ msgid "Download"
 msgstr "Λήψη"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή εγγράφου Word. Χρησιμοποιήστε αυτό το αρχείο για να προσαρμόσετε περαιτέρω το βιογραφικό σας στο Microsoft Word ή στο Google Docs."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή "
+"εγγράφου Word. Χρησιμοποιήστε αυτό το αρχείο για να προσαρμόσετε "
+"περαιτέρω το βιογραφικό σας στο Microsoft Word ή στο Google Docs."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή JSON. Χρησιμοποιήστε αυτό το αρχείο για αντίγραφα ασφαλείας ή για να εισαγάγετε το βιογραφικό σας σημείωμα σε άλλες εφαρμογές, συμπεριλαμβανομένων βοηθών ΤΝ."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή JSON. "
+"Χρησιμοποιήστε αυτό το αρχείο για αντίγραφα ασφαλείας ή για να "
+"εισαγάγετε το βιογραφικό σας σημείωμα σε άλλες εφαρμογές, "
+"συμπεριλαμβανομένων βοηθών ΤΝ."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή PDF. Χρησιμοποιήστε αυτό το αρχείο για εκτύπωση ή για να μοιραστείτε εύκολα το βιογραφικό σας σημείωμα με εργοδότες."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Κατεβάστε ένα αντίγραφο του βιογραφικού σας σημειώματος σε μορφή PDF. "
+"Χρησιμοποιήστε αυτό το αρχείο για εκτύπωση ή για να μοιραστείτε εύκολα "
+"το βιογραφικό σας σημείωμα με εργοδότες."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1170,7 +1273,8 @@ msgstr "Λήψεις"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Drag and drop sections here to move them between columns"
-msgstr "Σύρετε και αποθέστε ενότητες εδώ για να τις μετακινήσετε μεταξύ των στηλών"
+msgstr "Σύρετε και αποθέστε ενότητες εδώ για να τις μετακινήσετε μεταξύ των "
+"στηλών"
 
 #. Resume card context menu action to create a copy
 #. Resume card dropdown action to create a copy
@@ -1193,7 +1297,8 @@ msgstr "Δημιουργία αντιγράφου βιογραφικού σημ�
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicate your resume to create a new one, just like the original."
-msgstr "Δημιουργήστε ένα αντίγραφο του βιογραφικού σας σημειώματος για να φτιάξετε ένα νέο, πανομοιότυπο με το αρχικό."
+msgstr "Δημιουργήστε ένα αντίγραφο του βιογραφικού σας σημειώματος για να "
+"φτιάξετε ένα νέο, πανομοιότυπο με το αρχικό."
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicating your resume..."
@@ -1274,8 +1379,10 @@ msgid "English (United Kingdom)"
 msgstr "Αγγλικά (Ηνωμένο Βασίλειο)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
-msgstr "Ενισχύστε την ασφάλεια του λογαριασμού σας με επιπλέον επίπεδα προστασίας."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
+msgstr "Ενισχύστε την ασφάλεια του λογαριασμού σας με επιπλέον επίπεδα "
+"προστασίας."
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "Enter a name for your passkey."
@@ -1283,7 +1390,8 @@ msgstr "Εισάγετε ένα όνομα για το κλειδί πρόσβα
 
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Enter one of your saved backup codes to access your account"
-msgstr "Εισαγάγετε έναν από τους αποθηκευμένους εφεδρικούς κωδικούς σας για να αποκτήσετε πρόσβαση στον λογαριασμό σας"
+msgstr "Εισαγάγετε έναν από τους αποθηκευμένους εφεδρικούς κωδικούς σας για να "
+"αποκτήσετε πρόσβαση στον λογαριασμό σας"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Enter the URL to link to"
@@ -1291,27 +1399,44 @@ msgstr "Εισαγάγετε το URL προς το οποίο θα οδηγεί
 
 #: src/features/auth/pages/verify-2fa.tsx
 msgid "Enter the verification code from your authenticator app"
-msgstr "Εισαγάγετε τον κωδικό επαλήθευσης από την εφαρμογή ελέγχου ταυτότητάς σας"
+msgstr "Εισαγάγετε τον κωδικό επαλήθευσης από την εφαρμογή ελέγχου ταυτότητάς "
+"σας"
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Enter your current password and a new password to update your account."
-msgstr "Εισαγάγετε τον τρέχοντα κωδικό πρόσβασής σας και έναν νέο κωδικό για να ενημερώσετε τον λογαριασμό σας."
+msgstr "Εισαγάγετε τον τρέχοντα κωδικό πρόσβασής σας και έναν νέο κωδικό για να "
+"ενημερώσετε τον λογαριασμό σας."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Εισαγάγετε τον κωδικό πρόσβασής σας για να επιβεβαιώσετε τη ρύθμιση ελέγχου ταυτότητας δύο παραγόντων. Όταν είναι ενεργοποιημένος, θα πρέπει να εισάγετε έναν κωδικό από την εφαρμογή ελέγχου ταυτότητάς σας κάθε φορά που συνδέεστε."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Εισαγάγετε τον κωδικό πρόσβασής σας για να επιβεβαιώσετε τη ρύθμιση "
+"ελέγχου ταυτότητας δύο παραγόντων. Όταν είναι ενεργοποιημένος, θα "
+"πρέπει να εισάγετε έναν κωδικό από την εφαρμογή ελέγχου ταυτότητάς σας "
+"κάθε φορά που συνδέεστε."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Εισαγάγετε τον κωδικό πρόσβασής σας για να απενεργοποιήσετε τον έλεγχο ταυτότητας δύο παραγόντων. Ο λογαριασμός σας θα είναι λιγότερο ασφαλής χωρίς ενεργοποιημένο 2FA."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Εισαγάγετε τον κωδικό πρόσβασής σας για να απενεργοποιήσετε τον έλεγχο "
+"ταυτότητας δύο παραγόντων. Ο λογαριασμός σας θα είναι λιγότερο ασφαλής "
+"χωρίς ενεργοποιημένο 2FA."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Κάθε συνεισφορά, μικρή ή μεγάλη, κάνει τεράστια διαφορά στο έργο.<0/>Σας ευχαριστούμε για την υποστήριξή σας!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Κάθε συνεισφορά, μικρή ή μεγάλη, κάνει τεράστια διαφορά στο "
+"έργο.<0/>Σας ευχαριστούμε για την υποστήριξή σας!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Όλα όσα χρειάζεστε για να δημιουργήσετε, να προσαρμόσετε και να μοιραστείτε επαγγελματικά βιογραφικά σημειώματα. Δημιουργήθηκε με γνώμονα το απόρρητο, βασισμένο σε ανοικτό κώδικα και εντελώς δωρεάν για πάντα."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Όλα όσα χρειάζεστε για να δημιουργήσετε, να προσαρμόσετε και να "
+"μοιραστείτε επαγγελματικά βιογραφικά σημειώματα. Δημιουργήθηκε με "
+"γνώμονα το απόρρητο, βασισμένο σε ανοικτό κώδικα και εντελώς δωρεάν για "
+"πάντα."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1458,21 @@ msgid "Expires on {0}"
 msgstr "Λήγει στις {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Εξερευνήστε την ποικιλία από πρότυπα, το καθένα σχεδιασμένο ώστε να ταιριάζει σε διαφορετικά στυλ, επαγγέλματα και προσωπικότητες. Το Reactive Resume προσφέρει αυτή τη στιγμή 12 πρότυπα, με περισσότερα καθ’ οδόν."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Εξερευνήστε την ποικιλία από πρότυπα, το καθένα σχεδιασμένο ώστε να "
+"ταιριάζει σε διαφορετικά στυλ, επαγγέλματα και προσωπικότητες. Το "
+"Reactive Resume προσφέρει αυτή τη στιγμή 12 πρότυπα, με περισσότερα "
+"καθ’ οδόν."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Εξερευνήστε την τεκμηρίωση του API για να μάθετε πώς να ενσωματώνετε το Reactive Resume στις εφαρμογές σας. Βρείτε αναλυτικά endpoints, παραδείγματα αιτημάτων και μεθόδους ελέγχου ταυτότητας."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Εξερευνήστε την τεκμηρίωση του API για να μάθετε πώς να ενσωματώνετε το "
+"Reactive Resume στις εφαρμογές σας. Βρείτε αναλυτικά endpoints, "
+"παραδείγματα αιτημάτων και μεθόδους ελέγχου ταυτότητας."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1480,12 @@ msgstr "Εξαγωγή"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Εξαγάγετε το βιογραφικό σας σε μορφή PDF άμεσα, χωρίς αναμονή ή καθυστερήσεις."
+msgstr "Εξαγάγετε το βιογραφικό σας σε μορφή PDF άμεσα, χωρίς αναμονή ή "
+"καθυστερήσεις."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1398,12 +1537,14 @@ msgstr "Απέτυχε η διαγραφή του λογαριασμού σας.
 #. Fallback toast when disabling two-factor authentication fails
 #: src/dialogs/auth/disable-two-factor.tsx
 msgid "Failed to disable two-factor authentication. Please try again."
-msgstr "Απέτυχε η απενεργοποίηση του ελέγχου ταυτότητας δύο παραγόντων. Προσπαθήστε ξανά."
+msgstr "Απέτυχε η απενεργοποίηση του ελέγχου ταυτότητας δύο παραγόντων. "
+"Προσπαθήστε ξανά."
 
 #. Fallback toast when enabling two-factor authentication fails
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to enable two-factor authentication. Please try again."
-msgstr "Απέτυχε η ενεργοποίηση του ελέγχου ταυτότητας δύο παραγόντων. Προσπαθήστε ξανά."
+msgstr "Απέτυχε η ενεργοποίηση του ελέγχου ταυτότητας δύο παραγόντων. "
+"Προσπαθήστε ξανά."
 
 #. Fallback toast when linking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
@@ -1442,7 +1583,8 @@ msgstr "Αποτυχία αποθήκευσης παρόχου τεχνητής 
 #. Fallback toast when requesting password reset email fails without backend message
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Failed to send password reset email. Please try again."
-msgstr "Απέτυχε η αποστολή email επαναφοράς κωδικού πρόσβασης. Προσπαθήστε ξανά."
+msgstr "Απέτυχε η αποστολή email επαναφοράς κωδικού πρόσβασης. Προσπαθήστε "
+"ξανά."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to setup two-factor authentication."
@@ -1502,7 +1644,8 @@ msgstr "Απέτυχε η επαλήθευση του κωδικού πρόσβ�
 #. Fallback toast when verifying a backup two-factor authentication code fails
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Failed to verify your backup code. Please try again."
-msgstr "Απέτυχε η επαλήθευση του κωδικού αντιγράφων ασφαλείας σας. Παρακαλώ δοκιμάστε ξανά."
+msgstr "Απέτυχε η επαλήθευση του κωδικού αντιγράφων ασφαλείας σας. Παρακαλώ "
+"δοκιμάστε ξανά."
 
 #. Fallback toast when verifying a two-factor authentication code fails
 #. Fallback toast when verifying two-factor setup code fails
@@ -1520,8 +1663,10 @@ msgid "Filter by"
 msgstr "Φιλτράρισμα κατά"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Βρείτε αδύναμες κουκκίδες και ξαναγράψτε τες με ισχυρότερα αποτελέσματα, αριθμούς, εύρος και πιο σαφή ρήματα."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Βρείτε αδύναμες κουκκίδες και ξαναγράψτε τες με ισχυρότερα "
+"αποτελέσματα, αριθμούς, εύρος και πιο σαφή ρήματα."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1701,11 @@ msgid "For a secure and distraction-free experience."
 msgstr "Για μια ασφαλή και χωρίς περισπασμούς εμπειρία."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "Για παράδειγμα, πληροφορίες σχετικά με τις εταιρείες στις οποίες στείλατε το βιογραφικό σας σημείωμα ή τους συνδέσμους προς τις περιγραφές θέσεων εργασίας μπορούν να σημειωθούν εδώ."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "Για παράδειγμα, πληροφορίες σχετικά με τις εταιρείες στις οποίες "
+"στείλατε το βιογραφικό σας σημείωμα ή τους συνδέσμους προς τις "
+"περιγραφές θέσεων εργασίας μπορούν να σημειωθούν εδώ."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1760,19 @@ msgid "German"
 msgstr "Γερμανικά"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Λάβετε μια επισκόπηση του βιογραφικού σας με συνολική βαθμολογία, τα δυνατά σημεία και προτάσεις που μπορούν να αξιοποιηθούν."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Λάβετε μια επισκόπηση του βιογραφικού σας με συνολική βαθμολογία, τα "
+"δυνατά σημεία και προτάσεις που μπορούν να αξιοποιηθούν."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Λάβετε μια εμπεριστατωμένη επισκόπηση του βιογραφικού σας με τεχνητή νοημοσύνη με συνολική βαθμολογία, βασικά πλεονεκτήματα και πρακτικές προτάσεις. Για να ενεργοποιήσετε αυτή τη λειτουργία, ενημερώστε τις ρυθμίσεις τεχνητής νοημοσύνης."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Λάβετε μια εμπεριστατωμένη επισκόπηση του βιογραφικού σας με τεχνητή "
+"νοημοσύνη με συνολική βαθμολογία, βασικά πλεονεκτήματα και πρακτικές "
+"προτάσεις. Για να ενεργοποιήσετε αυτή τη λειτουργία, ενημερώστε τις "
+"ρυθμίσεις τεχνητής νοημοσύνης."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1874,25 @@ msgid "Hebrew"
 msgstr "Εβραϊκά"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Βοηθήστε με να φέρω στην ομάδα πιο έμπειρους συνεισφέροντες, μειώνοντας το βάρος από έναν μόνο συντηρητή και επιταχύνοντας την ανάπτυξη."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Βοηθήστε με να φέρω στην ομάδα πιο έμπειρους συνεισφέροντες, μειώνοντας "
+"το βάρος από έναν μόνο συντηρητή και επιταχύνοντας την ανάπτυξη."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Βοηθήστε στη μετάφραση της εφαρμογής στη γλώσσα σας"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Εδώ θα βρείτε μια γκάμα προτύπων βιογραφικού σημειώματος για διαφορετικά επαγγέλματα και προσωπικότητες. Είτε προτιμάτε μοντέρνο ή κλασικό, έντονο ή απλό, υπάρχει ένας σχεδιασμός που σας ταιριάζει. Δείτε τις επιλογές παρακάτω και επιλέξτε το πρότυπο που ταιριάζει στο στυλ σας."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Εδώ θα βρείτε μια γκάμα προτύπων βιογραφικού σημειώματος για "
+"διαφορετικά επαγγέλματα και προσωπικότητες. Είτε προτιμάτε μοντέρνο ή "
+"κλασικό, έντονο ή απλό, υπάρχει ένας σχεδιασμός που σας ταιριάζει. "
+"Δείτε τις επιλογές παρακάτω και επιλέξτε το πρότυπο που ταιριάζει στο "
+"στυλ σας."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1987,10 @@ msgid "Icon"
 msgstr "Εικονίδιο"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Εντοπίστε κενά σε ένα σύστημα παρακολούθησης υποψηφίων και εφαρμόστε μόνο βελτιώσεις λέξεων-κλειδιών υψηλής αξιοπιστίας."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Εντοπίστε κενά σε ένα σύστημα παρακολούθησης υποψηφίων και εφαρμόστε "
+"μόνο βελτιώσεις λέξεων-κλειδιών υψηλής αξιοπιστίας."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +2009,10 @@ msgstr "Εισαγωγή του βιογραφικού σας σημειώματ
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "Εισαγωγή…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2077,10 @@ msgstr "Πλάγια"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Ιαπωνικά"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,8 +2329,10 @@ msgid "Main navigation"
 msgstr "Κύρια πλοήγηση"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Κάντε το τμήμα εμπειρίας πιο προσανατολισμένο στα αποτελέσματα και αφαιρέστε τις αόριστες αρμοδιότητες."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Κάντε το τμήμα εμπειρίας πιο προσανατολισμένο στα αποτελέσματα και "
+"αφαιρέστε τις αόριστες αρμοδιότητες."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2354,10 @@ msgstr "Περιθώριο (οριζόντιο)"
 msgid "Margin (Vertical)"
 msgstr "Περιθώριο (κάθετο)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2367,10 @@ msgstr "Μεσαίο"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2415,10 @@ msgid "Network"
 msgstr "Δίκτυο"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "Νέες λειτουργίες προστίθενται και βελτιώνονται συνεχώς, οπότε φροντίστε να επιστρέφετε συχνά."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "Νέες λειτουργίες προστίθενται και βελτιώνονται συνεχώς, οπότε φροντίστε "
+"να επιστρέφετε συχνά."
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2450,10 @@ msgstr "Χωρίς διαφημίσεις, χωρίς παρακολούθηση
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "Δεν επιστράφηκαν δεδομένα από τον πάροχο ΤΝ."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2545,15 @@ msgid "opens in new tab"
 msgstr "ανοίγει σε νέα καρτέλα"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Προαιρετικά, ορίστε έναν κωδικό πρόσβασης ώστε μόνο τα άτομα που γνωρίζουν τον κωδικό να μπορούν να βλέπουν το βιογραφικό σας σημείωμα μέσω του συνδέσμου."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "Προαιρετικά, ορίστε έναν κωδικό πρόσβασης ώστε μόνο τα άτομα που "
+"γνωρίζουν τον κωδικό να μπορούν να βλέπουν το βιογραφικό σας σημείωμα "
+"μέσω του συνδέσμου."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "ή συνεχίστε με"
 
@@ -2443,6 +2637,10 @@ msgstr "Η προστασία με κωδικό πρόσβασης έχει απ
 msgid "Password protection has been enabled."
 msgstr "Η προστασία με κωδικό πρόσβασης έχει ενεργοποιηθεί."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Εφαρμόστηκε ενημέρωση κώδικα"
@@ -2484,8 +2682,10 @@ msgid "Persian"
 msgstr "Περσικά"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Προσωποποιήστε το βιογραφικό σας σημείωμα με οποιαδήποτε χρώματα, γραμματοσειρές ή σχέδια και κάντε το πραγματικά δικό σας."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Προσωποποιήστε το βιογραφικό σας σημείωμα με οποιαδήποτε χρώματα, "
+"γραμματοσειρές ή σχέδια και κάντε το πραγματικά δικό σας."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2701,10 @@ msgid "Please enter a new password for your account"
 msgstr "Εισαγάγετε έναν νέο κωδικό πρόσβασης για τον λογαριασμό σας"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Εισαγάγετε τον κωδικό πρόσβασης που μοιράστηκε μαζί σας ο κάτοχος του βιογραφικού σημειώματος για να συνεχίσετε."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Εισαγάγετε τον κωδικό πρόσβασης που μοιράστηκε μαζί σας ο κάτοχος του "
+"βιογραφικού σημειώματος για να συνεχίσετε."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2754,20 @@ msgid "Preferences"
 msgstr "Προτιμήσεις"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Να προετοιμάσω μια συντηρητική ενημέρωση που βελτιώνει τη σαφήνεια χωρίς να αλλάζει την αφήγηση της καριέρας μου."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Να προετοιμάσω μια συντηρητική ενημέρωση που βελτιώνει τη σαφήνεια "
+"χωρίς να αλλάζει την αφήγηση της καριέρας μου."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Προεπιλογές"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Πατήστε <0>{RETURN_KEY}</0> ή <1>{COMMA_KEY}</1> για να προσθέσετε ή να αποθηκεύσετε τη λέξη-κλειδί."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Πατήστε <0>{RETURN_KEY}</0> ή <1>{COMMA_KEY}</1> για να προσθέσετε ή να "
+"αποθηκεύσετε τη λέξη-κλειδί."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2600,11 +2806,14 @@ msgstr "Έργα"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Protect your resume from unauthorized access with a password"
-msgstr "Προστατέψτε το βιογραφικό σας σημείωμα από μη εξουσιοδοτημένη πρόσβαση με έναν κωδικό πρόσβασης"
+msgstr "Προστατέψτε το βιογραφικό σας σημείωμα από μη εξουσιοδοτημένη πρόσβαση "
+"με έναν κωδικό πρόσβασης"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Προστατέψτε το βιογραφικό σας σημείωμα με έναν κωδικό πρόσβασης και επιτρέψτε μόνο σε άτομα που γνωρίζουν τον κωδικό να το βλέπουν."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Προστατέψτε το βιογραφικό σας σημείωμα με έναν κωδικό πρόσβασης και "
+"επιτρέψτε μόνο σε άτομα που γνωρίζουν τον κωδικό να το βλέπουν."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2833,10 @@ msgstr "Δημοσιεύσεις"
 msgid "Publisher"
 msgstr "Εκδότης"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - Μετάβαση στην αρχική σελίδα"
@@ -2634,24 +2847,50 @@ msgid "Reactive Resume (JSON)"
 msgstr "Αντιδραστικό βιογραφικό σημείωμα (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Το Reactive Resume συνεχίζει να αναπτύσσεται χάρη στη ζωντανή του κοινότητα. Αυτό το έργο οφείλει την πρόοδό του σε πολλά άτομα που αφιέρωσαν τον χρόνο και τις δεξιότητές τους για να το βελτιώσουν. Γιορτάζουμε τους προγραμματιστές που βελτίωσαν τις λειτουργίες του στο GitHub, τους γλωσσολόγους των οποίων οι μεταφράσεις στο Crowdin το έκαναν προσβάσιμο σε ένα ευρύτερο κοινό και τους ανθρώπους που δώρισαν για να στηρίξουν τη συνεχιζόμενη ανάπτυξή του."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Το Reactive Resume συνεχίζει να αναπτύσσεται χάρη στη ζωντανή του "
+"κοινότητα. Αυτό το έργο οφείλει την πρόοδό του σε πολλά άτομα που "
+"αφιέρωσαν τον χρόνο και τις δεξιότητές τους για να το βελτιώσουν. "
+"Γιορτάζουμε τους προγραμματιστές που βελτίωσαν τις λειτουργίες του στο "
+"GitHub, τους γλωσσολόγους των οποίων οι μεταφράσεις στο Crowdin το "
+"έκαναν προσβάσιμο σε ένα ευρύτερο κοινό και τους ανθρώπους που δώρισαν "
+"για να στηρίξουν τη συνεχιζόμενη ανάπτυξή του."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Το Reactive Resume είναι ένα δωρεάν έργο ανοικτού κώδικα, φτιαγμένο με αγάπη και συντηρούμενο από εμένα και μια κοινότητα συνεισφερόντων. Οι δωρεές σας βοηθούν να παραμένουν τα φώτα αναμμένα και ο κώδικας να συνεχίζει να ρέει."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Το Reactive Resume είναι ένα δωρεάν έργο ανοικτού κώδικα, φτιαγμένο με "
+"αγάπη και συντηρούμενο από εμένα και μια κοινότητα συνεισφερόντων. Οι "
+"δωρεές σας βοηθούν να παραμένουν τα φώτα αναμμένα και ο κώδικας να "
+"συνεχίζει να ρέει."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Το Reactive Resume είναι ένας δωρεάν κατασκευαστής βιογραφικών σημειωμάτων ανοικτού κώδικα που απλοποιεί τη διαδικασία δημιουργίας, ενημέρωσης και κοινοποίησης του βιογραφικού σας σημειώματος."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Το Reactive Resume είναι ένας δωρεάν κατασκευαστής βιογραφικών "
+"σημειωμάτων ανοικτού κώδικα που απλοποιεί τη διαδικασία δημιουργίας, "
+"ενημέρωσης και κοινοποίησης του βιογραφικού σας σημειώματος."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Το Reactive Resume είναι δωρεάν και ανοιχτού κώδικα. Αν σας έχει βοηθήσει, σκεφτείτε να κάνετε μια δωρεά."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Το Reactive Resume είναι δωρεάν και ανοιχτού κώδικα. Αν σας έχει "
+"βοηθήσει, σκεφτείτε να κάνετε μια δωρεά."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Το Reactive Resume είναι ανοικτού κώδικα, με έμφαση στο απόρρητο και εντελώς δωρεάν. Σε αντίθεση με άλλους κατασκευαστές βιογραφικών σημειωμάτων, δεν εμφανίζει διαφημίσεις, δεν παρακολουθεί τα δεδομένα σας και δεν περιορίζει τις λειτουργίες του πίσω από paywall."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Το Reactive Resume είναι ανοικτού κώδικα, με έμφαση στο απόρρητο και "
+"εντελώς δωρεάν. Σε αντίθεση με άλλους κατασκευαστές βιογραφικών "
+"σημειωμάτων, δεν εμφανίζει διαφημίσεις, δεν παρακολουθεί τα δεδομένα "
+"σας και δεν περιορίζει τις λειτουργίες του πίσω από paywall."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +3004,11 @@ msgid "Restore"
 msgstr "Επαναφέρω"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Επαναφορά του βιογραφικού σημειώματος πριν από αυτήν την ενημέρωση κώδικα; Αυτό θα ακυρώσει αυτήν την ενημέρωση κώδικα και τυχόν ενημερώσεις κώδικα που εφαρμόστηκαν μετά από αυτήν."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Επαναφορά του βιογραφικού σημειώματος πριν από αυτήν την ενημέρωση "
+"κώδικα; Αυτό θα ακυρώσει αυτήν την ενημέρωση κώδικα και τυχόν "
+"ενημερώσεις κώδικα που εφαρμόστηκαν μετά από αυτήν."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +3039,23 @@ msgid "Retry"
 msgstr "Δοκιμάζω πάλι"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Ελέγξτε το βιογραφικό σημείωμα με βάση την περιγραφή της θέσης εργασίας και κάντε μου ερωτήσεις πριν αλλάξετε αβέβαια σημεία."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Ελέγξτε το βιογραφικό σημείωμα με βάση την περιγραφή της θέσης εργασίας "
+"και κάντε μου ερωτήσεις πριν αλλάξετε αβέβαια σημεία."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Επαναδιατυπώστε την περίληψη ώστε να στοχεύει σε έναν ρόλο ανώτερου διευθυντή μηχανικών χωρίς να ακούγεται γενική."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Επαναδιατυπώστε την περίληψη ώστε να στοχεύει σε έναν ρόλο ανώτερου "
+"διευθυντή μηχανικών χωρίς να ακούγεται γενική."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Ξαναγράψτε αυτό το βιογραφικό για μια μετάβαση από τον ιδρυτή σε επικεφαλής προϊόντος σε μια νεοσύστατη επιχείρηση με σαφή επιχειρηματικό αντίκτυπο."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Ξαναγράψτε αυτό το βιογραφικό για μια μετάβαση από τον ιδρυτή σε "
+"επικεφαλής προϊόντος σε μια νεοσύστατη επιχείρηση με σαφή "
+"επιχειρηματικό αντίκτυπο."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3082,10 @@ msgid "rules"
 msgstr "κανόνες"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Εκτελέστε την πρώτη σας ανάλυση για να λάβετε έναν πίνακα βαθμολογίας, τα δυνατά σημεία και τις προτάσεις με προτεραιότητες."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Εκτελέστε την πρώτη σας ανάλυση για να λάβετε έναν πίνακα βαθμολογίας, "
+"τα δυνατά σημεία και τις προτάσεις με προτεραιότητες."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3121,11 @@ msgid "Save Provider"
 msgstr "Αποθήκευση παρόχου"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Σαρώστε τον παρακάτω κωδικό QR με την προτιμώμενη εφαρμογή ελέγχου ταυτότητας. Μπορείτε επίσης να αντιγράψετε το παρακάτω μυστικό και να το επικολλήσετε στην εφαρμογή σας."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Σαρώστε τον παρακάτω κωδικό QR με την προτιμώμενη εφαρμογή ελέγχου "
+"ταυτότητας. Μπορείτε επίσης να αντιγράψετε το παρακάτω μυστικό και να "
+"το επικολλήσετε στην εφαρμογή σας."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3168,7 @@ msgid "Section Type"
 msgstr "Τύπος ενότητας"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Επιλέξτε ένα βιογραφικό"
 
@@ -2983,7 +3238,8 @@ msgstr "Πλάτος σκιάς"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Share your resume with a public URL, and let others view it."
-msgstr "Μοιραστείτε το βιογραφικό σας σημείωμα με ένα δημόσιο URL και επιτρέψτε σε άλλους να το βλέπουν."
+msgstr "Μοιραστείτε το βιογραφικό σας σημείωμα με ένα δημόσιο URL και επιτρέψτε "
+"σε άλλους να το βλέπουν."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Shareable Links"
@@ -3078,28 +3334,44 @@ msgid "Signing up..."
 msgstr "Εγγραφή..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Μονή στήλη με ματζέντα αριστερό περίγραμμα· συμπαγές και αποδοτικό για αιτήσεις αρχικού επιπέδου ή πρακτικής άσκησης."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Μονή στήλη με ματζέντα αριστερό περίγραμμα· συμπαγές και αποδοτικό για "
+"αιτήσεις αρχικού επιπέδου ή πρακτικής άσκησης."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Μονή στήλη με μίνιμαλ επάνω κεφαλίδα και πολύ κενό χώρο· καθαρό και μοντέρνο για σχεδιαστές ή δημιουργούς περιεχομένου."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Μονή στήλη με μίνιμαλ επάνω κεφαλίδα και πολύ κενό χώρο· καθαρό και "
+"μοντέρνο για σχεδιαστές ή δημιουργούς περιεχομένου."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Μονή στήλη με πλαϊνή μπάρα και καθαρή διάταξη πλέγματος· ευέλικτο για κάθε επαγγελματικό ή τεχνικό ρόλο."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Μονή στήλη με πλαϊνή μπάρα και καθαρή διάταξη πλέγματος· ευέλικτο για "
+"κάθε επαγγελματικό ή τεχνικό ρόλο."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Μονόστηλο με γραμμική κεφαλίδα εισόδου τριών στηλών (θέση - οργάνωση - περίοδος)- συμπαγές και φιλικό προς την ATS, κατάλληλο για τις ασιατικές συμβάσεις βιογραφικού σημειώματος (CN/JP/KR)."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Μονόστηλο με γραμμική κεφαλίδα εισόδου τριών στηλών (θέση - οργάνωση - "
+"περίοδος)- συμπαγές και φιλικό προς την ATS, κατάλληλο για τις "
+"ασιατικές συμβάσεις βιογραφικού σημειώματος (CN/JP/KR)."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Μονόστηλο με κεφαλαία γράμματα στις επικεφαλίδες και κύριο χρώμα στο πάνω μέρος σε κάθε σελίδα. Βελτιωμένο για βιογραφικά στελεχών, συμβούλων ή νεοσύστατων επιχειρήσεων."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Μονόστηλο με κεφαλαία γράμματα στις επικεφαλίδες και κύριο χρώμα στο "
+"πάνω μέρος σε κάθε σελίδα. Βελτιωμένο για βιογραφικά στελεχών, "
+"συμβούλων ή νεοσύστατων επιχειρήσεων."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
-msgstr "Μονή στήλη· προσεγμένο και σοβαρό για ανώτερες ή θέσεις εταιρικού επιπέδου."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
+msgstr "Μονή στήλη· προσεγμένο και σοβαρό για ανώτερες ή θέσεις εταιρικού "
+"επιπέδου."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Size"
@@ -3178,7 +3450,8 @@ msgstr "Κάντε μας star στο GitHub (ανοίγει σε νέα καρ�
 #. placeholder {0}: starCount.toLocaleString()
 #: src/components/input/github-stars-button.tsx
 msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Κάντε μας star στο GitHub, αυτή τη στιγμή {0} stars (ανοίγει σε νέα καρτέλα)"
+msgstr "Κάντε μας star στο GitHub, αυτή τη στιγμή {0} stars (ανοίγει σε νέα "
+"καρτέλα)"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Start a new thread"
@@ -3190,7 +3463,8 @@ msgstr "Ξεκινήστε ένα νήμα"
 
 #: src/dialogs/resume/index.tsx
 msgid "Start building your resume by giving it a name."
-msgstr "Ξεκινήστε να φτιάχνετε το βιογραφικό σας σημείωμα δίνοντάς του ένα όνομα."
+msgstr "Ξεκινήστε να φτιάχνετε το βιογραφικό σας σημείωμα δίνοντάς του ένα "
+"όνομα."
 
 #: src/routes/dashboard/resumes/-components/cards/create-card.tsx
 #: src/routes/dashboard/resumes/-components/list-view.tsx
@@ -3272,11 +3546,35 @@ msgstr "Ετικέτες"
 
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
-msgstr "Οι ετικέτες μπορούν να χρησιμοποιηθούν για να κατηγοριοποιήσετε το βιογραφικό σας σημείωμα με βάση λέξεις-κλειδιά."
+msgstr "Οι ετικέτες μπορούν να χρησιμοποιηθούν για να κατηγοριοποιήσετε το "
+"βιογραφικό σας σημείωμα με βάση λέξεις-κλειδιά."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Προσαρμόστε αυτό το βιογραφικό σημείωμα στην περιγραφή μιας θέσης εργασίας διαχειριστή προϊόντων και δώστε έμφαση στην ανάληψη ευθύνης για τον σχεδιασμό του οδικού χάρτη, στην επικοινωνία με τα ενδιαφερόμενα μέρη και στα μετρήσιμα αποτελέσματα των λανσαρισμάτων."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Προσαρμόστε αυτό το βιογραφικό σημείωμα στην περιγραφή μιας θέσης "
+"εργασίας διαχειριστή προϊόντων και δώστε έμφαση στην ανάληψη ευθύνης "
+"για τον σχεδιασμό του οδικού χάρτη, στην επικοινωνία με τα "
+"ενδιαφερόμενα μέρη και στα μετρήσιμα αποτελέσματα των λανσαρισμάτων."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,8 +3631,10 @@ msgid "The API key has been deleted successfully."
 msgstr "Το κλειδί API διαγράφηκε με επιτυχία."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "Μετά τη διαγραφή, το κλειδί API δεν θα μπορεί πλέον να αποκτά πρόσβαση στα δεδομένα σας. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "Μετά τη διαγραφή, το κλειδί API δεν θα μπορεί πλέον να αποκτά πρόσβαση "
+"στα δεδομένα σας. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3352,7 +3652,8 @@ msgstr "Ο κωδικός πρόσβασης που εισάγατε είναι 
 
 #: src/features/auth/pages/resume-password.tsx
 msgid "The resume you are trying to access is password protected"
-msgstr "Το βιογραφικό σημείωμα στο οποίο προσπαθείτε να αποκτήσετε πρόσβαση προστατεύεται με κωδικό πρόσβασης"
+msgstr "Το βιογραφικό σημείωμα στο οποίο προσπαθείτε να αποκτήσετε πρόσβαση "
+"προστατεύεται με κωδικό πρόσβασης"
 
 #: src/components/input/rich-input.tsx
 msgid "The URL you entered is not valid."
@@ -3360,7 +3661,8 @@ msgstr "Το URL που εισαγάγατε δεν είναι έγκυρο."
 
 #: src/routes/agent/$threadId.tsx
 msgid "The working resume was deleted. This thread is read-only."
-msgstr "Το βιογραφικό σημείωμα εργασίας διαγράφηκε. Αυτό το νήμα είναι μόνο για ανάγνωση."
+msgstr "Το βιογραφικό σημείωμα εργασίας διαγράφηκε. Αυτό το νήμα είναι μόνο για "
+"ανάγνωση."
 
 #. Menu item that opens appearance theme selection submenu
 #: src/features/command-palette/pages/preferences/theme.tsx
@@ -3371,12 +3673,14 @@ msgstr "Θέμα"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Then, enter the 6 digit code that the app provides to continue."
-msgstr "Στη συνέχεια, εισαγάγετε τον 6ψήφιο κωδικό που σας δίνει η εφαρμογή για να συνεχίσετε."
+msgstr "Στη συνέχεια, εισαγάγετε τον 6ψήφιο κωδικό που σας δίνει η εφαρμογή για "
+"να συνεχίσετε."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the DOCX, please try again."
-msgstr "Υπήρξε ένα πρόβλημα κατά τη δημιουργία του DOCX, παρακαλώ δοκιμάστε ξανά."
+msgstr "Υπήρξε ένα πρόβλημα κατά τη δημιουργία του DOCX, παρακαλώ δοκιμάστε "
+"ξανά."
 
 #: src/features/resume/public/public-resume.tsx
 #: src/routes/agent/$threadId.tsx
@@ -3397,39 +3701,56 @@ msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Όλα τα δεδομένα σας θα διαγραφούν οριστικά."
+msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Όλα τα δεδομένα σας θα "
+"διαγραφούν οριστικά."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Τα μηνύματα συνομιλίας και τα μεταφορτωμένα συνημμένα θα καταργηθούν. Το προσχέδιο του βιογραφικού σημειώματος εργασίας παραμένει στον πίνακα ελέγχου σας και μπορεί να διαγραφεί ξεχωριστά."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Τα μηνύματα συνομιλίας και τα "
+"μεταφορτωμένα συνημμένα θα καταργηθούν. Το προσχέδιο του βιογραφικού "
+"σημειώματος εργασίας παραμένει στον πίνακα ελέγχου σας και μπορεί να "
+"διαγραφεί ξεχωριστά."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Τα μηνύματα και τα συνημμένα νημάτων θα καταργηθούν."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Τα μηνύματα και τα συνημμένα "
+"νημάτων θα καταργηθούν."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Δεν ήταν δυνατό το άνοιγμα αυτού του νήματος εκπροσώπου."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Αυτή η λειτουργία απαιτεί έναν δοκιμασμένο πάροχο τεχνητής νοημοσύνης. Προσθέστε έναν στις ρυθμίσεις."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Αυτή η λειτουργία απαιτεί έναν δοκιμασμένο πάροχο τεχνητής νοημοσύνης. "
+"Προσθέστε έναν στις ρυθμίσεις."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Αυτό είναι ένα φιλικό προς το URL όνομα για το βιογραφικό σας σημείωμα."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Αυτό μπορεί να πάρει μερικά λεπτά, ανάλογα με την απόκριση του παρόχου ΤΝ. Μην κλείσετε το παράθυρο ή ανανεώσετε τη σελίδα."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Αυτό μπορεί να πάρει μερικά λεπτά, ανάλογα με την απόκριση του παρόχου "
+"ΤΝ. Μην κλείσετε το παράθυρο ή ανανεώσετε τη σελίδα."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
-msgstr "Αυτό το βιογραφικό σημείωμα είναι κλειδωμένο και δεν μπορεί να ενημερωθεί."
+msgstr "Αυτό το βιογραφικό σημείωμα είναι κλειδωμένο και δεν μπορεί να "
+"ενημερωθεί."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Αυτή η ενότητα προορίζεται για τις προσωπικές σας σημειώσεις ειδικά για το συγκεκριμένο βιογραφικό σημείωμα. Το περιεχόμενο εδώ παραμένει ιδιωτικό και δεν κοινοποιείται σε κανέναν άλλον."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Αυτή η ενότητα προορίζεται για τις προσωπικές σας σημειώσεις ειδικά για "
+"το συγκεκριμένο βιογραφικό σημείωμα. Το περιεχόμενο εδώ παραμένει "
+"ιδιωτικό και δεν κοινοποιείται σε κανέναν άλλον."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3437,23 +3758,31 @@ msgstr "Αυτό το βήμα είναι προαιρετικό, αλλά συ�
 
 #: src/routes/agent/$threadId.tsx
 msgid "This thread is archived. New messages cannot be sent."
-msgstr "Αυτό το νήμα έχει αρχειοθετηθεί. Δεν είναι δυνατή η αποστολή νέων μηνυμάτων."
+msgstr "Αυτό το νήμα έχει αρχειοθετηθεί. Δεν είναι δυνατή η αποστολή νέων "
+"μηνυμάτων."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This thread is read-only"
 msgstr "Αυτό το νήμα είναι μόνο για ανάγνωση"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Αυτό το νήμα είναι μόνο για ανάγνωση επειδή το βιογραφικό σημείωμα ή ο πάροχος τεχνητής νοημοσύνης δεν είναι διαθέσιμοι."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Αυτό το νήμα είναι μόνο για ανάγνωση επειδή το βιογραφικό σημείωμα ή ο "
+"πάροχος τεχνητής νοημοσύνης δεν είναι διαθέσιμοι."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Αυτό θα δημιουργήσει ένα νέο κλειδί API για πρόσβαση στο Reactive Resume API, ώστε να επιτρέπεται σε μηχανές να αλληλεπιδρούν με τα δεδομένα του βιογραφικού σας σημειώματος."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Αυτό θα δημιουργήσει ένα νέο κλειδί API για πρόσβαση στο Reactive "
+"Resume API, ώστε να επιτρέπεται σε μηχανές να αλληλεπιδρούν με τα "
+"δεδομένα του βιογραφικού σας σημειώματος."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Αυτό θα σας βοηθήσει να το αναγνωρίσετε αργότερα, αν σκοπεύετε να έχετε πολλαπλά passkeys."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Αυτό θα σας βοηθήσει να το αναγνωρίσετε αργότερα, αν σκοπεύετε να έχετε "
+"πολλαπλά passkeys."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,20 +3807,31 @@ msgid "Threads"
 msgstr "Νήματα"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Περιορίστε την ενότητα δεξιοτήτων, ώστε να υποστηρίζει τον ρόλο-στόχο αντί να διαβάζεται σαν μια λίστα με λέξεις-κλειδιά."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Περιορίστε την ενότητα δεξιοτήτων, ώστε να υποστηρίζει τον ρόλο-στόχο "
+"αντί να διαβάζεται σαν μια λίστα με λέξεις-κλειδιά."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
-msgstr "Επίδειξη time-lapse δημιουργίας βιογραφικού σημειώματος με το Reactive Resume"
+msgstr "Επίδειξη time-lapse δημιουργίας βιογραφικού σημειώματος με το Reactive "
+"Resume"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Συμβουλή: Δώστε στο κλειδί API ένα όνομα που να αντιστοιχεί στον σκοπό του κλειδιού, ώστε να το αναγνωρίζετε εύκολα αργότερα."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Συμβουλή: Δώστε στο κλειδί API ένα όνομα που να αντιστοιχεί στον σκοπό "
+"του κλειδιού, ώστε να το αναγνωρίζετε εύκολα αργότερα."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
-msgstr "Συμβουλή: Μπορείτε να ονομάσετε το βιογραφικό σημείωμα ανάλογα με τη θέση για την οποία υποβάλλετε αίτηση."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
+msgstr "Συμβουλή: Μπορείτε να ονομάσετε το βιογραφικό σημείωμα ανάλογα με τη "
+"θέση για την οποία υποβάλλετε αίτηση."
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -3501,8 +3841,10 @@ msgid "Title"
 msgstr "Τίτλος"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Για να διαγράψετε τον λογαριασμό σας, πρέπει να εισαγάγετε το κείμενο επιβεβαίωσης και να κάνετε κλικ στο παρακάτω κουμπί."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "Για να διαγράψετε τον λογαριασμό σας, πρέπει να εισαγάγετε το κείμενο "
+"επιβεβαίωσης και να κάνετε κλικ στο παρακάτω κουμπί."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3528,7 +3870,8 @@ msgstr "Εναλλαγή νημάτων"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
 msgid "Track your resume's views and downloads"
-msgstr "Παρακολουθήστε τις προβολές και τις λήψεις του βιογραφικού σας σημειώματος"
+msgstr "Παρακολουθήστε τις προβολές και τις λήψεις του βιογραφικού σας "
+"σημειώματος"
 
 #: src/routes/_home/-sections/footer.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
@@ -3540,44 +3883,70 @@ msgid "Turkish"
 msgstr "Τουρκικά"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Ενεργοποιήστε τη δημόσια κοινοποίηση για να παρακολουθείτε πόσες φορές έχει προβληθεί ή ληφθεί το βιογραφικό σας σημείωμα. Μόνο εσείς μπορείτε να βλέπετε τα στατιστικά του βιογραφικού σας σημειώματος."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Ενεργοποιήστε τη δημόσια κοινοποίηση για να παρακολουθείτε πόσες φορές "
+"έχει προβληθεί ή ληφθεί το βιογραφικό σας σημείωμα. Μόνο εσείς μπορείτε "
+"να βλέπετε τα στατιστικά του βιογραφικού σας σημειώματος."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "Διπλή στήλη με έντονη, χρωματιστή πλαϊνή μπάρα και μπάρες δεξιοτήτων· ιδανικό για δημιουργικούς ή τεχνολογικούς ρόλους όπου το οπτικό στυλ είναι ευπρόσδεκτο."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "Διπλή στήλη με έντονη, χρωματιστή πλαϊνή μπάρα και μπάρες δεξιοτήτων· "
+"ιδανικό για δημιουργικούς ή τεχνολογικούς ρόλους όπου το οπτικό στυλ "
+"είναι ευπρόσδεκτο."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "Διπλή στήλη με σκούρα τιρκουάζ πλαϊνή μπάρα και πλέγμα δεξιοτήτων· μοντέρνα αίσθηση για προγραμματιστές, επιστήμονες δεδομένων ή τεχνικούς PM."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "Διπλή στήλη με σκούρα τιρκουάζ πλαϊνή μπάρα και πλέγμα δεξιοτήτων· "
+"μοντέρνα αίσθηση για προγραμματιστές, επιστήμονες δεδομένων ή τεχνικούς "
+"PM."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "Διπλή στήλη με χρώμα στο αριστερό περιθώριο· απλό και φιλικό για δημιουργικούς, συντακτικούς ή ρόλους αρχικού επιπέδου."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "Διπλή στήλη με χρώμα στο αριστερό περιθώριο· απλό και φιλικό για "
+"δημιουργικούς, συντακτικούς ή ρόλους αρχικού επιπέδου."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "Διπλή στήλη με απαλή, χρωματιστή πλαϊνή μπάρα· γήινο και ήρεμο, ταιριάζει σε τομείς βιωσιμότητας, υγειονομικής περίθαλψης ή μη κερδοσκοπικών οργανισμών."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "Διπλή στήλη με απαλή, χρωματιστή πλαϊνή μπάρα· γήινο και ήρεμο, "
+"ταιριάζει σε τομείς βιωσιμότητας, υγειονομικής περίθαλψης ή μη "
+"κερδοσκοπικών οργανισμών."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "Διπλή στήλη με απαλή έμφαση στην κεφαλίδα και κυκλική φωτογραφία προφίλ· ιδανικό για μάρκετινγκ, HR ή ρόλους με άμεση επαφή με πελάτες."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "Διπλή στήλη με απαλή έμφαση στην κεφαλίδα και κυκλική φωτογραφία "
+"προφίλ· ιδανικό για μάρκετινγκ, HR ή ρόλους με άμεση επαφή με πελάτες."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "Διπλή στήλη με χρωματικές πινελιές και καθαρή τυπογραφία· ισορροπημένη επιλογή για business analysts ή ρόλους λειτουργιών."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "Διπλή στήλη με χρωματικές πινελιές και καθαρή τυπογραφία· ισορροπημένη "
+"επιλογή για business analysts ή ρόλους λειτουργιών."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "Διπλή στήλη, καθαρή και επαγγελματική με διακριτικούς διαχωριστές ενοτήτων· ταιριάζει σε εταιρικές, χρηματοοικονομικές ή συμβουλευτικές θέσεις."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "Διπλή στήλη, καθαρή και επαγγελματική με διακριτικούς διαχωριστές "
+"ενοτήτων· ταιριάζει σε εταιρικές, χρηματοοικονομικές ή συμβουλευτικές "
+"θέσεις."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "Διπλή στήλη, μίνιμαλ και πυκνή σε κείμενο χωρίς διακοσμητικά στοιχεία· ιδανική για παραδοσιακούς κλάδους ή αιτήσεις με έντονη χρήση ATS."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "Διπλή στήλη, μίνιμαλ και πυκνή σε κείμενο χωρίς διακοσμητικά στοιχεία· "
+"ιδανική για παραδοσιακούς κλάδους ή αιτήσεις με έντονη χρήση ATS."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "Διπλή στήλη, μίνιμαλ με ανοιχτό γκρι πλαϊνή μπάρα και διακριτικά εικονίδια· επαγγελματικό και λιτό για νομικούς, χρηματοοικονομικούς ή διευθυντικούς ρόλους."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "Διπλή στήλη, μίνιμαλ με ανοιχτό γκρι πλαϊνή μπάρα και διακριτικά "
+"εικονίδια· επαγγελματικό και λιτό για νομικούς, χρηματοοικονομικούς ή "
+"διευθυντικούς ρόλους."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +4018,10 @@ msgstr "Ανώνυμο κλειδί πρόσβασης"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Αδοκίμαστος"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4104,10 @@ msgid "Update Password"
 msgstr "Ενημέρωση κωδικού πρόσβασης"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Ενημερώστε τις κουκκίδες του έργου για να εμφανίσετε την ηγεσία, τους περιορισμούς, τις ανταλλαγές συμβιβασμών και τα μετρήσιμα αποτελέσματα."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Ενημερώστε τις κουκκίδες του έργου για να εμφανίσετε την ηγεσία, τους "
+"περιορισμούς, τις ανταλλαγές συμβιβασμών και τα μετρήσιμα αποτελέσματα."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3832,7 +4207,8 @@ msgstr "Γίνεται επαλήθευση κωδικού πρόσβασης...
 
 #: src/features/auth/pages/register.tsx
 msgid "Verifying your email is required when resetting your password."
-msgstr "Η επαλήθευση του email σας είναι απαραίτητη κατά την επαναφορά του κωδικού πρόσβασης."
+msgstr "Η επαλήθευση του email σας είναι απαραίτητη κατά την επαναφορά του "
+"κωδικού πρόσβασης."
 
 #: src/libs/locale.ts
 msgid "Vietnamese"
@@ -3871,7 +4247,8 @@ msgstr "Πώς θέλετε να μετονομάσετε αυτή την ενό
 
 #: src/routes/_home/-sections/faq.tsx
 msgid "What makes Reactive Resume different from other resume builders?"
-msgstr "Τι κάνει το Reactive Resume διαφορετικό από άλλους κατασκευαστές βιογραφικών σημειωμάτων;"
+msgstr "Τι κάνει το Reactive Resume διαφορετικό από άλλους κατασκευαστές "
+"βιογραφικών σημειωμάτων;"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "What's new in the latest version?"
@@ -3881,7 +4258,8 @@ msgstr "Τι νέο υπάρχει στην τελευταία έκδοση;"
 #: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
 #: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "When locked, the resume cannot be updated or deleted."
-msgstr "Όταν είναι κλειδωμένο, το βιογραφικό σημείωμα δεν μπορεί να ενημερωθεί ή να διαγραφεί."
+msgstr "Όταν είναι κλειδωμένο, το βιογραφικό σημείωμα δεν μπορεί να ενημερωθεί "
+"ή να διαγραφεί."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Work OpenAI"
@@ -3896,24 +4274,45 @@ msgid "X (Twitter)"
 msgstr "Χ (Τwitter)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Ναι, το Reactive Resume είναι διαθέσιμο σε πολλές γλώσσες. Μπορείτε να επιλέξετε την προτιμώμενη γλώσσα σας στη σελίδα ρυθμίσεων ή χρησιμοποιώντας τον επιλογέα γλώσσας στην επάνω δεξιά γωνία. Αν δεν βλέπετε τη γλώσσα σας ή θα θέλατε να βελτιώσετε τις υπάρχουσες μεταφράσεις, μπορείτε να <0>συμβάλετε στις μεταφράσεις στο Crowdin<1> (ανοίγει σε νέα καρτέλα)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Ναι, το Reactive Resume είναι διαθέσιμο σε πολλές γλώσσες. Μπορείτε να "
+"επιλέξετε την προτιμώμενη γλώσσα σας στη σελίδα ρυθμίσεων ή "
+"χρησιμοποιώντας τον επιλογέα γλώσσας στην επάνω δεξιά γωνία. Αν δεν "
+"βλέπετε τη γλώσσα σας ή θα θέλατε να βελτιώσετε τις υπάρχουσες "
+"μεταφράσεις, μπορείτε να <0>συμβάλετε στις μεταφράσεις στο Crowdin<1> "
+"(ανοίγει σε νέα καρτέλα)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Ναι! Το Reactive Resume είναι εντελώς δωρεάν στη χρήση, χωρίς κρυφές χρεώσεις, επίπεδα premium ή συνδρομές. Είναι ανοικτού κώδικα και θα παραμείνει πάντα δωρεάν."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Ναι! Το Reactive Resume είναι εντελώς δωρεάν στη χρήση, χωρίς κρυφές "
+"χρεώσεις, επίπεδα premium ή συνδρομές. Είναι ανοικτού κώδικα και θα "
+"παραμείνει πάντα δωρεάν."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Μπορείτε επίσης να το αναπτύξετε στους δικούς σας διακομιστές χρησιμοποιώντας το Docker image."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Μπορείτε επίσης να το αναπτύξετε στους δικούς σας διακομιστές "
+"χρησιμοποιώντας το Docker image."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
-msgstr "Μπορείτε επίσης να χρησιμοποιήσετε το όνομα χρήστη σας για να συνδεθείτε."
+msgstr "Μπορείτε επίσης να χρησιμοποιήσετε το όνομα χρήστη σας για να "
+"συνδεθείτε."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Μπορείτε να μοιραστείτε το βιογραφικό σας σημείωμα μέσω ενός μοναδικού δημόσιου URL, να το προστατεύσετε με κωδικό πρόσβασης ή να το κατεβάσετε ως PDF για να το μοιραστείτε απευθείας. Η επιλογή είναι δική σας!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Μπορείτε να μοιραστείτε το βιογραφικό σας σημείωμα μέσω ενός μοναδικού "
+"δημόσιου URL, να το προστατεύσετε με κωδικό πρόσβασης ή να το "
+"κατεβάσετε ως PDF για να το μοιραστείτε απευθείας. Η επιλογή είναι δική "
+"σας!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3938,19 +4337,26 @@ msgstr "Οι αλλαγές σας αποθηκεύονται αυτόματα."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "Τα δεδομένα σας είναι ασφαλή και δεν κοινοποιούνται ή πωλούνται ποτέ σε κανέναν."
+msgstr "Τα δεδομένα σας είναι ασφαλή και δεν κοινοποιούνται ή πωλούνται ποτέ σε "
+"κανέναν."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Τα δεδομένα σας αποθηκεύονται με ασφάλεια και δεν κοινοποιούνται ποτέ σε τρίτους. Μπορείτε επίσης να φιλοξενήσετε μόνοι σας το Reactive Resume στους δικούς σας διακομιστές για πλήρη έλεγχο των δεδομένων σας."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Τα δεδομένα σας αποθηκεύονται με ασφάλεια και δεν κοινοποιούνται ποτέ "
+"σε τρίτους. Μπορείτε επίσης να φιλοξενήσετε μόνοι σας το Reactive "
+"Resume στους δικούς σας διακομιστές για πλήρη έλεγχο των δεδομένων σας."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "Δεν ήταν δυνατή η αποθήκευση των τελευταίων αλλαγών σας."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Ο κωδικός πρόσβασής σας επαναφέρθηκε με επιτυχία. Τώρα μπορείτε να συνδεθείτε με τον νέο σας κωδικό πρόσβασης."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Ο κωδικός πρόσβασής σας επαναφέρθηκε με επιτυχία. Τώρα μπορείτε να "
+"συνδεθείτε με τον νέο σας κωδικό πρόσβασης."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4389,21 @@ msgid "Your resume has been updated successfully."
 msgstr "Το βιογραφικό σας σημείωμα ενημερώθηκε με επιτυχία."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Ο δημόσιος σύνδεσμος του βιογραφικού σας σημειώματος προστατεύεται αυτή τη στιγμή με κωδικό πρόσβασης. Μοιραστείτε τον κωδικό μόνο με άτομα που εμπιστεύεστε."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Ο δημόσιος σύνδεσμος του βιογραφικού σας σημειώματος προστατεύεται αυτή "
+"τη στιγμή με κωδικό πρόσβασης. Μοιραστείτε τον κωδικό μόνο με άτομα που "
+"εμπιστεύεστε."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Η υποστήριξή σας διασφαλίζει ότι το έργο θα παραμείνει δωρεάν και προσβάσιμο για όλους, τώρα και στο μέλλον."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Η υποστήριξή σας διασφαλίζει ότι το έργο θα παραμείνει δωρεάν και "
+"προσβάσιμο για όλους, τώρα και στο μέλλον."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4420,3 @@ msgstr "Σμίκρυνση"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Ζουλού"
-

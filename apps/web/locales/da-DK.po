@@ -58,13 +58,23 @@ msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>Endelig</0><1>en gratis og open-source CV-bygger</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Ofte</0><1>Stillede</1><2>Spørgsmål</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Tak fordi du bruger Reactive Resume! Denne app er et kærlighedsprojekt, der for det meste er skabt i min fritid, med fantastisk støtte fra open-source bidragydere over hele verden.</0><1>Hvis Reactive Resume har været nyttig for dig, og du gerne vil hjælpe med at holde den gratis og åben for alle, så overvej at give en donation. Hvert lille bidrag er værdsat!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Tak fordi du bruger Reactive Resume! Denne app er et "
+"kærlighedsprojekt, der for det meste er skabt i min fritid, med "
+"fantastisk støtte fra open-source bidragydere over hele "
+"verden.</0><1>Hvis Reactive Resume har været nyttig for dig, og du "
+"gerne vil hjælpe med at holde den gratis og åben for alle, så overvej "
+"at give en donation. Hvert lille bidrag er værdsat!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +97,16 @@ msgid "6 months"
 msgstr "6 måneder"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Et bekræftelseslink er blevet sendt til din nuværende e-mailadresse. Tjek venligst din indbakke for at bekræfte ændringen."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Et bekræftelseslink er blevet sendt til din nuværende e-mailadresse. "
+"Tjek venligst din indbakke for at bekræfte ændringen."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "En gratis og open-source CV-bygger, der forenkler processen med at oprette, opdatere og dele dit CV."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "En gratis og open-source CV-bygger, der forenkler processen med at "
+"oprette, opdatere og dele dit CV."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +114,20 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "Et link til dit CV er kopieret til udklipsholderen."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Mange har gennem årene skrevet til mig for at dele deres oplevelser med Reactive Resume og hvordan det har hjulpet dem, og jeg bliver aldrig træt af at læse dem. Hvis du har en historie, du vil dele, så send mig en e-mail på <0>{email}</0>."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Mange har gennem årene skrevet til mig for at dele deres oplevelser med "
+"Reactive Resume og hvordan det har hjulpet dem, og jeg bliver aldrig "
+"træt af at læse dem. Hvis du har en historie, du vil dele, så send mig "
+"en e-mail på <0>{email}</0>."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Et nyt bekræftelseslink er blevet sendt til din e-mailadresse. Tjek venligst din indbakke for at verificere din konto."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Et nyt bekræftelseslink er blevet sendt til din e-mailadresse. Tjek "
+"venligst din indbakke for at verificere din konto."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,8 +138,10 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Ja, selvfølgelig! Du kan eksportere dit CV til PDF med ét klik. Den eksporterede PDF bevarer al din formatering og styling perfekt."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Ja, selvfølgelig! Du kan eksportere dit CV til PDF med ét klik. Den "
+"eksporterede PDF bevarer al din formatering og styling perfekt."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
@@ -215,7 +239,8 @@ msgstr "Tilføj nøgleord"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add multiple roles to show career progression at the same company."
-msgstr "Tilføj flere roller for at vise karriereudvikling i den samme virksomhed."
+msgstr "Tilføj flere roller for at vise karriereudvikling i den samme "
+"virksomhed."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
@@ -238,8 +263,10 @@ msgid "Add Row Before"
 msgstr "Tilføj række før"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Tilpas CV'et til en fjernstyret rolle, der værdsætter asynkron kommunikation og ejerskab."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Tilpas CV'et til en fjernstyret rolle, der værdsætter asynkron "
+"kommunikation og ejerskab."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,25 +280,26 @@ msgstr "Agent"
 msgid "Agent ready"
 msgstr "Agent klar"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Agenter"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "AI"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Opsætning af AI-agent er ikke tilgængelig lige nu. Prøv igen om et øjeblik."
+msgstr "Opsætning af AI-agent er ikke tilgængelig lige nu. Prøv igen om et "
+"øjeblik."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Opsætning af AI-agent er ikke tilgængelig, før REDIS_URL og ENCRYPTION_SECRET er konfigureret."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "Opsætning af AI-agent er ikke tilgængelig, før REDIS_URL og "
+"ENCRYPTION_SECRET er konfigureret."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Administration af AI-udbydere er ikke tilgængelig, før REDIS_URL og ENCRYPTION_SECRET er konfigureret."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "Administration af AI-udbydere er ikke tilgængelig, før REDIS_URL og "
+"ENCRYPTION_SECRET er konfigureret."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
@@ -288,6 +316,14 @@ msgstr "AI-udbydere"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
 msgstr "AI-udbydere kræver, at REDIS_URL og ENCRYPTION_SECRET konfigureres."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +351,10 @@ msgstr "Der opstod en fejl under indlæsning af siden."
 msgid "An unknown error occurred while importing your resume."
 msgstr "Der opstod en ukendt fejl under import af dit CV."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "Analyser CV'et"
@@ -332,12 +372,16 @@ msgid "Anthropic Claude"
 msgstr "Antropiske Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Alle der besøger CV'ets offentlige URL skal indtaste denne adgangskode for at få adgang."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Alle der besøger CV'ets offentlige URL skal indtaste denne adgangskode "
+"for at få adgang."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Alle der har CV'ets offentlige URL vil kunne se og downloade dit CV uden at indtaste en adgangskode."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Alle der har CV'ets offentlige URL vil kunne se og downloade dit CV "
+"uden at indtaste en adgangskode."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
@@ -457,7 +501,8 @@ msgid "Authentication"
 msgstr "Godkendelse"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
 msgstr "Tilgængelig på flere sprog. Hvis du vil bidrage, så kig på Crowdin."
 
 #: src/dialogs/resume/sections/award.tsx
@@ -542,6 +587,14 @@ msgstr "Bulgarsk"
 msgid "Bullet List"
 msgstr "Punktliste"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +642,8 @@ msgstr "Annuller"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Kan ikke gendannes; CV'et er ændret, siden denne redigering blev anvendt."
+msgstr "Kan ikke gendannes; CV'et er ændret, siden denne redigering blev "
+"anvendt."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -664,8 +718,10 @@ msgid "Choose a resume"
 msgstr "Vælg et CV"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Vælg en eksisterende samtale fra sidebjælken, eller start en ny tråd med fokus på kladder."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Vælg en eksisterende samtale fra sidebjælken, eller start en ny tråd "
+"med fokus på kladder."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +770,10 @@ msgid "Company"
 msgstr "Virksomhed"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Sammenlign dette CV med denne stillings-URL, og opdater nøgleordene, mens du holder teksten præcis og troværdig."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Sammenlign dette CV med denne stillings-URL, og opdater nøgleordene, "
+"mens du holder teksten præcis og troværdig."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +812,19 @@ msgid "Continue where you left off"
 msgstr "Fortsæt der, hvor du slap"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Fortsæt der, hvor du slap, ved at importere et eksisterende CV, du har oprettet med Reactive Resume eller en anden CV-bygger. Understøttede formater omfatter PDF, Microsoft Word samt JSON-filer fra Reactive Resume."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Fortsæt der, hvor du slap, ved at importere et eksisterende CV, du har "
+"oprettet med Reactive Resume eller en anden CV-bygger. Understøttede "
+"formater omfatter PDF, Microsoft Word samt JSON-filer fra Reactive "
+"Resume."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Bidrag finansierer fejlrettelser, sikkerhedsopdateringer og løbende forbedringer, så appen kører problemfrit."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Bidrag finansierer fejlrettelser, sikkerhedsopdateringer og løbende "
+"forbedringer, så appen kører problemfrit."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -788,8 +853,10 @@ msgid "Copy JSON"
 msgstr "Kopiér JSON"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Kopiér denne hemmelige nøgle og brug den i dine applikationer for at få adgang til dine data."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Kopiér denne hemmelige nøgle og brug den i dine applikationer for at få "
+"adgang til dine data."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1004,10 @@ msgstr "Opret en nu"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Opret CV med muligheder"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1210,24 @@ msgid "Download"
 msgstr "Download"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Download en kopi af dit CV som et Word-dokument. Brug denne fil til at tilpasse dit CV yderligere i Microsoft Word eller Google Docs."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Download en kopi af dit CV som et Word-dokument. Brug denne fil til at "
+"tilpasse dit CV yderligere i Microsoft Word eller Google Docs."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Download en kopi af dit CV i JSON-format. Brug denne fil til backup eller til at importere dit CV i andre applikationer, inklusive AI-assistenter."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Download en kopi af dit CV i JSON-format. Brug denne fil til backup "
+"eller til at importere dit CV i andre applikationer, inklusive "
+"AI-assistenter."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Download en kopi af dit CV i PDF-format. Brug denne fil til udskrivning eller til nemt at dele dit CV med rekrutteringskonsulenter."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Download en kopi af dit CV i PDF-format. Brug denne fil til udskrivning "
+"eller til nemt at dele dit CV med rekrutteringskonsulenter."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1274,7 +1353,8 @@ msgid "English (United Kingdom)"
 msgstr "Engelsk (Storbritannien)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "Forstærk sikkerheden på din konto med ekstra beskyttelseslag."
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1295,23 +1375,36 @@ msgstr "Indtast bekræftelseskoden fra din godkendelsesapp"
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Enter your current password and a new password to update your account."
-msgstr "Indtast din nuværende adgangskode og en ny adgangskode for at opdatere din konto."
+msgstr "Indtast din nuværende adgangskode og en ny adgangskode for at opdatere "
+"din konto."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Indtast din adgangskode for at bekræfte opsætning af to-faktor-godkendelse. Når den er aktiveret, skal du indtaste en kode fra din godkendelsesapp hver gang du logger ind."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Indtast din adgangskode for at bekræfte opsætning af "
+"to-faktor-godkendelse. Når den er aktiveret, skal du indtaste en kode "
+"fra din godkendelsesapp hver gang du logger ind."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Indtast din adgangskode for at deaktivere to-faktor-godkendelse. Din konto vil være mindre sikker uden 2FA aktiveret."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Indtast din adgangskode for at deaktivere to-faktor-godkendelse. Din "
+"konto vil være mindre sikker uden 2FA aktiveret."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Hvert bidrag, stort som lille, gør en stor forskel for projektet.<0/>Tak for din støtte!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Hvert bidrag, stort som lille, gør en stor forskel for "
+"projektet.<0/>Tak for din støtte!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Alt hvad du behøver for at oprette, tilpasse og dele professionelle CV'er. Bygget med fokus på privatliv, drevet af open source og helt gratis for altid."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Alt hvad du behøver for at oprette, tilpasse og dele professionelle "
+"CV'er. Bygget med fokus på privatliv, drevet af open source og helt "
+"gratis for altid."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1426,20 @@ msgid "Expires on {0}"
 msgstr "Udløber den {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Udforsk vores brede udvalg af skabeloner, der hver er designet til forskellige stilarter, professioner og personligheder. Reactive Resume tilbyder i øjeblikket 12 skabeloner, med flere på vej."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Udforsk vores brede udvalg af skabeloner, der hver er designet til "
+"forskellige stilarter, professioner og personligheder. Reactive Resume "
+"tilbyder i øjeblikket 12 skabeloner, med flere på vej."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Gennemgå API-dokumentationen for at lære, hvordan du integrerer Reactive Resume i dine applikationer. Find detaljerede endpoints, eksempler på forespørgsler og godkendelsesmetoder."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Gennemgå API-dokumentationen for at lære, hvordan du integrerer "
+"Reactive Resume i dine applikationer. Find detaljerede endpoints, "
+"eksempler på forespørgsler og godkendelsesmetoder."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1447,12 @@ msgstr "Eksportér"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Eksporter dit CV til PDF med det samme, uden ventetid eller forsinkelser."
+msgstr "Eksporter dit CV til PDF med det samme, uden ventetid eller "
+"forsinkelser."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1398,12 +1504,14 @@ msgstr "Det lykkedes ikke at slette din konto. Prøv venligst igen."
 #. Fallback toast when disabling two-factor authentication fails
 #: src/dialogs/auth/disable-two-factor.tsx
 msgid "Failed to disable two-factor authentication. Please try again."
-msgstr "Det lykkedes ikke at deaktivere to-faktor-godkendelse. Prøv venligst igen."
+msgstr "Det lykkedes ikke at deaktivere to-faktor-godkendelse. Prøv venligst "
+"igen."
 
 #. Fallback toast when enabling two-factor authentication fails
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to enable two-factor authentication. Please try again."
-msgstr "Det lykkedes ikke at aktivere to-faktor-godkendelse. Prøv venligst igen."
+msgstr "Det lykkedes ikke at aktivere to-faktor-godkendelse. Prøv venligst "
+"igen."
 
 #. Fallback toast when linking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
@@ -1442,7 +1550,8 @@ msgstr "Kunne ikke gemme AI-udbyderen."
 #. Fallback toast when requesting password reset email fails without backend message
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Failed to send password reset email. Please try again."
-msgstr "Kunne ikke sende e-mail til nulstilling af adgangskode. Prøv venligst igen."
+msgstr "Kunne ikke sende e-mail til nulstilling af adgangskode. Prøv venligst "
+"igen."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to setup two-factor authentication."
@@ -1469,7 +1578,8 @@ msgstr "Agenttråden kunne ikke startes."
 #. Fallback toast when unlinking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
 msgid "Failed to unlink provider. Please try again."
-msgstr "Det lykkedes ikke at fjerne forbindelsen til udbyderen. Prøv venligst igen."
+msgstr "Det lykkedes ikke at fjerne forbindelsen til udbyderen. Prøv venligst "
+"igen."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed to update provider."
@@ -1520,8 +1630,10 @@ msgid "Filter by"
 msgstr "Filtrér efter"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Find svage punktopstillinger og omskriv dem med stærkere udfald, tal, omfang og skarpere verber."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Find svage punktopstillinger og omskriv dem med stærkere udfald, tal, "
+"omfang og skarpere verber."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1668,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "For en sikker og distraktionsfri oplevelse."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "For eksempel kan oplysninger om hvilke virksomheder du har sendt dette CV til, eller links til jobbeskrivelserne, noteres her."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "For eksempel kan oplysninger om hvilke virksomheder du har sendt dette "
+"CV til, eller links til jobbeskrivelserne, noteres her."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1726,18 @@ msgid "German"
 msgstr "Tysk"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Få en gennemgang af dit CV med en samlet score, styrker og forslag til handling."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Få en gennemgang af dit CV med en samlet score, styrker og forslag til "
+"handling."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Få en dybdegående AI-drevet gennemgang af dit CV med en samlet score, de vigtigste styrker og praktiske forslag. For at aktivere denne funktion skal du opdatere dine AI-indstillinger."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Få en dybdegående AI-drevet gennemgang af dit CV med en samlet score, "
+"de vigtigste styrker og praktiske forslag. For at aktivere denne "
+"funktion skal du opdatere dine AI-indstillinger."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1839,24 @@ msgid "Hebrew"
 msgstr "Hebraisk"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Hjælp mig med at få flere erfarne bidragydere ombord, så byrden på en enkelt vedligeholder mindskes, og udviklingen kan gå hurtigere."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Hjælp mig med at få flere erfarne bidragydere ombord, så byrden på en "
+"enkelt vedligeholder mindskes, og udviklingen kan gå hurtigere."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Hjælp med at oversætte appen til dit sprog"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Her er et udvalg af CV-skabeloner til forskellige professioner og personligheder. Uanset om du foretrækker moderne eller klassisk, markant eller enkel, er der et design, der matcher dig. Gennemse mulighederne nedenfor, og vælg en skabelon, der passer til din stil."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Her er et udvalg af CV-skabeloner til forskellige professioner og "
+"personligheder. Uanset om du foretrækker moderne eller klassisk, "
+"markant eller enkel, er der et design, der matcher dig. Gennemse "
+"mulighederne nedenfor, og vælg en skabelon, der passer til din stil."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1951,10 @@ msgid "Icon"
 msgstr "Ikon"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Identificer mangler i et ansøgersporingssystem, og anvend kun forbedrede søgeord med høj sikkerhed."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Identificer mangler i et ansøgersporingssystem, og anvend kun "
+"forbedrede søgeord med høj sikkerhed."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1973,10 @@ msgstr "Importerer dit CV..."
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "Importerer…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2041,10 @@ msgstr "Kursiv"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Japansk"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,8 +2293,10 @@ msgid "Main navigation"
 msgstr "Hovednavigation"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Gør erfaringssektionen mere resultatorienteret og fjern vage ansvarsområder."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Gør erfaringssektionen mere resultatorienteret og fjern vage "
+"ansvarsområder."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2318,10 @@ msgstr "Margen (vandret)"
 msgid "Margin (Vertical)"
 msgstr "Margen (lodret)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2331,10 @@ msgstr "Medium"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,7 +2379,8 @@ msgid "Network"
 msgstr "Netværk"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
 msgstr "Nye funktioner tilføjes og forbedres hele tiden, så kig forbi ofte."
 
 #: src/components/input/rich-input.tsx
@@ -2264,6 +2413,10 @@ msgstr "Ingen reklamer, ingen sporing"
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "Ingen data blev returneret fra AI-udbyderen."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2508,14 @@ msgid "opens in new tab"
 msgstr "åbner i ny fane"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Du kan valgfrit angive en adgangskode, så kun personer med adgangskoden kan se dit CV via linket."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "Du kan valgfrit angive en adgangskode, så kun personer med adgangskoden "
+"kan se dit CV via linket."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "eller fortsæt med"
 
@@ -2443,6 +2599,10 @@ msgstr "Adgangskodebeskyttelse er blevet deaktiveret."
 msgid "Password protection has been enabled."
 msgstr "Adgangskodebeskyttelse er blevet aktiveret."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Programrettelse anvendt"
@@ -2484,8 +2644,10 @@ msgid "Persian"
 msgstr "Persisk"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Tilpas dit CV med alle de farver, skrifttyper eller designs, du vil, og gør det til dit eget."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Tilpas dit CV med alle de farver, skrifttyper eller designs, du vil, og "
+"gør det til dit eget."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2663,10 @@ msgid "Please enter a new password for your account"
 msgstr "Indtast venligst en ny adgangskode til din konto"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Indtast adgangskoden, som ejeren af CV'et har delt med dig, for at fortsætte."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Indtast adgangskoden, som ejeren af CV'et har delt med dig, for at "
+"fortsætte."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2716,20 @@ msgid "Preferences"
 msgstr "Præferencer"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Forbered en konservativ opdatering, der forbedrer klarheden uden at ændre min karrierefortælling."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Forbered en konservativ opdatering, der forbedrer klarheden uden at "
+"ændre min karrierefortælling."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Forudindstillinger"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Tryk på <0>{RETURN_KEY}</0> eller <1>{COMMA_KEY}</1> for at tilføje eller gemme det aktuelle nøgleord."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Tryk på <0>{RETURN_KEY}</0> eller <1>{COMMA_KEY}</1> for at tilføje "
+"eller gemme det aktuelle nøgleord."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2771,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "Beskyt dit CV mod uautoriseret adgang med en adgangskode"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Beskyt dit CV med en adgangskode, og lad kun personer med adgangskoden se det."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Beskyt dit CV med en adgangskode, og lad kun personer med adgangskoden "
+"se det."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2794,10 @@ msgstr "Publikationer"
 msgid "Publisher"
 msgstr "Udgiver"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - Gå til startside"
@@ -2634,24 +2808,47 @@ msgid "Reactive Resume (JSON)"
 msgstr "Reaktivt CV (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume fortsætter med at vokse takket være sit livlige fællesskab. Dette projekt skylder sin fremgang til adskillige personer, der har dedikeret deres tid og færdigheder til at gøre det bedre. Vi hylder de kodere, der har forbedret dets funktioner på GitHub, de lingvister, hvis oversættelser på Crowdin har gjort det tilgængeligt for et bredere publikum, og de mennesker, der har doneret for at støtte dets fortsatte udvikling."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume fortsætter med at vokse takket være sit livlige "
+"fællesskab. Dette projekt skylder sin fremgang til adskillige personer, "
+"der har dedikeret deres tid og færdigheder til at gøre det bedre. Vi "
+"hylder de kodere, der har forbedret dets funktioner på GitHub, de "
+"lingvister, hvis oversættelser på Crowdin har gjort det tilgængeligt "
+"for et bredere publikum, og de mennesker, der har doneret for at støtte "
+"dets fortsatte udvikling."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume er et gratis og open-source projekt, bygget med kærlighed og vedligeholdt af mig og et fællesskab af bidragydere. Dine donationer hjælper med at holde lyset tændt og koden flydende."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume er et gratis og open-source projekt, bygget med "
+"kærlighed og vedligeholdt af mig og et fællesskab af bidragydere. Dine "
+"donationer hjælper med at holde lyset tændt og koden flydende."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume er en gratis og open-source CV-bygger, der forenkler processen med at oprette, opdatere og dele dit CV."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume er en gratis og open-source CV-bygger, der forenkler "
+"processen med at oprette, opdatere og dele dit CV."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Reactive Resume er gratis og open source. Hvis det har hjulpet dig, så overvej venligst at donere."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Reactive Resume er gratis og open source. Hvis det har hjulpet dig, så "
+"overvej venligst at donere."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume er open-source, fokuserer på privatliv og er helt gratis. I modsætning til andre CV-byggere viser det ingen reklamer, sporer ikke dine data og begrænser ikke funktioner bag en betalingsmur."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume er open-source, fokuserer på privatliv og er helt "
+"gratis. I modsætning til andre CV-byggere viser det ingen reklamer, "
+"sporer ikke dine data og begrænser ikke funktioner bag en betalingsmur."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2962,10 @@ msgid "Restore"
 msgstr "Gendan"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Vil du gendanne cv'et til før denne patch? Dette vil rulle denne patch og eventuelle patches, der blev anvendt efter den, tilbage."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Vil du gendanne cv'et til før denne patch? Dette vil rulle denne patch "
+"og eventuelle patches, der blev anvendt efter den, tilbage."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +2996,22 @@ msgid "Retry"
 msgstr "Prøv igen"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Gennemgå CV'et i forhold til en jobbeskrivelse, og stil mig spørgsmål, før du ændrer usikre afsnit."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Gennemgå CV'et i forhold til en jobbeskrivelse, og stil mig spørgsmål, "
+"før du ændrer usikre afsnit."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Omarbejd resuméet, så det er målrettet en stilling som senioringeniør uden at lyde generisk."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Omarbejd resuméet, så det er målrettet en stilling som senioringeniør "
+"uden at lyde generisk."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Omskriv dette CV til en overgang fra startup-grundlægger til produktleder med klar forretningsmæssig effekt."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Omskriv dette CV til en overgang fra startup-grundlægger til "
+"produktleder med klar forretningsmæssig effekt."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3038,10 @@ msgid "rules"
 msgstr "regler"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Kør din første analyse for at få et scorekort, styrker og prioriterede forslag."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Kør din første analyse for at få et scorekort, styrker og prioriterede "
+"forslag."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3077,10 @@ msgid "Save Provider"
 msgstr "Gem udbyder"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Scan QR-koden nedenfor med din foretrukne godkendelsesapp. Du kan også kopiere hemmeligheden nedenfor og indsætte den i din app."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Scan QR-koden nedenfor med din foretrukne godkendelsesapp. Du kan også "
+"kopiere hemmeligheden nedenfor og indsætte den i din app."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3123,7 @@ msgid "Section Type"
 msgstr "Afsnitstype"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Vælg et CV"
 
@@ -3078,28 +3288,44 @@ msgid "Signing up..."
 msgstr "Tilmeld dig..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Enkeltkolonne med magentafarvet venstre kantmarkering; kompakt og effektiv til entry-level- eller praktikansøgninger."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Enkeltkolonne med magentafarvet venstre kantmarkering; kompakt og "
+"effektiv til entry-level- eller praktikansøgninger."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Enkeltkolonne med minimalistisk top-header og masser af hvidt rum; rent og moderne til designere eller indholdsskabere."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Enkeltkolonne med minimalistisk top-header og masser af hvidt rum; rent "
+"og moderne til designere eller indholdsskabere."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Enkeltkolonne med sidebjælke og rent gitterlayout; alsidig til enhver professionel eller teknisk rolle."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Enkeltkolonne med sidebjælke og rent gitterlayout; alsidig til enhver "
+"professionel eller teknisk rolle."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Enspaltet med en inline-overskrift på tre spalter (position - organisation - periode); kompakt og ATS-venlig, velegnet til asiatiske CV-konventioner (CN/JP/KR)."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Enspaltet med en inline-overskrift på tre spalter (position - "
+"organisation - periode); kompakt og ATS-venlig, velegnet til asiatiske "
+"CV-konventioner (CN/JP/KR)."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Enkelt kolonne med sektionsoverskrifter med store bogstaver og en primærfarvet toplinje på hver side; poleret til CV'er for ledere, konsulenter eller startups."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Enkelt kolonne med sektionsoverskrifter med store bogstaver og en "
+"primærfarvet toplinje på hver side; poleret til CV'er for ledere, "
+"konsulenter eller startups."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
-msgstr "Enkeltkolonne; poleret og seriøs til senior- eller enterprise-stillinger."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
+msgstr "Enkeltkolonne; poleret og seriøs til senior- eller "
+"enterprise-stillinger."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Size"
@@ -3275,8 +3501,30 @@ msgid "Tags can be used to categorize your resume by keywords."
 msgstr "Tags kan bruges til at kategorisere dit CV efter nøgleord."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Tilpas dette CV til en jobbeskrivelse for produktchefer, og læg vægt på ejerskab til roadmapen, kommunikation med interessenter og målbare lanceringsresultater."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Tilpas dette CV til en jobbeskrivelse for produktchefer, og læg vægt på "
+"ejerskab til roadmapen, kommunikation med interessenter og målbare "
+"lanceringsresultater."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3333,8 +3581,10 @@ msgid "The API key has been deleted successfully."
 msgstr "API-nøglen er blevet slettet."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "API-nøglen vil ikke længere kunne få adgang til dine data efter sletning. Denne handling kan ikke fortrydes."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "API-nøglen vil ikke længere kunne få adgang til dine data efter "
+"sletning. Denne handling kan ikke fortrydes."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3376,7 +3626,8 @@ msgstr "Indtast derefter den 6-cifrede kode, som appen giver, for at fortsætte.
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the DOCX, please try again."
-msgstr "Der opstod et problem under genereringen af DOCX'en, prøv venligst igen."
+msgstr "Der opstod et problem under genereringen af DOCX'en, prøv venligst "
+"igen."
 
 #: src/features/resume/public/public-resume.tsx
 #: src/routes/agent/$threadId.tsx
@@ -3397,39 +3648,53 @@ msgstr "Denne handling kan ikke fortrydes."
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Denne handling kan ikke fortrydes. Alle dine data vil blive slettet permanent."
+msgstr "Denne handling kan ikke fortrydes. Alle dine data vil blive slettet "
+"permanent."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Denne handling kan ikke fortrydes. Samtalebeskeder og uploadede vedhæftede filer vil blive fjernet. Udkastet til dit CV forbliver i dit dashboard og kan slettes separat."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Denne handling kan ikke fortrydes. Samtalebeskeder og uploadede "
+"vedhæftede filer vil blive fjernet. Udkastet til dit CV forbliver i dit "
+"dashboard og kan slettes separat."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Denne handling kan ikke fortrydes. Beskeder og vedhæftede filer i tråde vil blive fjernet."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Denne handling kan ikke fortrydes. Beskeder og vedhæftede filer i tråde "
+"vil blive fjernet."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Denne agenttråd kunne ikke åbnes."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Denne funktion kræver en testet AI-udbyder. Tilføj venligst en i indstillingerne."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Denne funktion kræver en testet AI-udbyder. Tilføj venligst en i "
+"indstillingerne."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Dette er et URL-venligt navn til dit CV."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Dette kan tage et par minutter afhængigt af svaret fra AI-udbyderen. Luk venligst ikke vinduet og genindlæs ikke siden."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Dette kan tage et par minutter afhængigt af svaret fra AI-udbyderen. "
+"Luk venligst ikke vinduet og genindlæs ikke siden."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "Dette CV er låst og kan ikke opdateres."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Dette afsnit er reserveret til dine personlige noter, der er specifikke for dette CV. Indholdet her forbliver privat og deles ikke med andre."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Dette afsnit er reserveret til dine personlige noter, der er specifikke "
+"for dette CV. Indholdet her forbliver privat og deles ikke med andre."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3709,22 @@ msgid "This thread is read-only"
 msgstr "Denne tråd er skrivebeskyttet"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Denne tråd er skrivebeskyttet, fordi det fungerende CV eller AI-udbyderen ikke er tilgængelig."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Denne tråd er skrivebeskyttet, fordi det fungerende CV eller "
+"AI-udbyderen ikke er tilgængelig."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Dette vil generere en ny API-nøgle til at få adgang til Reactive Resume API'et, så maskiner kan interagere med dine CV-data."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Dette vil generere en ny API-nøgle til at få adgang til Reactive Resume "
+"API'et, så maskiner kan interagere med dine CV-data."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Det vil hjælpe dig med at identificere den senere, hvis du planlægger at have flere nøgler."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Det vil hjælpe dig med at identificere den senere, hvis du planlægger "
+"at have flere nøgler."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,19 +3749,29 @@ msgid "Threads"
 msgstr "Tråde"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Stram færdighedsafsnittet, så det understøtter målrollen i stedet for at blive læst som en søgeordsdump."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Stram færdighedsafsnittet, så det understøtter målrollen i stedet for "
+"at blive læst som en søgeordsdump."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
-msgstr "Tidsforkortet demonstration af, hvordan man opbygger et CV med Reactive Resume"
+msgstr "Tidsforkortet demonstration af, hvordan man opbygger et CV med Reactive "
+"Resume"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Tip: Giv din API-nøgle et navn, der svarer til formålet med nøglen, så du kan genkende den senere."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Tip: Giv din API-nøgle et navn, der svarer til formålet med nøglen, så "
+"du kan genkende den senere."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
 msgstr "Tip: Du kan navngive CV'et med henvisning til den stilling, du søger."
 
 #: src/dialogs/resume/sections/award.tsx
@@ -3501,8 +3782,10 @@ msgid "Title"
 msgstr "Titel"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "For at slette din konto skal du indtaste bekræftelsesteksten og klikke på knappen nedenfor."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "For at slette din konto skal du indtaste bekræftelsesteksten og klikke "
+"på knappen nedenfor."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3823,67 @@ msgid "Turkish"
 msgstr "Tyrkisk"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Aktivér offentlig deling for at spore, hvor mange gange dit CV er blevet vist eller downloadet. Kun du kan se statistikken for dit CV."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Aktivér offentlig deling for at spore, hvor mange gange dit CV er "
+"blevet vist eller downloadet. Kun du kan se statistikken for dit CV."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "To kolonner med en markant farvet sidebjælke og færdighedsbarer; god til kreative eller tekniske roller, hvor visuelt flair er velkomment."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "To kolonner med en markant farvet sidebjælke og færdighedsbarer; god "
+"til kreative eller tekniske roller, hvor visuelt flair er velkomment."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "To kolonner med mørk petrolfarvet sidebjælke og færdighedsgitter; moderne udtryk til udviklere, dataforskere eller tekniske projektledere."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "To kolonner med mørk petrolfarvet sidebjælke og færdighedsgitter; "
+"moderne udtryk til udviklere, dataforskere eller tekniske "
+"projektledere."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "To kolonner med farvet venstremargen; enkel og imødekommende til kreative, redaktionelle eller juniorroller."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "To kolonner med farvet venstremargen; enkel og imødekommende til "
+"kreative, redaktionelle eller juniorroller."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "To kolonner med dæmpet farvet sidebjælke; jordnær og rolig, egnet til bæredygtighed, sundhedsvæsen eller nonprofit-sektoren."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "To kolonner med dæmpet farvet sidebjælke; jordnær og rolig, egnet til "
+"bæredygtighed, sundhedsvæsen eller nonprofit-sektoren."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "To kolonner med blød headeraccent og cirkulært profilbillede; ideel til marketing, HR eller kundeorienterede roller."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "To kolonner med blød headeraccent og cirkulært profilbillede; ideel til "
+"marketing, HR eller kundeorienterede roller."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "To kolonner med accentfarver og ren typografi; balanceret valg til business-analytikere eller operationsroller."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "To kolonner med accentfarver og ren typografi; balanceret valg til "
+"business-analytikere eller operationsroller."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "To kolonner, rent og professionelt med diskrete afsnitsdelere; egnet til corporate-, finans- eller konsulentstillinger."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "To kolonner, rent og professionelt med diskrete afsnitsdelere; egnet "
+"til corporate-, finans- eller konsulentstillinger."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "To kolonner, minimalistisk og teksttæt uden dekorative elementer; perfekt til traditionelle brancher eller ansøgninger, der skal igennem ATS."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "To kolonner, minimalistisk og teksttæt uden dekorative elementer; "
+"perfekt til traditionelle brancher eller ansøgninger, der skal igennem "
+"ATS."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "To kolonner, minimalistisk med lys grå sidebjælke og diskrete ikoner; professionel og underspillet til juridiske, finansielle eller ledende roller."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "To kolonner, minimalistisk med lys grå sidebjælke og diskrete ikoner; "
+"professionel og underspillet til juridiske, finansielle eller ledende "
+"roller."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3955,10 @@ msgstr "Ikke navngivet adgangskode"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Uafprøvet"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4041,10 @@ msgid "Update Password"
 msgstr "Opdater adgangskode"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Opdater projektets punktlister for at vise lederskab, begrænsninger, afvejninger og målbare resultater."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Opdater projektets punktlister for at vise lederskab, begrænsninger, "
+"afvejninger og målbare resultater."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3832,7 +4144,8 @@ msgstr "Verificerer adgangskode..."
 
 #: src/features/auth/pages/register.tsx
 msgid "Verifying your email is required when resetting your password."
-msgstr "Verificering af din e-mail er påkrævet, når du nulstiller din adgangskode."
+msgstr "Verificering af din e-mail er påkrævet, når du nulstiller din "
+"adgangskode."
 
 #: src/libs/locale.ts
 msgid "Vietnamese"
@@ -3896,24 +4209,42 @@ msgid "X (Twitter)"
 msgstr "X (Twitter)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Ja, Reactive Resume er tilgængelig på flere sprog. Du kan vælge dit foretrukne sprog på indstillingssiden eller ved hjælp af sprogvælgeren i øverste højre hjørne. Hvis du ikke kan se dit sprog, eller hvis du gerne vil forbedre de eksisterende oversættelser, kan du <0>bidrage til oversættelserne på Crowdin<1> (åbner i ny fane)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Ja, Reactive Resume er tilgængelig på flere sprog. Du kan vælge dit "
+"foretrukne sprog på indstillingssiden eller ved hjælp af sprogvælgeren "
+"i øverste højre hjørne. Hvis du ikke kan se dit sprog, eller hvis du "
+"gerne vil forbedre de eksisterende oversættelser, kan du <0>bidrage til "
+"oversættelserne på Crowdin<1> (åbner i ny fane)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Ja! Reactive Resume er helt gratis at bruge, uden skjulte omkostninger, premium-niveauer eller abonnementsgebyrer. Det er open-source og vil altid forblive gratis."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Ja! Reactive Resume er helt gratis at bruge, uden skjulte omkostninger, "
+"premium-niveauer eller abonnementsgebyrer. Det er open-source og vil "
+"altid forblive gratis."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Du har også mulighed for at udrulle på dine egne servere ved hjælp af Docker-imaget."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Du har også mulighed for at udrulle på dine egne servere ved hjælp af "
+"Docker-imaget."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "Du kan også bruge dit brugernavn til at logge ind."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Du kan dele dit CV via en unik offentlig URL, beskytte det med en adgangskode eller downloade det som PDF for at dele det direkte. Valget er dit!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Du kan dele dit CV via en unik offentlig URL, beskytte det med en "
+"adgangskode eller downloade det som PDF for at dele det direkte. Valget "
+"er dit!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3941,16 +4272,22 @@ msgid "Your data is secure, and never shared or sold to anyone."
 msgstr "Dine data er sikre og bliver aldrig delt eller solgt til nogen."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Dine data lagres sikkert og deles aldrig med tredjeparter. Du kan også selv-hoste Reactive Resume på dine egne servere for fuld kontrol over dine data."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Dine data lagres sikkert og deles aldrig med tredjeparter. Du kan også "
+"selv-hoste Reactive Resume på dine egne servere for fuld kontrol over "
+"dine data."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "Dine seneste ændringer kunne ikke gemmes."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Din adgangskode er blevet nulstillet. Du kan nu logge ind med din nye adgangskode."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Din adgangskode er blevet nulstillet. Du kan nu logge ind med din nye "
+"adgangskode."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4320,20 @@ msgid "Your resume has been updated successfully."
 msgstr "Dit CV er blevet opdateret."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Dit CV's offentlige link er i øjeblikket beskyttet af en adgangskode. Del kun adgangskoden med personer, du har tillid til."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Dit CV's offentlige link er i øjeblikket beskyttet af en adgangskode. "
+"Del kun adgangskoden med personer, du har tillid til."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Din støtte sikrer, at projektet forbliver gratis og tilgængeligt for alle, nu og i fremtiden."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Din støtte sikrer, at projektet forbliver gratis og tilgængeligt for "
+"alle, nu og i fremtiden."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4350,3 @@ msgstr "Zoom ud"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Zulu"
-

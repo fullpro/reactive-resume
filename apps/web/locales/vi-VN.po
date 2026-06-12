@@ -55,16 +55,27 @@ msgstr "{column, plural, other {# Cột}}"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
-msgstr "<0>Cuối cùng,</0><1>Công cụ tạo sơ yếu lý lịch miễn phí và mã nguồn mở</1>"
+msgstr "<0>Cuối cùng,</0><1>Công cụ tạo sơ yếu lý lịch miễn phí và mã nguồn "
+"mở</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Thường xuyên</0><1>Được hỏi</1><2>Câu hỏi</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Cảm ơn bạn đã sử dụng Reactive Resume! Ứng dụng này là kết quả của niềm đam mê, được tạo ra chủ yếu vào thời gian rảnh với sự hỗ trợ tuyệt vời từ các cộng tác viên mã nguồn mở trên toàn thế giới.</0><1>Nếu Reactive Resume đã hữu ích với bạn, và bạn muốn giúp ứng dụng luôn miễn phí và mở cho mọi người, hãy cân nhắc quyên góp. Mỗi sự đóng góp đều được trân trọng!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Cảm ơn bạn đã sử dụng Reactive Resume! Ứng dụng này là kết quả của "
+"niềm đam mê, được tạo ra chủ yếu vào thời gian rảnh với sự hỗ trợ tuyệt "
+"vời từ các cộng tác viên mã nguồn mở trên toàn thế giới.</0><1>Nếu "
+"Reactive Resume đã hữu ích với bạn, và bạn muốn giúp ứng dụng luôn miễn "
+"phí và mở cho mọi người, hãy cân nhắc quyên góp. Mỗi sự đóng góp đều "
+"được trân trọng!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +98,16 @@ msgid "6 months"
 msgstr "6 tháng"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Một liên kết xác nhận đã được gửi đến địa chỉ email hiện tại của bạn. Vui lòng kiểm tra hộp thư đến để xác nhận thay đổi."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Một liên kết xác nhận đã được gửi đến địa chỉ email hiện tại của bạn. "
+"Vui lòng kiểm tra hộp thư đến để xác nhận thay đổi."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Trình tạo sơ yếu lý lịch mã nguồn mở và miễn phí giúp đơn giản hóa quá trình tạo, cập nhật và chia sẻ sơ yếu lý lịch của bạn."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "Trình tạo sơ yếu lý lịch mã nguồn mở và miễn phí giúp đơn giản hóa quá "
+"trình tạo, cập nhật và chia sẻ sơ yếu lý lịch của bạn."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +115,21 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "Liên kết đến sơ yếu lý lịch của bạn đã được sao chép vào bộ nhớ tạm."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Rất nhiều người đã gửi email cho tôi trong những năm qua để chia sẻ trải nghiệm của họ với Resume Phản Ứng và cách nó đã giúp họ, và tôi không bao giờ cảm thấy chán khi đọc những chia sẻ đó. Nếu bạn có câu chuyện muốn chia sẻ, xin hãy cho tôi biết bằng cách gửi email đến <0>{email}</0>."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Rất nhiều người đã gửi email cho tôi trong những năm qua để chia sẻ "
+"trải nghiệm của họ với Resume Phản Ứng và cách nó đã giúp họ, và tôi "
+"không bao giờ cảm thấy chán khi đọc những chia sẻ đó. Nếu bạn có câu "
+"chuyện muốn chia sẻ, xin hãy cho tôi biết bằng cách gửi email đến "
+"<0>{email}</0>."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Một liên kết xác minh mới đã được gửi tới địa chỉ email của bạn. Vui lòng kiểm tra hộp thư đến để xác minh tài khoản."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Một liên kết xác minh mới đã được gửi tới địa chỉ email của bạn. Vui "
+"lòng kiểm tra hộp thư đến để xác minh tài khoản."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,8 +140,11 @@ msgid "A4"
 msgstr "Khổ giấy A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Chắc chắn rồi! Bạn có thể xuất sơ yếu lý lịch của mình sang PDF chỉ với một cú nhấp chuột. Tệp PDF được xuất sẽ giữ nguyên mọi định dạng và kiểu trình bày của bạn một cách hoàn hảo."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Chắc chắn rồi! Bạn có thể xuất sơ yếu lý lịch của mình sang PDF chỉ với "
+"một cú nhấp chuột. Tệp PDF được xuất sẽ giữ nguyên mọi định dạng và "
+"kiểu trình bày của bạn một cách hoàn hảo."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
@@ -215,7 +242,8 @@ msgstr "Thêm từ khóa"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add multiple roles to show career progression at the same company."
-msgstr "Thêm nhiều vai trò để thể hiện sự thăng tiến nghề nghiệp tại cùng một công ty."
+msgstr "Thêm nhiều vai trò để thể hiện sự thăng tiến nghề nghiệp tại cùng một "
+"công ty."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
@@ -238,8 +266,10 @@ msgid "Add Row Before"
 msgstr "Thêm dòng trước"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Hãy điều chỉnh sơ yếu lý lịch cho phù hợp với vị trí làm việc từ xa, coi trọng giao tiếp bất đồng bộ và tinh thần trách nhiệm."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Hãy điều chỉnh sơ yếu lý lịch cho phù hợp với vị trí làm việc từ xa, "
+"coi trọng giao tiếp bất đồng bộ và tinh thần trách nhiệm."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,29 +283,31 @@ msgstr "Đại lý"
 msgid "Agent ready"
 msgstr "Đại lý sẵn sàng"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Đại lý"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "AI"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Hiện tại, việc thiết lập tác nhân AI không khả dụng. Vui lòng thử lại sau một lát."
+msgstr "Hiện tại, việc thiết lập tác nhân AI không khả dụng. Vui lòng thử lại "
+"sau một lát."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Việc thiết lập tác nhân AI sẽ không khả dụng cho đến khi REDIS_URL và ENCRYPTION_SECRET được cấu hình."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "Việc thiết lập tác nhân AI sẽ không khả dụng cho đến khi REDIS_URL và "
+"ENCRYPTION_SECRET được cấu hình."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "Chức năng quản lý nhà cung cấp AI sẽ không khả dụng cho đến khi REDIS_URL và ENCRYPTION_SECRET được cấu hình."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "Chức năng quản lý nhà cung cấp AI sẽ không khả dụng cho đến khi "
+"REDIS_URL và ENCRYPTION_SECRET được cấu hình."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
-msgstr "Hiện tại, chức năng quản lý nhà cung cấp AI không khả dụng. Vui lòng thử lại."
+msgstr "Hiện tại, chức năng quản lý nhà cung cấp AI không khả dụng. Vui lòng "
+"thử lại."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider saved. Test it before use."
@@ -288,6 +320,14 @@ msgstr "Các nhà cung cấp AI"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
 msgstr "Các nhà cung cấp AI yêu cầu cấu hình REDIS_URL và ENCRYPTION_SECRET."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +355,10 @@ msgstr "Đã xảy ra lỗi khi tải trang."
 msgid "An unknown error occurred while importing your resume."
 msgstr "Đã xảy ra lỗi không xác định khi nhập sơ yếu lý lịch của bạn."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "Phân tích sơ yếu lý lịch"
@@ -332,12 +376,16 @@ msgid "Anthropic Claude"
 msgstr "Anthropic Claude"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Bất kỳ ai truy cập vào URL công khai của sơ yếu lý lịch đều phải nhập mật khẩu này để truy cập."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Bất kỳ ai truy cập vào URL công khai của sơ yếu lý lịch đều phải nhập "
+"mật khẩu này để truy cập."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Bất kỳ ai có URL công khai của sơ yếu lý lịch sẽ có thể xem và tải về sơ yếu lý lịch của bạn mà không cần nhập mật khẩu."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Bất kỳ ai có URL công khai của sơ yếu lý lịch sẽ có thể xem và tải về "
+"sơ yếu lý lịch của bạn mà không cần nhập mật khẩu."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
@@ -359,7 +407,8 @@ msgstr "API Key"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "Các khóa API được mã hóa trên máy chủ và sẽ không bao giờ được hiển thị lại sau khi lưu."
+msgstr "Các khóa API được mã hóa trên máy chủ và sẽ không bao giờ được hiển thị "
+"lại sau khi lưu."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -457,7 +506,8 @@ msgid "Authentication"
 msgstr "Xác thực"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
 msgstr "Có sẵn bằng nhiều ngôn ngữ. Nếu bạn muốn đóng góp, hãy xem qua Crowdin."
 
 #: src/dialogs/resume/sections/award.tsx
@@ -542,6 +592,14 @@ msgstr "Tiếng Bulgaria"
 msgid "Bullet List"
 msgstr "Danh sách chấm tròn"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +647,8 @@ msgstr "Hủy"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Không thể khôi phục; sơ yếu lý lịch đã thay đổi kể từ khi chỉnh sửa này được áp dụng."
+msgstr "Không thể khôi phục; sơ yếu lý lịch đã thay đổi kể từ khi chỉnh sửa này "
+"được áp dụng."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -623,7 +682,8 @@ msgstr "Thay đổi chủ đề thành…"
 
 #: src/dialogs/resume/index.tsx
 msgid "Changed your mind? Rename your resume to something more descriptive."
-msgstr "Bạn đã đổi ý? Đổi tên sơ yếu lý lịch của bạn thành một cái tên mô tả hơn."
+msgstr "Bạn đã đổi ý? Đổi tên sơ yếu lý lịch của bạn thành một cái tên mô tả "
+"hơn."
 
 #: src/routes/_home/-sections/footer.tsx
 msgid "Changelog"
@@ -664,8 +724,10 @@ msgid "Choose a resume"
 msgstr "Chọn một bản sơ yếu lý lịch"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Chọn một cuộc hội thoại hiện có từ thanh bên hoặc bắt đầu một chủ đề mới tập trung vào bản nháp."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Chọn một cuộc hội thoại hiện có từ thanh bên hoặc bắt đầu một chủ đề "
+"mới tập trung vào bản nháp."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +776,10 @@ msgid "Company"
 msgstr "Công ty"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Hãy so sánh CV này với đường dẫn đăng tuyển dụng và cập nhật các từ khóa, đồng thời giữ giọng văn ngắn gọn và đáng tin cậy."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Hãy so sánh CV này với đường dẫn đăng tuyển dụng và cập nhật các từ "
+"khóa, đồng thời giữ giọng văn ngắn gọn và đáng tin cậy."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +818,19 @@ msgid "Continue where you left off"
 msgstr "Tiếp tục từ nơi bạn đã dừng lại"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Tiếp tục từ nơi bạn đã dừng lại bằng cách nhập khẩu một sơ yếu lý lịch có sẵn mà bạn tạo bằng Reactive Resume hoặc bất kỳ trình tạo sơ yếu lý lịch nào khác. Các định dạng được hỗ trợ bao gồm PDF, Microsoft Word, cũng như các tệp JSON từ Reactive Resume."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Tiếp tục từ nơi bạn đã dừng lại bằng cách nhập khẩu một sơ yếu lý lịch "
+"có sẵn mà bạn tạo bằng Reactive Resume hoặc bất kỳ trình tạo sơ yếu lý "
+"lịch nào khác. Các định dạng được hỗ trợ bao gồm PDF, Microsoft Word, "
+"cũng như các tệp JSON từ Reactive Resume."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Đóng góp giúp sửa lỗi, cập nhật bảo mật và cải tiến liên tục để ứng dụng chạy mượt mà."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Đóng góp giúp sửa lỗi, cập nhật bảo mật và cải tiến liên tục để ứng "
+"dụng chạy mượt mà."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -788,8 +859,10 @@ msgid "Copy JSON"
 msgstr "Sao chép JSON"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Sao chép khóa bí mật này và sử dụng trong ứng dụng của bạn để truy cập dữ liệu."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Sao chép khóa bí mật này và sử dụng trong ứng dụng của bạn để truy cập "
+"dữ liệu."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1010,10 @@ msgstr "Tạo ngay bây giờ"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Tạo sơ yếu lý lịch với các tùy chọn"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1216,25 @@ msgid "Download"
 msgstr "Tải về"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Tải xuống bản sao sơ yếu lý lịch của bạn dưới dạng tệp Word. Sử dụng tệp này để tiếp tục chỉnh sửa sơ yếu lý lịch của bạn trong Microsoft Word hoặc Google Docs."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Tải xuống bản sao sơ yếu lý lịch của bạn dưới dạng tệp Word. Sử dụng "
+"tệp này để tiếp tục chỉnh sửa sơ yếu lý lịch của bạn trong Microsoft "
+"Word hoặc Google Docs."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Tải bản sao bản lý lịch của bạn ở định dạng JSON. Sử dụng tệp này để sao lưu hoặc nhập bản lý lịch vào các ứng dụng khác, bao gồm cả trợ lý AI."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Tải bản sao bản lý lịch của bạn ở định dạng JSON. Sử dụng tệp này để "
+"sao lưu hoặc nhập bản lý lịch vào các ứng dụng khác, bao gồm cả trợ lý "
+"AI."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Tải bản sao bản lý lịch của bạn ở định dạng PDF. Sử dụng tệp này để in hoặc dễ dàng chia sẻ bản lý lịch với nhà tuyển dụng."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Tải bản sao bản lý lịch của bạn ở định dạng PDF. Sử dụng tệp này để in "
+"hoặc dễ dàng chia sẻ bản lý lịch với nhà tuyển dụng."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1274,7 +1360,8 @@ msgid "English (United Kingdom)"
 msgstr "Tiếng Anh (Vương quốc Anh)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "Tăng cường bảo mật cho tài khoản của bạn với nhiều lớp bảo vệ bổ sung."
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1298,20 +1385,31 @@ msgid "Enter your current password and a new password to update your account."
 msgstr "Nhập mật khẩu hiện tại và mật khẩu mới để cập nhật tài khoản của bạn."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Nhập mật khẩu của bạn để xác nhận thiết lập xác thực hai yếu tố. Khi kích hoạt, bạn sẽ cần nhập mã từ ứng dụng xác thực mỗi khi đăng nhập."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Nhập mật khẩu của bạn để xác nhận thiết lập xác thực hai yếu tố. Khi "
+"kích hoạt, bạn sẽ cần nhập mã từ ứng dụng xác thực mỗi khi đăng nhập."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Nhập mật khẩu của bạn để tắt xác thực hai yếu tố. Tài khoản của bạn sẽ kém an toàn hơn nếu không bật 2FA."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Nhập mật khẩu của bạn để tắt xác thực hai yếu tố. Tài khoản của bạn sẽ "
+"kém an toàn hơn nếu không bật 2FA."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Mỗi đóng góp, dù lớn hay nhỏ, đều tạo nên sự khác biệt lớn cho dự án.<0/>Cảm ơn sự ủng hộ của bạn!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Mỗi đóng góp, dù lớn hay nhỏ, đều tạo nên sự khác biệt lớn cho dự "
+"án.<0/>Cảm ơn sự ủng hộ của bạn!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Mọi thứ bạn cần để tạo, tùy chỉnh và chia sẻ bản lý lịch chuyên nghiệp. Được xây dựng với tính riêng tư, mã nguồn mở và hoàn toàn miễn phí mãi mãi."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Mọi thứ bạn cần để tạo, tùy chỉnh và chia sẻ bản lý lịch chuyên nghiệp. "
+"Được xây dựng với tính riêng tư, mã nguồn mở và hoàn toàn miễn phí mãi "
+"mãi."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1431,20 @@ msgid "Expires on {0}"
 msgstr "Hết hạn vào {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Khám phá nhiều mẫu đa dạng, được thiết kế phù hợp với các phong cách, nghề nghiệp và cá tính khác nhau. Reactive Resume hiện cung cấp 12 mẫu và sẽ còn nhiều hơn nữa trong tương lai."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Khám phá nhiều mẫu đa dạng, được thiết kế phù hợp với các phong cách, "
+"nghề nghiệp và cá tính khác nhau. Reactive Resume hiện cung cấp 12 mẫu "
+"và sẽ còn nhiều hơn nữa trong tương lai."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Khám phá tài liệu API để tìm hiểu cách tích hợp Reactive Resume với các ứng dụng của bạn. Tìm các endpoint chi tiết, ví dụ về yêu cầu và phương thức xác thực."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Khám phá tài liệu API để tìm hiểu cách tích hợp Reactive Resume với các "
+"ứng dụng của bạn. Tìm các endpoint chi tiết, ví dụ về yêu cầu và phương "
+"thức xác thực."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1347,6 +1453,10 @@ msgstr "Xuất"
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
 msgstr "Xuất CV của bạn sang PDF ngay lập tức, không cần chờ đợi hay chậm trễ."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1520,8 +1630,10 @@ msgid "Filter by"
 msgstr "Lọc theo"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Hãy tìm những gạch đầu dòng yếu và viết lại chúng với kết quả, con số, phạm vi và động từ sắc bén hơn."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Hãy tìm những gạch đầu dòng yếu và viết lại chúng với kết quả, con số, "
+"phạm vi và động từ sắc bén hơn."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1668,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "Trải nghiệm an toàn và không bị phân tâm."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "Ví dụ: thông tin về công ty bạn đã gửi bản lý lịch này đến hoặc các liên kết đến mô tả công việc có thể được ghi lại ở đây."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "Ví dụ: thông tin về công ty bạn đã gửi bản lý lịch này đến hoặc các "
+"liên kết đến mô tả công việc có thể được ghi lại ở đây."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1726,18 @@ msgid "German"
 msgstr "Tiếng Đức"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Nhận đánh giá về CV của bạn kèm theo điểm tổng thể, những điểm mạnh và các đề xuất cụ thể."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Nhận đánh giá về CV của bạn kèm theo điểm tổng thể, những điểm mạnh và "
+"các đề xuất cụ thể."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Nhận bản đánh giá chi tiết về CV của bạn nhờ công nghệ AI, bao gồm điểm tổng thể, những điểm mạnh chính và các gợi ý thiết thực. Để kích hoạt tính năng này, vui lòng cập nhật cài đặt AI của bạn."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Nhận bản đánh giá chi tiết về CV của bạn nhờ công nghệ AI, bao gồm điểm "
+"tổng thể, những điểm mạnh chính và các gợi ý thiết thực. Để kích hoạt "
+"tính năng này, vui lòng cập nhật cài đặt AI của bạn."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1839,24 @@ msgid "Hebrew"
 msgstr "Tiếng Do Thái"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Giúp tôi thu hút thêm những cộng tác viên giàu kinh nghiệm, giảm bớt gánh nặng cho một người duy nhất bảo trì và tăng tốc phát triển."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Giúp tôi thu hút thêm những cộng tác viên giàu kinh nghiệm, giảm bớt "
+"gánh nặng cho một người duy nhất bảo trì và tăng tốc phát triển."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Hỗ trợ dịch ứng dụng sang ngôn ngữ của bạn"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Đây là một loạt mẫu sơ yếu lý lịch dành cho các ngành nghề và cá tính khác nhau. Cho dù bạn thích hiện đại hay cổ điển, nổi bật hay đơn giản, đều có thiết kế phù hợp với bạn. Hãy xem các lựa chọn bên dưới và chọn một mẫu đáp ứng phong cách của bạn."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Đây là một loạt mẫu sơ yếu lý lịch dành cho các ngành nghề và cá tính "
+"khác nhau. Cho dù bạn thích hiện đại hay cổ điển, nổi bật hay đơn giản, "
+"đều có thiết kế phù hợp với bạn. Hãy xem các lựa chọn bên dưới và chọn "
+"một mẫu đáp ứng phong cách của bạn."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1951,10 @@ msgid "Icon"
 msgstr "Icon"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Xác định những thiếu sót trong hệ thống theo dõi ứng viên và chỉ áp dụng những cải tiến từ khóa có độ tin cậy cao."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Xác định những thiếu sót trong hệ thống theo dõi ứng viên và chỉ áp "
+"dụng những cải tiến từ khóa có độ tin cậy cao."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +1973,10 @@ msgstr "Đang nhập sơ yếu lý lịch của bạn..."
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "Đang nhập…"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2041,10 @@ msgstr "In nghiêng"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Tiếng Nhật"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2155,8 +2293,10 @@ msgid "Main navigation"
 msgstr "Điều hướng chính"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Hãy tập trung vào kết quả hơn trong phần mô tả kinh nghiệm và loại bỏ những trách nhiệm không rõ ràng."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Hãy tập trung vào kết quả hơn trong phần mô tả kinh nghiệm và loại bỏ "
+"những trách nhiệm không rõ ràng."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2318,10 @@ msgstr "Lề (Ngang)"
 msgid "Margin (Vertical)"
 msgstr "Lề (Dọc)"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2331,10 @@ msgstr "Trung bình"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2379,10 @@ msgid "Network"
 msgstr "Mạng"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "Các tính năng mới liên tục được thêm vào và cải tiến, hãy thường xuyên quay lại để cập nhật."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "Các tính năng mới liên tục được thêm vào và cải tiến, hãy thường xuyên "
+"quay lại để cập nhật."
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2414,10 @@ msgstr "Không quảng cáo, không theo dõi"
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "Không có dữ liệu nào được trả về từ nhà cung cấp AI."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2509,14 @@ msgid "opens in new tab"
 msgstr "mở ở tab mới"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Tùy chọn, đặt mật khẩu để chỉ những ai có mật khẩu mới có thể xem sơ yếu lý lịch của bạn qua liên kết này."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "Tùy chọn, đặt mật khẩu để chỉ những ai có mật khẩu mới có thể xem sơ "
+"yếu lý lịch của bạn qua liên kết này."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "hoặc tiếp tục với"
 
@@ -2443,6 +2600,10 @@ msgstr "Bảo vệ bằng mật khẩu đã bị tắt."
 msgid "Password protection has been enabled."
 msgstr "Bảo vệ bằng mật khẩu đã được bật."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Đã áp dụng bản vá."
@@ -2484,8 +2645,10 @@ msgid "Persian"
 msgstr "Ba Tư"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Cá nhân hóa sơ yếu lý lịch của bạn với bất kỳ màu sắc, phông chữ hoặc thiết kế nào, và tạo dấu ấn riêng của bạn."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Cá nhân hóa sơ yếu lý lịch của bạn với bất kỳ màu sắc, phông chữ hoặc "
+"thiết kế nào, và tạo dấu ấn riêng của bạn."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2664,10 @@ msgid "Please enter a new password for your account"
 msgstr "Vui lòng nhập mật khẩu mới cho tài khoản của bạn"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Vui lòng nhập mật khẩu được chủ sở hữu sơ yếu lý lịch chia sẻ với bạn để tiếp tục."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Vui lòng nhập mật khẩu được chủ sở hữu sơ yếu lý lịch chia sẻ với bạn "
+"để tiếp tục."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2717,20 @@ msgid "Preferences"
 msgstr "Tùy chọn"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Hãy chuẩn bị một bản vá lỗi mang tính bảo thủ giúp cải thiện sự rõ ràng mà không làm thay đổi câu chuyện sự nghiệp của tôi."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Hãy chuẩn bị một bản vá lỗi mang tính bảo thủ giúp cải thiện sự rõ ràng "
+"mà không làm thay đổi câu chuyện sự nghiệp của tôi."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Cài đặt sẵn"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Nhấn <0>{RETURN_KEY}</0> hoặc <1>{COMMA_KEY}</1> để thêm hoặc lưu từ khóa hiện tại."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Nhấn <0>{RETURN_KEY}</0> hoặc <1>{COMMA_KEY}</1> để thêm hoặc lưu từ "
+"khóa hiện tại."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2772,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "Bảo vệ sơ yếu lý lịch của bạn khỏi truy cập trái phép bằng mật khẩu"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Bảo vệ sơ yếu lý lịch của bạn bằng mật khẩu và chỉ cho phép những ai có mật khẩu xem nó."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Bảo vệ sơ yếu lý lịch của bạn bằng mật khẩu và chỉ cho phép những ai có "
+"mật khẩu xem nó."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2795,10 @@ msgstr "Ấn phẩm"
 msgid "Publisher"
 msgstr "Nhà xuất bản"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Resume Phản Ứng - Về trang chủ"
@@ -2634,24 +2809,48 @@ msgid "Reactive Resume (JSON)"
 msgstr "Sơ yếu lý lịch động (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume tiếp tục phát triển nhờ cộng đồng sôi động của mình. Dự án này đạt được tiến bộ nhờ nhiều cá nhân đã dành thời gian và kỹ năng để cải thiện nó. Chúng tôi tôn vinh các lập trình viên đã cải tiến tính năng trên GitHub, các nhà ngôn ngữ học có bản dịch trên Crowdin đã giúp tiếp cận nhiều người dùng hơn, và những người đã quyên góp để hỗ trợ sự phát triển liên tục của dự án."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume tiếp tục phát triển nhờ cộng đồng sôi động của mình. Dự "
+"án này đạt được tiến bộ nhờ nhiều cá nhân đã dành thời gian và kỹ năng "
+"để cải thiện nó. Chúng tôi tôn vinh các lập trình viên đã cải tiến tính "
+"năng trên GitHub, các nhà ngôn ngữ học có bản dịch trên Crowdin đã giúp "
+"tiếp cận nhiều người dùng hơn, và những người đã quyên góp để hỗ trợ sự "
+"phát triển liên tục của dự án."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume là một dự án mã nguồn mở & miễn phí, được xây dựng với tình yêu và được duy trì bởi tôi cùng cộng đồng các cộng tác viên. Sự đóng góp của bạn giúp duy trì và phát triển dự án."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume là một dự án mã nguồn mở & miễn phí, được xây dựng với "
+"tình yêu và được duy trì bởi tôi cùng cộng đồng các cộng tác viên. Sự "
+"đóng góp của bạn giúp duy trì và phát triển dự án."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume là trình tạo sơ yếu lý lịch mã nguồn mở & miễn phí, giúp đơn giản hóa quá trình tạo, cập nhật và chia sẻ sơ yếu lý lịch của bạn."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume là trình tạo sơ yếu lý lịch mã nguồn mở & miễn phí, "
+"giúp đơn giản hóa quá trình tạo, cập nhật và chia sẻ sơ yếu lý lịch của "
+"bạn."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Reactive Resume là phần mềm mã nguồn mở miễn phí. Nếu thấy hữu ích, xin vui lòng xem xét quyên góp."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Reactive Resume là phần mềm mã nguồn mở miễn phí. Nếu thấy hữu ích, xin "
+"vui lòng xem xét quyên góp."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Resume Phản Ứng là mã nguồn mở, tập trung vào quyền riêng tư và hoàn toàn miễn phí. Khác với các trình tạo hồ sơ khác, nó không hiển thị quảng cáo, không theo dõi dữ liệu của bạn, và không giới hạn tính năng đằng sau tường phí."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Resume Phản Ứng là mã nguồn mở, tập trung vào quyền riêng tư và hoàn "
+"toàn miễn phí. Khác với các trình tạo hồ sơ khác, nó không hiển thị "
+"quảng cáo, không theo dõi dữ liệu của bạn, và không giới hạn tính năng "
+"đằng sau tường phí."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2964,10 @@ msgid "Restore"
 msgstr "Khôi phục"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Khôi phục trạng thái trước khi cập nhật bản vá này? Thao tác này sẽ hoàn tác bản vá này và bất kỳ bản vá nào được áp dụng sau đó."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Khôi phục trạng thái trước khi cập nhật bản vá này? Thao tác này sẽ "
+"hoàn tác bản vá này và bất kỳ bản vá nào được áp dụng sau đó."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +2998,23 @@ msgid "Retry"
 msgstr "Thử lại"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Hãy xem lại sơ yếu lý lịch so với mô tả công việc và đặt câu hỏi cho tôi trước khi thay đổi những phần không chắc chắn."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Hãy xem lại sơ yếu lý lịch so với mô tả công việc và đặt câu hỏi cho "
+"tôi trước khi thay đổi những phần không chắc chắn."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Chỉnh sửa lại phần tóm tắt sao cho phù hợp với vị trí quản lý kỹ thuật cấp cao mà không gây cảm giác chung chung."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Chỉnh sửa lại phần tóm tắt sao cho phù hợp với vị trí quản lý kỹ thuật "
+"cấp cao mà không gây cảm giác chung chung."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Hãy viết lại bản CV này cho quá trình chuyển đổi từ nhà sáng lập công ty khởi nghiệp sang vị trí lãnh đạo sản phẩm, với tác động kinh doanh rõ ràng."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Hãy viết lại bản CV này cho quá trình chuyển đổi từ nhà sáng lập công "
+"ty khởi nghiệp sang vị trí lãnh đạo sản phẩm, với tác động kinh doanh "
+"rõ ràng."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3041,10 @@ msgid "rules"
 msgstr "quy tắc"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Hãy thực hiện phân tích đầu tiên để nhận được bảng điểm, điểm mạnh và các đề xuất được sắp xếp theo mức độ ưu tiên."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Hãy thực hiện phân tích đầu tiên để nhận được bảng điểm, điểm mạnh và "
+"các đề xuất được sắp xếp theo mức độ ưu tiên."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3080,10 @@ msgid "Save Provider"
 msgstr "Lưu nhà cung cấp"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Quét mã QR bên dưới bằng ứng dụng xác thực bạn ưa thích. Bạn cũng có thể sao chép mã bí mật bên dưới và dán vào ứng dụng của mình."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Quét mã QR bên dưới bằng ứng dụng xác thực bạn ưa thích. Bạn cũng có "
+"thể sao chép mã bí mật bên dưới và dán vào ứng dụng của mình."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3126,7 @@ msgid "Section Type"
 msgstr "Loại phần"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Chọn một bản sơ yếu lý lịch"
 
@@ -2983,7 +3196,8 @@ msgstr "Độ rộng bóng"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Share your resume with a public URL, and let others view it."
-msgstr "Chia sẻ sơ yếu lý lịch của bạn với một URL công khai và để người khác xem nó."
+msgstr "Chia sẻ sơ yếu lý lịch của bạn với một URL công khai và để người khác "
+"xem nó."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Shareable Links"
@@ -3078,27 +3292,43 @@ msgid "Signing up..."
 msgstr "Đang đăng ký..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Một cột với viền trái màu tím hồng nổi bật; gọn gàng và hiệu quả cho các đơn ứng tuyển vị trí mới ra trường hoặc thực tập."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Một cột với viền trái màu tím hồng nổi bật; gọn gàng và hiệu quả cho "
+"các đơn ứng tuyển vị trí mới ra trường hoặc thực tập."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Một cột với đầu trang tối giản và nhiều khoảng trắng; sạch sẽ, hiện đại cho các nhà thiết kế hoặc nhà sáng tạo nội dung."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Một cột với đầu trang tối giản và nhiều khoảng trắng; sạch sẽ, hiện đại "
+"cho các nhà thiết kế hoặc nhà sáng tạo nội dung."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Một cột với thanh bên và lưới bố cục sạch sẽ; linh hoạt cho mọi vai trò chuyên nghiệp hoặc kỹ thuật."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Một cột với thanh bên và lưới bố cục sạch sẽ; linh hoạt cho mọi vai trò "
+"chuyên nghiệp hoặc kỹ thuật."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Mẫu một cột với phần tiêu đề ba cột nằm trong cùng một dòng (vị trí · tổ chức · thời gian); thiết kế gọn gàng và phù hợp với định dạng ATS, rất thích hợp với các quy tắc viết sơ yếu lý lịch ở châu Á (Trung Quốc/Nhật Bản/Hàn Quốc)."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Mẫu một cột với phần tiêu đề ba cột nằm trong cùng một dòng (vị trí · "
+"tổ chức · thời gian); thiết kế gọn gàng và phù hợp với định dạng ATS, "
+"rất thích hợp với các quy tắc viết sơ yếu lý lịch ở châu Á (Trung "
+"Quốc/Nhật Bản/Hàn Quốc)."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Sơ yếu lý lịch một cột với tiêu đề phần viết hoa và đường kẻ màu chủ đạo ở đầu mỗi trang; được thiết kế chuyên nghiệp, phù hợp cho các vị trí quản lý cấp cao, tư vấn hoặc khởi nghiệp."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Sơ yếu lý lịch một cột với tiêu đề phần viết hoa và đường kẻ màu chủ "
+"đạo ở đầu mỗi trang; được thiết kế chuyên nghiệp, phù hợp cho các vị "
+"trí quản lý cấp cao, tư vấn hoặc khởi nghiệp."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
 msgstr "Một cột; chỉnh chu và nghiêm túc cho vị trí cấp cao hoặc doanh nghiệp."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
@@ -3178,7 +3408,8 @@ msgstr "Nhấn sao cho chúng tôi trên GitHub (mở ở tab mới)"
 #. placeholder {0}: starCount.toLocaleString()
 #: src/components/input/github-stars-button.tsx
 msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Nhấn sao cho chúng tôi trên GitHub, hiện tại có {0} lượt sao (mở ở tab mới)"
+msgstr "Nhấn sao cho chúng tôi trên GitHub, hiện tại có {0} lượt sao (mở ở tab "
+"mới)"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Start a new thread"
@@ -3275,8 +3506,31 @@ msgid "Tags can be used to categorize your resume by keywords."
 msgstr "Thẻ có thể được dùng để phân loại hồ sơ của bạn theo từ khóa."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Hãy điều chỉnh CV này sao cho phù hợp với mô tả công việc quản lý sản phẩm và nhấn mạnh vào trách nhiệm quản lý lộ trình sản phẩm, khả năng giao tiếp với các bên liên quan và các kết quả ra mắt sản phẩm có thể đo lường được."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Hãy điều chỉnh CV này sao cho phù hợp với mô tả công việc quản lý sản "
+"phẩm và nhấn mạnh vào trách nhiệm quản lý lộ trình sản phẩm, khả năng "
+"giao tiếp với các bên liên quan và các kết quả ra mắt sản phẩm có thể "
+"đo lường được."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3326,15 +3580,18 @@ msgstr "Nhân viên cần thông tin đầu vào từ bạn."
 #. Error description when AI returns invalid resume analysis format
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "The AI returned an invalid analysis format. Please try again."
-msgstr "Hệ thống AI đã trả về định dạng phân tích không hợp lệ. Vui lòng thử lại."
+msgstr "Hệ thống AI đã trả về định dạng phân tích không hợp lệ. Vui lòng thử "
+"lại."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "The API key has been deleted successfully."
 msgstr "Khóa API đã được xóa thành công."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "Khóa API sẽ không còn có thể truy cập dữ liệu của bạn sau khi xóa. Hành động này không thể hoàn tác."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "Khóa API sẽ không còn có thể truy cập dữ liệu của bạn sau khi xóa. Hành "
+"động này không thể hoàn tác."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3397,39 +3654,54 @@ msgstr "Hành động này không thể hoàn tác."
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Hành động này không thể hoàn tác. Tất cả dữ liệu của bạn sẽ bị xóa vĩnh viễn."
+msgstr "Hành động này không thể hoàn tác. Tất cả dữ liệu của bạn sẽ bị xóa vĩnh "
+"viễn."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Thao tác này không thể hoàn tác. Tin nhắn hội thoại và tệp đính kèm đã tải lên sẽ bị xóa. Bản nháp sơ yếu lý lịch đang làm việc vẫn còn trong bảng điều khiển của bạn và có thể được xóa riêng."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Thao tác này không thể hoàn tác. Tin nhắn hội thoại và tệp đính kèm đã "
+"tải lên sẽ bị xóa. Bản nháp sơ yếu lý lịch đang làm việc vẫn còn trong "
+"bảng điều khiển của bạn và có thể được xóa riêng."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Thao tác này không thể hoàn tác. Tin nhắn và tệp đính kèm trong cuộc trò chuyện sẽ bị xóa."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Thao tác này không thể hoàn tác. Tin nhắn và tệp đính kèm trong cuộc "
+"trò chuyện sẽ bị xóa."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Không thể mở luồng thảo luận về tác vụ này."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Tính năng này yêu cầu nhà cung cấp AI đã được kiểm thử. Vui lòng thêm nhà cung cấp đó vào phần cài đặt."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Tính năng này yêu cầu nhà cung cấp AI đã được kiểm thử. Vui lòng thêm "
+"nhà cung cấp đó vào phần cài đặt."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Đây là tên thân thiện với URL cho hồ sơ của bạn."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Sẽ mất vài phút, tùy thuộc vào tốc độ phản hồi của nhà cung cấp AI. Vui lòng không đóng cửa sổ hoặc làm mới trang."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Sẽ mất vài phút, tùy thuộc vào tốc độ phản hồi của nhà cung cấp AI. Vui "
+"lòng không đóng cửa sổ hoặc làm mới trang."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "Hồ sơ này đã bị khóa và không thể cập nhật."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Phần này được dành riêng cho những ghi chú của bạn về hồ sơ này. Nội dung ở đây vẫn ở chế độ riêng tư và không được chia sẻ với bất kỳ ai khác."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Phần này được dành riêng cho những ghi chú của bạn về hồ sơ này. Nội "
+"dung ở đây vẫn ở chế độ riêng tư và không được chia sẻ với bất kỳ ai "
+"khác."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3716,22 @@ msgid "This thread is read-only"
 msgstr "Chủ đề này chỉ có thể đọc."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Chủ đề này chỉ có thể đọc vì sơ yếu lý lịch đang làm việc hoặc nhà cung cấp AI hiện không khả dụng."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Chủ đề này chỉ có thể đọc vì sơ yếu lý lịch đang làm việc hoặc nhà cung "
+"cấp AI hiện không khả dụng."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Điều này sẽ tạo khóa API mới để truy cập API Reactive Resume cho phép máy móc tương tác với dữ liệu hồ sơ của bạn."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Điều này sẽ tạo khóa API mới để truy cập API Reactive Resume cho phép "
+"máy móc tương tác với dữ liệu hồ sơ của bạn."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Điều này sẽ giúp bạn nhận diện nó sau này, nếu bạn dự định sử dụng nhiều khóa truy cập."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Điều này sẽ giúp bạn nhận diện nó sau này, nếu bạn dự định sử dụng "
+"nhiều khóa truy cập."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,19 +3756,28 @@ msgid "Threads"
 msgstr "Các sợi chỉ"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Hãy tinh gọn phần kỹ năng để nó hỗ trợ vai trò mục tiêu thay vì chỉ là một danh sách liệt kê từ khóa."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Hãy tinh gọn phần kỹ năng để nó hỗ trợ vai trò mục tiêu thay vì chỉ là "
+"một danh sách liệt kê từ khóa."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "Video tua nhanh quá trình tạo hồ sơ với Resume Phản Ứng"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Mẹo: Đặt tên cho khóa API của bạn phù hợp với mục đích sử dụng để bạn có thể nhận diện dễ dàng sau này."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Mẹo: Đặt tên cho khóa API của bạn phù hợp với mục đích sử dụng để bạn "
+"có thể nhận diện dễ dàng sau này."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
 msgstr "Mẹo: Bạn có thể đặt tên hồ sơ theo vị trí bạn đang ứng tuyển."
 
 #: src/dialogs/resume/sections/award.tsx
@@ -3501,8 +3788,10 @@ msgid "Title"
 msgstr "Tiêu đề"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Để xóa tài khoản của bạn, bạn cần nhập văn bản xác nhận và nhấp vào nút bên dưới."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "Để xóa tài khoản của bạn, bạn cần nhập văn bản xác nhận và nhấp vào nút "
+"bên dưới."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3829,65 @@ msgid "Turkish"
 msgstr "Thổ Nhĩ Kỳ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Bật chia sẻ công khai để theo dõi số lần hồ sơ của bạn được xem hoặc tải xuống. Chỉ mình bạn có thể xem thống kê hồ sơ của mình."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Bật chia sẻ công khai để theo dõi số lần hồ sơ của bạn được xem hoặc "
+"tải xuống. Chỉ mình bạn có thể xem thống kê hồ sơ của mình."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "Hai cột với thanh bên màu nổi bật và thanh kỹ năng; tuyệt vời cho các vị trí sáng tạo hoặc kỹ thuật nơi sự nổi bật thị giác được đánh giá cao."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "Hai cột với thanh bên màu nổi bật và thanh kỹ năng; tuyệt vời cho các "
+"vị trí sáng tạo hoặc kỹ thuật nơi sự nổi bật thị giác được đánh giá "
+"cao."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "Hai cột với thanh bên màu xanh đậm và lưới kỹ năng; hiện đại cho lập trình viên, nhà khoa học dữ liệu hoặc quản lý kỹ thuật."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "Hai cột với thanh bên màu xanh đậm và lưới kỹ năng; hiện đại cho lập "
+"trình viên, nhà khoa học dữ liệu hoặc quản lý kỹ thuật."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "Hai cột với màu bên trái nổi bật; đơn giản và gần gũi cho vai trò sáng tạo, biên tập hoặc vị trí mới vào nghề."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "Hai cột với màu bên trái nổi bật; đơn giản và gần gũi cho vai trò sáng "
+"tạo, biên tập hoặc vị trí mới vào nghề."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "Hai cột với thanh bên màu dịu; gần gũi và nhẹ nhàng, phù hợp với ngành bền vững, y tế, hoặc phi lợi nhuận."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "Hai cột với thanh bên màu dịu; gần gũi và nhẹ nhàng, phù hợp với ngành "
+"bền vững, y tế, hoặc phi lợi nhuận."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "Hai cột với điểm nhấn đầu trang nhẹ nhàng và ảnh đại diện tròn; lý tưởng cho marketing, nhân sự hoặc vị trí giao tiếp khách hàng."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "Hai cột với điểm nhấn đầu trang nhẹ nhàng và ảnh đại diện tròn; lý "
+"tưởng cho marketing, nhân sự hoặc vị trí giao tiếp khách hàng."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "Hai cột với màu nhấn và kiểu chữ sạch sẽ; lựa chọn cân bằng cho nhà phân tích kinh doanh hoặc vận hành."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "Hai cột với màu nhấn và kiểu chữ sạch sẽ; lựa chọn cân bằng cho nhà "
+"phân tích kinh doanh hoặc vận hành."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "Hai cột, sạch sẽ và chuyên nghiệp với ngăn cách nội dung nhẹ nhàng; phù hợp với lĩnh vực doanh nghiệp, tài chính hoặc tư vấn."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "Hai cột, sạch sẽ và chuyên nghiệp với ngăn cách nội dung nhẹ nhàng; phù "
+"hợp với lĩnh vực doanh nghiệp, tài chính hoặc tư vấn."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "Hai cột, tối giản và nhiều chữ không có yếu tố trang trí; hoàn hảo cho các ngành truyền thống hoặc ứng tuyển yêu cầu ATS."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "Hai cột, tối giản và nhiều chữ không có yếu tố trang trí; hoàn hảo cho "
+"các ngành truyền thống hoặc ứng tuyển yêu cầu ATS."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "Hai cột, tối giản với thanh bên xám nhạt và biểu tượng nhẹ; chuyên nghiệp và kín đáo cho ngành luật, tài chính, hoặc quản trị cấp cao."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "Hai cột, tối giản với thanh bên xám nhạt và biểu tượng nhẹ; chuyên "
+"nghiệp và kín đáo cho ngành luật, tài chính, hoặc quản trị cấp cao."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3959,10 @@ msgstr "Mật khẩu không có tên"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Chưa được kiểm thử"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4045,10 @@ msgid "Update Password"
 msgstr "Cập nhật mật khẩu"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Cập nhật các gạch đầu dòng của dự án để thể hiện vai trò lãnh đạo, các hạn chế, sự đánh đổi và kết quả có thể đo lường được."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Cập nhật các gạch đầu dòng của dự án để thể hiện vai trò lãnh đạo, các "
+"hạn chế, sự đánh đổi và kết quả có thể đo lường được."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3871,7 +4187,8 @@ msgstr "Bạn muốn đổi tên phần này thành gì?"
 
 #: src/routes/_home/-sections/faq.tsx
 msgid "What makes Reactive Resume different from other resume builders?"
-msgstr "Điều gì làm cho Reactive Resume khác biệt so với các trình tạo resume khác?"
+msgstr "Điều gì làm cho Reactive Resume khác biệt so với các trình tạo resume "
+"khác?"
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "What's new in the latest version?"
@@ -3896,24 +4213,41 @@ msgid "X (Twitter)"
 msgstr "X (Twitter)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Vâng, Resume Phản Ứng có sẵn bằng nhiều ngôn ngữ. Bạn có thể chọn ngôn ngữ ưa thích ở trang cài đặt, hoặc dùng bộ chuyển đổi ngôn ngữ ở góc trên cùng bên phải. Nếu bạn không thấy ngôn ngữ của mình, hoặc muốn cải thiện bản dịch hiện tại, bạn có thể <0>đóng góp dịch thuật trên Crowdin<1> (mở ở tab mới)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Vâng, Resume Phản Ứng có sẵn bằng nhiều ngôn ngữ. Bạn có thể chọn ngôn "
+"ngữ ưa thích ở trang cài đặt, hoặc dùng bộ chuyển đổi ngôn ngữ ở góc "
+"trên cùng bên phải. Nếu bạn không thấy ngôn ngữ của mình, hoặc muốn cải "
+"thiện bản dịch hiện tại, bạn có thể <0>đóng góp dịch thuật trên "
+"Crowdin<1> (mở ở tab mới)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Đúng vậy! Reactive Resume hoàn toàn miễn phí, không có chi phí ẩn, gói trả phí hoặc phí đăng ký. Nó là mã nguồn mở và sẽ luôn miễn phí."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Đúng vậy! Reactive Resume hoàn toàn miễn phí, không có chi phí ẩn, gói "
+"trả phí hoặc phí đăng ký. Nó là mã nguồn mở và sẽ luôn miễn phí."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Bạn cũng có thể triển khai trên máy chủ của mình bằng cách sử dụng Docker image."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Bạn cũng có thể triển khai trên máy chủ của mình bằng cách sử dụng "
+"Docker image."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "Bạn cũng có thể sử dụng tên người dùng của mình để đăng nhập."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Bạn có thể chia sẻ resume của mình qua một URL công khai duy nhất, bảo vệ bằng mật khẩu hoặc tải về dưới dạng PDF để chia sẻ trực tiếp. Lựa chọn là của bạn!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Bạn có thể chia sẻ resume của mình qua một URL công khai duy nhất, bảo "
+"vệ bằng mật khẩu hoặc tải về dưới dạng PDF để chia sẻ trực tiếp. Lựa "
+"chọn là của bạn!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3938,19 +4272,26 @@ msgstr "Thay đổi của bạn được lưu tự động."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "Dữ liệu của bạn được an toàn, và không bao giờ được chia sẻ hoặc bán cho bất kỳ ai."
+msgstr "Dữ liệu của bạn được an toàn, và không bao giờ được chia sẻ hoặc bán "
+"cho bất kỳ ai."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Dữ liệu của bạn được lưu trữ an toàn và không bao giờ chia sẻ với bên thứ ba. Bạn cũng có thể tự host Reactive Resume trên máy chủ của riêng mình để kiểm soát hoàn toàn dữ liệu của mình."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Dữ liệu của bạn được lưu trữ an toàn và không bao giờ chia sẻ với bên "
+"thứ ba. Bạn cũng có thể tự host Reactive Resume trên máy chủ của riêng "
+"mình để kiểm soát hoàn toàn dữ liệu của mình."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "Những thay đổi gần đây của bạn không thể được lưu lại."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Mật khẩu của bạn đã được đặt lại thành công. Bây giờ bạn có thể đăng nhập bằng mật khẩu mới."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Mật khẩu của bạn đã được đặt lại thành công. Bây giờ bạn có thể đăng "
+"nhập bằng mật khẩu mới."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4324,20 @@ msgid "Your resume has been updated successfully."
 msgstr "Resume của bạn đã được cập nhật thành công."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Liên kết công khai của resume của bạn hiện được bảo vệ bằng mật khẩu. Chỉ chia sẻ mật khẩu với những người bạn tin tưởng."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Liên kết công khai của resume của bạn hiện được bảo vệ bằng mật khẩu. "
+"Chỉ chia sẻ mật khẩu với những người bạn tin tưởng."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Sự ủng hộ của bạn đảm bảo dự án luôn miễn phí và dễ tiếp cận cho tất cả mọi người, bây giờ và trong tương lai."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Sự ủng hộ của bạn đảm bảo dự án luôn miễn phí và dễ tiếp cận cho tất cả "
+"mọi người, bây giờ và trong tương lai."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4354,3 @@ msgstr "Thu nhỏ"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Zulu"
-

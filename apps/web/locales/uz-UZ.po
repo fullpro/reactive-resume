@@ -58,13 +58,22 @@ msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
 msgstr "<0>Nihoyat,</0><1>Bepul va ochiq manbali tarjimai hol yaratuvchisi</1>"
 
 #: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
+msgctxt "Home page FAQ section heading with each word visually separated into "
+"individual spans"
 msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
 msgstr "<0>Tez-tez</0><1>Beriladigan</1><2>Savollar</2>"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Reactive Resume dasturidan foydalanganingiz uchun rahmat! Bu dastur asosan bo‘sh vaqtimda, ajoyib ochiq manbali hamkorlar yordamida yaratilgan.</0><1>Agar Reactive Resume sizga yordam bergan bo‘lsa va uni hamma uchun ochiq va bepul saqlashni xohlasangiz, xayriya qilishni ko‘rib chiqing. Har qanday yordam qadrlanadi!</1>"
+msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, "
+"created mostly in my spare time, with wonderful support from open-source "
+"contributors around the world.</0><1>If Reactive Resume has been helpful "
+"to you, and you'd like to help keep it free and open for everyone, "
+"please consider making a donation. Every little bit is appreciated!</1>"
+msgstr "<0>Reactive Resume dasturidan foydalanganingiz uchun rahmat! Bu dastur "
+"asosan bo‘sh vaqtimda, ajoyib ochiq manbali hamkorlar yordamida "
+"yaratilgan.</0><1>Agar Reactive Resume sizga yordam bergan bo‘lsa va "
+"uni hamma uchun ochiq va bepul saqlashni xohlasangiz, xayriya qilishni "
+"ko‘rib chiqing. Har qanday yordam qadrlanadi!</1>"
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -87,12 +96,16 @@ msgid "6 months"
 msgstr "6 oy"
 
 #: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Tasdiqlash havolasi joriy elektron pochta manzilingizga yuborildi. O‘zgartirishni tasdiqlash uchun kiritilgan qutingizni tekshiring."
+msgid "A confirmation link has been sent to your current email address. Please "
+"check your inbox to confirm the change."
+msgstr "Tasdiqlash havolasi joriy elektron pochta manzilingizga yuborildi. "
+"O‘zgartirishni tasdiqlash uchun kiritilgan qutingizni tekshiring."
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Tarjimai holingizni yaratish, yangilash va ulashish jarayonini soddalashtiruvchi bepul va ochiq manbali tarjimai hol yaratuvchisi."
+msgid "A free and open-source resume builder that simplifies the process of "
+"creating, updating, and sharing your resume."
+msgstr "Tarjimai holingizni yaratish, yangilash va ulashish jarayonini "
+"soddalashtiruvchi bepul va ochiq manbali tarjimai hol yaratuvchisi."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
@@ -100,12 +113,21 @@ msgid "A link to your resume has been copied to clipboard."
 msgstr "Tarjimai holingizga havola buferga nusxalandi."
 
 #: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "Yillar davomida ko'plab odamlar menga Reactive Resume bilan bo'lgan tajribalari va bu ularga qanday yordam bergani haqida yozib, o'z fikrlarini ulashishdi va men ularni o'qishdan charchamayman. Agar sizda ham o'rtoqlashmoqchi bo'lgan hikoyangiz bo'lsa, menga <0>{email}</0> manziliga xabar yuboring."
+msgid "A lot of people have written to me over the years to share their "
+"experiences with Reactive Resume and how it has helped them, and I never "
+"get tired of reading them. If you have a story to share, let me know by "
+"sending me an email at <0>{email}</0>."
+msgstr "Yillar davomida ko'plab odamlar menga Reactive Resume bilan bo'lgan "
+"tajribalari va bu ularga qanday yordam bergani haqida yozib, o'z "
+"fikrlarini ulashishdi va men ularni o'qishdan charchamayman. Agar sizda "
+"ham o'rtoqlashmoqchi bo'lgan hikoyangiz bo'lsa, menga <0>{email}</0> "
+"manziliga xabar yuboring."
 
 #: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Yangi tasdiqlash havolasi elektron pochta manzilingizga yuborildi. Akkountingizni tasdiqlash uchun pochtangizni tekshiring."
+msgid "A new verification link has been sent to your email address. Please "
+"check your inbox to verify your account."
+msgstr "Yangi tasdiqlash havolasi elektron pochta manzilingizga yuborildi. "
+"Akkountingizni tasdiqlash uchun pochtangizni tekshiring."
 
 #: src/components/ui/copyright.tsx
 msgid "A passion project by <0>Amruth Pillai</0>."
@@ -116,12 +138,16 @@ msgid "A4"
 msgstr "A4"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Albatta! Tarjimai holingizni bir marta bosish bilan PDF formatiga eksport qilishingiz mumkin. Eksport qilingan PDF sizning barcha format va uslublaringizni to‘liq saqlab qoladi."
+msgid "Absolutely! You can export your resume to PDF with a single click. The "
+"exported PDF maintains all your formatting and styling perfectly."
+msgstr "Albatta! Tarjimai holingizni bir marta bosish bilan PDF formatiga "
+"eksport qilishingiz mumkin. Eksport qilingan PDF sizning barcha format "
+"va uslublaringizni to‘liq saqlab qoladi."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Access your resumes and data programmatically using the API."
-msgstr "Tarjimai hollaringiz va ma'lumotlaringizdan API orqali dasturiy ravishda foydalaning."
+msgstr "Tarjimai hollaringiz va ma'lumotlaringizdan API orqali dasturiy "
+"ravishda foydalaning."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Add a custom field"
@@ -199,7 +225,8 @@ msgstr "Mavzuni boshlashdan oldin provayderni qo'shing va sinab ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Add and test a provider before starting an agent thread."
-msgstr "Agent mavzusini boshlashdan oldin provayderni qo'shing va sinab ko'ring."
+msgstr "Agent mavzusini boshlashdan oldin provayderni qo'shing va sinab "
+"ko'ring."
 
 #: src/components/input/rich-input.tsx
 msgid "Add Column After"
@@ -215,7 +242,8 @@ msgstr "Kalit so'zni qo'shing"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add multiple roles to show career progression at the same company."
-msgstr "Bitta kompaniyada martaba oʻsishini koʻrsatish uchun bir nechta rol qoʻshing."
+msgstr "Bitta kompaniyada martaba oʻsishini koʻrsatish uchun bir nechta rol "
+"qoʻshing."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
@@ -238,8 +266,10 @@ msgid "Add Row Before"
 msgstr "Qatordan oldin qator qo‘shish"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Asinxron aloqa va egalikni qadrlaydigan masofaviy birinchi rol uchun rezyumeni sozlang."
+msgid "Adjust the resume for a remote-first role that values async "
+"communication and ownership."
+msgstr "Asinxron aloqa va egalikni qadrlaydigan masofaviy birinchi rol uchun "
+"rezyumeni sozlang."
 
 #: src/libs/locale.ts
 msgid "Afrikaans"
@@ -253,29 +283,31 @@ msgstr "Agent"
 msgid "Agent ready"
 msgstr "Agent tayyor"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Agentlar"
-
 #: src/dialogs/resume/import.tsx
 msgid "AI"
 msgstr "SO"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
 msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "Hozirda AI agentini sozlash imkoni yo'q. Iltimos, bir ozdan keyin qayta urinib ko'ring."
+msgstr "Hozirda AI agentini sozlash imkoni yo'q. Iltimos, bir ozdan keyin qayta "
+"urinib ko'ring."
 
 #: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "REDIS_URL va ENCRYPTION_SECRET sozlanmaguncha AI agentini sozlash imkoni bo'lmaydi."
+msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are "
+"configured."
+msgstr "REDIS_URL va ENCRYPTION_SECRET sozlanmaguncha AI agentini sozlash "
+"imkoni bo'lmaydi."
 
 #: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "REDIS_URL va ENCRYPTION_SECRET sozlanmaguncha, AI provayderini boshqarish imkonsiz bo'ladi."
+msgid "AI provider management is unavailable until REDIS_URL and "
+"ENCRYPTION_SECRET are configured."
+msgstr "REDIS_URL va ENCRYPTION_SECRET sozlanmaguncha, AI provayderini "
+"boshqarish imkonsiz bo'ladi."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider management is unavailable. Please try again."
-msgstr "Sun'iy intellekt provayderini boshqarish imkoni yo'q. Qaytadan urinib ko'ring."
+msgstr "Sun'iy intellekt provayderini boshqarish imkoni yo'q. Qaytadan urinib "
+"ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI provider saved. Test it before use."
@@ -287,7 +319,16 @@ msgstr "Sun'iy intellekt provayderlari"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "Sun'iy intellekt provayderlari REDIS_URL va ENCRYPTION_SECRET ni sozlashni talab qiladi."
+msgstr "Sun'iy intellekt provayderlari REDIS_URL va ENCRYPTION_SECRET ni "
+"sozlashni talab qiladi."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "AI re-rank failed — keeping the keyword-based selection."
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Albanian"
@@ -315,6 +356,10 @@ msgstr "Sahifani yuklashda xatolik yuz berdi."
 msgid "An unknown error occurred while importing your resume."
 msgstr "Tarjimai holingizni import qilishda noma'lum xatolik yuz berdi."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Analyze"
+msgstr ""
+
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Analyze Resume"
 msgstr "Rezyumeni tahlil qiling"
@@ -332,16 +377,21 @@ msgid "Anthropic Claude"
 msgstr "Antropik Klod"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Tarjimai holning ommaviy URL manzili orqali kirgan har qanday foydalanuvchi unga kirish uchun ushbu parolni kiritishi kerak."
+msgid "Anyone visiting the resume's public URL must enter this password to "
+"access it."
+msgstr "Tarjimai holning ommaviy URL manzili orqali kirgan har qanday "
+"foydalanuvchi unga kirish uchun ushbu parolni kiritishi kerak."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Tarjimai holning ommaviy URL manziliga ega har bir foydalanuvchi parol kiritmasdan tarjimai holingizni ko‘ra oladi va yuklab olishi mumkin."
+msgid "Anyone who has the resume's public URL will be able to view and download "
+"your resume without entering a password."
+msgstr "Tarjimai holning ommaviy URL manziliga ega har bir foydalanuvchi parol "
+"kiritmasdan tarjimai holingizni ko‘ra oladi va yuklab olishi mumkin."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Anyone with the link can view and download the resume."
-msgstr "Ushbu havolaga ega bo'lgan ixtiyoriy shaxs tarjimai holni ko‘rishi va yuklab olishi mumkin."
+msgstr "Ushbu havolaga ega bo'lgan ixtiyoriy shaxs tarjimai holni ko‘rishi va "
+"yuklab olishi mumkin."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "API Access"
@@ -359,7 +409,8 @@ msgstr "API kalitlar"
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "API kalitlari serverda shifrlangan va saqlangandan keyin boshqa ko'rsatilmaydi."
+msgstr "API kalitlari serverda shifrlangan va saqlangandan keyin boshqa "
+"ko'rsatilmaydi."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "API Reference"
@@ -457,8 +508,10 @@ msgid "Authentication"
 msgstr "Autentifikatsiya"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
-msgstr "Bir nechta tillarda mavjud. Hissa qo‘shishni xohlasangiz, Crowdin platformasiga o'ting."
+msgid "Available in multiple languages. If you would like to contribute, check "
+"out Crowdin."
+msgstr "Bir nechta tillarda mavjud. Hissa qo‘shishni xohlasangiz, Crowdin "
+"platformasiga o'ting."
 
 #: src/dialogs/resume/sections/award.tsx
 msgctxt "(noun) person, organization, or entity that gives an award"
@@ -542,6 +595,14 @@ msgstr "Bolgar tili"
 msgid "Bullet List"
 msgstr "Nuqta roʻyxati"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets per experience: {topN}"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Bullets re-ranked with AI."
+msgstr ""
+
 #. Tagline shown in app footer/about area
 #: src/components/ui/copyright.tsx
 #: src/routes/_home/-sections/features.tsx
@@ -589,7 +650,8 @@ msgstr "Bekor qilish"
 
 #: src/routes/agent/$threadId.tsx
 msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Qayta tiklab bo'lmadi; ushbu tahrir qo'llanilganidan beri rezyume o'zgardi."
+msgstr "Qayta tiklab bo'lmadi; ushbu tahrir qo'llanilganidan beri rezyume "
+"o'zgardi."
 
 #: src/libs/locale.ts
 msgid "Catalan"
@@ -635,11 +697,13 @@ msgstr "Chat"
 
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Check your email for a link to reset your password."
-msgstr "Parolingizni tiklash uchun havola yuborilganligini emailingizni tekshiring."
+msgstr "Parolingizni tiklash uchun havola yuborilganligini emailingizni "
+"tekshiring."
 
 #: src/features/auth/pages/register.tsx
 msgid "Check your email for a link to verify your account."
-msgstr "Hisobingizni tasdiqlash uchun havola yuborilganligini emailingizni tekshiring."
+msgstr "Hisobingizni tasdiqlash uchun havola yuborilganligini emailingizni "
+"tekshiring."
 
 #: src/libs/locale.ts
 msgid "Chinese (Simplified)"
@@ -664,8 +728,10 @@ msgid "Choose a resume"
 msgstr "Rezyumeni tanlang"
 
 #: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Yon paneldan mavjud suhbatni tanlang yoki qoralamaga yo'naltirilgan yangi mavzuni boshlang."
+msgid "Choose an existing conversation from the sidebar, or start a new "
+"draft-focused thread."
+msgstr "Yon paneldan mavjud suhbatni tanlang yoki qoralamaga yo'naltirilgan "
+"yangi mavzuni boshlang."
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -714,8 +780,10 @@ msgid "Company"
 msgstr "Tashkilot"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Ushbu rezyumeni ushbu lavozim URL manzili bilan taqqoslang va ovozni aniq va ishonchli saqlash bilan birga kalit so'zlarni yangilang."
+msgid "Compare this resume against this role URL and update keywords while "
+"keeping the voice concise and credible."
+msgstr "Ushbu rezyumeni ushbu lavozim URL manzili bilan taqqoslang va ovozni "
+"aniq va ishonchli saqlash bilan birga kalit so'zlarni yangilang."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Completely free, forever, no hidden costs."
@@ -754,12 +822,20 @@ msgid "Continue where you left off"
 msgstr "Qoldirgan joyingizdan davom eting"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Qoldirgan joyingizdan davom etish uchun Reactive Resume yoki har qanday boshqa rezyume yaratuvchisi yordamida yaratgan mavjud rezyumeni import qiling. Qoʻllab-quvvatlanadigan formatlar: PDF, Microsoft Word, shuningdek Reactive Resume'dan JSON fayllari."
+msgid "Continue where you left off by importing an existing resume you created "
+"using Reactive Resume or any another resume builder. Supported formats "
+"include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
+msgstr "Qoldirgan joyingizdan davom etish uchun Reactive Resume yoki har qanday "
+"boshqa rezyume yaratuvchisi yordamida yaratgan mavjud rezyumeni import "
+"qiling. Qoʻllab-quvvatlanadigan formatlar: PDF, Microsoft Word, "
+"shuningdek Reactive Resume'dan JSON fayllari."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Hissalaringiz xatoliklarni tuzatish, xavfsizlik yangilanishlari va doimiy takomillashtirishlarni moliyalashtiradi va ilovani muammosiz ishlashini ta'minlaydi."
+msgid "Contributions fund bug fixes, security updates, and continuous "
+"improvements to keep the app running smoothly."
+msgstr "Hissalaringiz xatoliklarni tuzatish, xavfsizlik yangilanishlari va "
+"doimiy takomillashtirishlarni moliyalashtiradi va ilovani muammosiz "
+"ishlashini ta'minlaydi."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Conversation copied."
@@ -777,7 +853,8 @@ msgstr "Nusxalash"
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy and store these backup codes in case you lose your device."
-msgstr "Bu zaxira kodlarini nusxalab oling va qurilmangizni yoʻqotsangiz, kerak boʻladi."
+msgstr "Bu zaxira kodlarini nusxalab oling va qurilmangizni yoʻqotsangiz, kerak "
+"boʻladi."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Copy Backup Codes"
@@ -788,8 +865,10 @@ msgid "Copy JSON"
 msgstr "JSON nusxasini olish"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Ushbu maxfiy kalitni nusxalab, maʼlumotlaringizga kirish uchun ilovalaringizda foydalaning."
+msgid "Copy this secret key and use it in your applications to access your "
+"data."
+msgstr "Ushbu maxfiy kalitni nusxalab, maʼlumotlaringizga kirish uchun "
+"ilovalaringizda foydalaning."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Copy URL"
@@ -937,6 +1016,10 @@ msgstr "Hozir birini yarating"
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Imkoniyatlar bilan rezyume yarating"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Create tailored resume"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Creating your API key..."
@@ -1139,16 +1222,26 @@ msgid "Download"
 msgstr "Yuklab olish"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume as a Word document. Use this file to further customize your resume in Microsoft Word or Google Docs."
-msgstr "Rezyumeingizning nusxasini Word hujjati sifatida yuklab oling. Ushbu fayldan Microsoft Word yoki Google Docs'da rezyumeingizni yanada moslashtirish uchun foydalaning."
+msgid "Download a copy of your resume as a Word document. Use this file to "
+"further customize your resume in Microsoft Word or Google Docs."
+msgstr "Rezyumeingizning nusxasini Word hujjati sifatida yuklab oling. Ushbu "
+"fayldan Microsoft Word yoki Google Docs'da rezyumeingizni yanada "
+"moslashtirish uchun foydalaning."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in JSON format. Use this file for backup or to import your resume into other applications, including AI assistants."
-msgstr "Rezyumeningiz nusxasini JSON formatida yuklab oling. Bu faylni zaxira uchun yoki rezyumeni boshqa ilovalarga, jumladan AI yordamchilariga import qilish uchun ishlating."
+msgid "Download a copy of your resume in JSON format. Use this file for backup "
+"or to import your resume into other applications, including AI "
+"assistants."
+msgstr "Rezyumeningiz nusxasini JSON formatida yuklab oling. Bu faylni zaxira "
+"uchun yoki rezyumeni boshqa ilovalarga, jumladan AI yordamchilariga "
+"import qilish uchun ishlating."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
-msgid "Download a copy of your resume in PDF format. Use this file for printing or to easily share your resume with recruiters."
-msgstr "Rezyumeningiz nusxasini PDF formatida yuklab oling. Ushbu faylni chop etish yoki rezyumeni rekruterlar bilan osongina ulashish uchun ishlating."
+msgid "Download a copy of your resume in PDF format. Use this file for printing "
+"or to easily share your resume with recruiters."
+msgstr "Rezyumeningiz nusxasini PDF formatida yuklab oling. Ushbu faylni chop "
+"etish yoki rezyumeni rekruterlar bilan osongina ulashish uchun "
+"ishlating."
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Download DOCX"
@@ -1193,7 +1286,8 @@ msgstr "Rezyumeni nusxalash"
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicate your resume to create a new one, just like the original."
-msgstr "Yangisini yaratish uchun rezyumeningiz nusxasini yarating, asl nusxasi kabi."
+msgstr "Yangisini yaratish uchun rezyumeningiz nusxasini yarating, asl nusxasi "
+"kabi."
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicating your resume..."
@@ -1274,7 +1368,8 @@ msgid "English (United Kingdom)"
 msgstr "Inglizcha (Birlashgan Qirollik)"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
+msgid "Enhance the security of your account with additional layers of "
+"protection."
 msgstr "Hisobingiz xavfsizligini qo‘shimcha himoya qatlamlari bilan oshiring."
 
 #: src/features/settings/authentication/components/passkeys.tsx
@@ -1283,7 +1378,8 @@ msgstr "Kirish kalitingiz uchun nom kiriting."
 
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Enter one of your saved backup codes to access your account"
-msgstr "Hisobingizga kirish uchun saqlagan zaxira kodlaringizdan birini kiriting"
+msgstr "Hisobingizga kirish uchun saqlagan zaxira kodlaringizdan birini "
+"kiriting"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
 msgid "Enter the URL to link to"
@@ -1295,23 +1391,37 @@ msgstr "Authenticator ilovangizdan tasdiqlash kodini kiriting"
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Enter your current password and a new password to update your account."
-msgstr "Hisobingizni yangilash uchun joriy parolingiz va yangi parolni kiriting."
+msgstr "Hisobingizni yangilash uchun joriy parolingiz va yangi parolni "
+"kiriting."
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Ikki bosqichli autentifikatsiyani yoqishni tasdiqlash uchun parolingizni kiriting. Yoqilgandan so‘ng, har safar tizimga kirishda authenticator ilovangizdan bir kod kiritishingiz kerak boʻladi."
+msgid "Enter your password to confirm setting up two-factor authentication. "
+"When enabled, you'll need to enter a code from your authenticator app "
+"every time you log in."
+msgstr "Ikki bosqichli autentifikatsiyani yoqishni tasdiqlash uchun "
+"parolingizni kiriting. Yoqilgandan so‘ng, har safar tizimga kirishda "
+"authenticator ilovangizdan bir kod kiritishingiz kerak boʻladi."
 
 #: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Ikki bosqichli autentifikatsiyani o‘chirishni tasdiqlash uchun parolingizni kiriting. 2BShT yoqilmagan holda hisobingiz kamroq xavfsiz boʻladi."
+msgid "Enter your password to disable two-factor authentication. Your account "
+"will be less secure without 2FA enabled."
+msgstr "Ikki bosqichli autentifikatsiyani o‘chirishni tasdiqlash uchun "
+"parolingizni kiriting. 2BShT yoqilmagan holda hisobingiz kamroq xavfsiz "
+"boʻladi."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Har bir hissa, kichik yoki katta bo‘lishidan qat’i nazar, loyiha uchun katta ahamiyatga ega.<0/>Qo‘llab-quvvatlaganingiz uchun rahmat!"
+msgid "Every contribution, big or small, makes a huge difference to the "
+"project.<0/>Thank you for your support!"
+msgstr "Har bir hissa, kichik yoki katta bo‘lishidan qat’i nazar, loyiha uchun "
+"katta ahamiyatga ega.<0/>Qo‘llab-quvvatlaganingiz uchun rahmat!"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Professional rezyumelar yaratish, sozlash va ulashish uchun kerakli barcha narsa. Maxfiylik tamoyiliga asoslangan, ochiq manba asosida qurilgan va doimiy ravishda butunlay bepul."
+msgid "Everything you need to create, customize, and share professional "
+"resumes. Built with privacy in mind, powered by open source, and "
+"completely free forever."
+msgstr "Professional rezyumelar yaratish, sozlash va ulashish uchun kerakli "
+"barcha narsa. Maxfiylik tamoyiliga asoslangan, ochiq manba asosida "
+"qurilgan va doimiy ravishda butunlay bepul."
 
 #: src/components/input/rich-input.tsx
 msgid "Exit Fullscreen"
@@ -1333,12 +1443,20 @@ msgid "Expires on {0}"
 msgstr "Tugash sanasi: {0}"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Turli uslub, kasb va shaxsiyatlar uchun tayyorlangan ko‘plab andozalarimizni ko‘rib chiqing. Reactive Resume hozirda 12 ta andoza taklif qiladi va yanada ko‘paymoqda."
+msgid "Explore our diverse selection of templates, each designed to fit "
+"different styles, professions, and personalities. Reactive Resume "
+"currently offers 12 templates, with more on the way."
+msgstr "Turli uslub, kasb va shaxsiyatlar uchun tayyorlangan ko‘plab "
+"andozalarimizni ko‘rib chiqing. Reactive Resume hozirda 12 ta andoza "
+"taklif qiladi va yanada ko‘paymoqda."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Reactive Resume'ni ilovalaringiz bilan birlashtirish uchun API hujjatlarini o‘rganing. Batafsil endpointlar, so‘rov namunalarini va autentifikatsiya usullarini toping."
+msgid "Explore the API documentation to learn how to integrate Reactive Resume "
+"with your applications. Find detailed endpoints, request examples, and "
+"authentication methods."
+msgstr "Reactive Resume'ni ilovalaringiz bilan birlashtirish uchun API "
+"hujjatlarini o‘rganing. Batafsil endpointlar, so‘rov namunalarini va "
+"autentifikatsiya usullarini toping."
 
 #: src/libs/resume/section.tsx
 msgid "Export"
@@ -1346,7 +1464,12 @@ msgstr "Eksport"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Rezyumeni PDF formatiga darhol, hech qanday kutish yoki kechikishlarsiz eksport qiling."
+msgstr "Rezyumeni PDF formatiga darhol, hech qanday kutish yoki kechikishlarsiz "
+"eksport qiling."
+
+#: src/features/tailor/components/keyword-chips.tsx
+msgid "Extracted keywords"
+msgstr ""
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed"
@@ -1364,17 +1487,20 @@ msgstr "Mavzu arxivlanmadi."
 #. Fallback toast when creating an API key fails
 #: src/dialogs/api-key/create.tsx
 msgid "Failed to create API key. Please try again."
-msgstr "API kalitini yaratish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "API kalitini yaratish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when account registration fails without a server error message
 #: src/features/auth/pages/register.tsx
 msgid "Failed to create your account. Please try again."
-msgstr "Hisobingizni yaratish muvaffaqiyatsiz tugadi. Iltimos, yana urinib ko'ring."
+msgstr "Hisobingizni yaratish muvaffaqiyatsiz tugadi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when deleting a passkey fails
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "Failed to delete passkey. Please try again."
-msgstr "Parol kalitini o'chirib tashlash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Parol kalitini o'chirib tashlash muvaffaqiyatsiz bo'ldi. Iltimos, yana "
+"urinib ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed to delete provider."
@@ -1383,7 +1509,8 @@ msgstr "Provayderni o'chirib bo'lmadi."
 #. Fallback toast when deleting an API key fails
 #: src/features/settings/pages/api-keys.tsx
 msgid "Failed to delete the API key. Please try again."
-msgstr "API kalitini o'chirib tashlash muvaffaqiyatsiz tugadi. Iltimos, yana urinib ko'ring."
+msgstr "API kalitini o'chirib tashlash muvaffaqiyatsiz tugadi. Iltimos, yana "
+"urinib ko'ring."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
 #: src/routes/agent/$threadId.tsx
@@ -1398,42 +1525,50 @@ msgstr "Hisobingizni o'chirib bo'lmadi. Iltimos, yana urinib ko'ring."
 #. Fallback toast when disabling two-factor authentication fails
 #: src/dialogs/auth/disable-two-factor.tsx
 msgid "Failed to disable two-factor authentication. Please try again."
-msgstr "Ikki omilli autentifikatsiyani o'chirib bo'lmadi. Iltimos, yana urinib ko'ring."
+msgstr "Ikki omilli autentifikatsiyani o'chirib bo'lmadi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when enabling two-factor authentication fails
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to enable two-factor authentication. Please try again."
-msgstr "Ikki bosqichli autentifikatsiyani yoqish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Ikki bosqichli autentifikatsiyani yoqish muvaffaqiyatsiz bo'ldi. "
+"Iltimos, yana urinib ko'ring."
 
 #. Fallback toast when linking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
 msgid "Failed to link provider. Please try again."
-msgstr "Provayderni bog'lash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Provayderni bog'lash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when passkey registration fails
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "Failed to register passkey. Please try again."
-msgstr "Parol kalitini ro'yxatdan o'tkazish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Parol kalitini ro'yxatdan o'tkazish muvaffaqiyatsiz bo'ldi. Iltimos, "
+"yana urinib ko'ring."
 
 #. Fallback toast when renaming a passkey fails
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "Failed to rename passkey. Please try again."
-msgstr "Parol kalitini qayta nomlash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Parol kalitini qayta nomlash muvaffaqiyatsiz bo'ldi. Iltimos, yana "
+"urinib ko'ring."
 
 #. Fallback toast when requesting email change confirmation fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to request email change. Please try again."
-msgstr "Elektron pochta manzilini o'zgartirish so'rovi muvaffaqiyatsiz tugadi. Iltimos, yana urinib ko'ring."
+msgstr "Elektron pochta manzilini o'zgartirish so'rovi muvaffaqiyatsiz tugadi. "
+"Iltimos, yana urinib ko'ring."
 
 #. Fallback toast when resending account verification email fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to resend verification email. Please try again."
-msgstr "Verifikatsiya elektron pochtasini qayta yuborish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Verifikatsiya elektron pochtasini qayta yuborish muvaffaqiyatsiz "
+"bo'ldi. Iltimos, yana urinib ko'ring."
 
 #. Fallback toast when resetting password fails and no backend message is available
 #: src/features/auth/pages/reset-password.tsx
 msgid "Failed to reset your password. Please try again."
-msgstr "Parolingizni qayta tiklash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Parolingizni qayta tiklash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed to save AI provider."
@@ -1442,7 +1577,8 @@ msgstr "Sun'iy intellekt provayderini saqlab bo'lmadi."
 #. Fallback toast when requesting password reset email fails without backend message
 #: src/features/auth/pages/forgot-password.tsx
 msgid "Failed to send password reset email. Please try again."
-msgstr "Parolni tiklash elektron pochtasi yuborilishi muvaffaqiyatsiz tugadi. Iltimos, yana urinib ko'ring."
+msgstr "Parolni tiklash elektron pochtasi yuborilishi muvaffaqiyatsiz tugadi. "
+"Iltimos, yana urinib ko'ring."
 
 #: src/dialogs/auth/enable-two-factor.tsx
 msgid "Failed to setup two-factor authentication."
@@ -1469,7 +1605,8 @@ msgstr "Agent mavzusini ishga tushirib bo'lmadi."
 #. Fallback toast when unlinking a social authentication provider fails
 #: src/features/settings/authentication/components/hooks.tsx
 msgid "Failed to unlink provider. Please try again."
-msgstr "Provayderni bog'lanishni bekor qila olmadik. Iltimos, yana urinib ko'ring."
+msgstr "Provayderni bog'lanishni bekor qila olmadik. Iltimos, yana urinib "
+"ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Failed to update provider."
@@ -1478,12 +1615,14 @@ msgstr "Provayderni yangilashda xatolik yuz berdi."
 #. Fallback toast when changing account password fails
 #: src/dialogs/auth/change-password.tsx
 msgid "Failed to update your password. Please try again."
-msgstr "Parolingizni yangilash muvaffaqiyatsiz tugadi. Iltimos, yana urinib ko'ring."
+msgstr "Parolingizni yangilash muvaffaqiyatsiz tugadi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when updating profile details fails
 #: src/features/settings/pages/profile.tsx
 msgid "Failed to update your profile. Please try again."
-msgstr "Profilingizni yangilash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Profilingizni yangilash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Failed to upload attachment."
@@ -1497,19 +1636,22 @@ msgstr "Rasmni yuklash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
 #. Fallback toast when resume password verification fails unexpectedly
 #: src/features/auth/pages/resume-password.tsx
 msgid "Failed to verify the password. Please try again."
-msgstr "Parolni tasdiqlash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Parolni tasdiqlash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #. Fallback toast when verifying a backup two-factor authentication code fails
 #: src/features/auth/pages/verify-2fa-backup.tsx
 msgid "Failed to verify your backup code. Please try again."
-msgstr "Zaxira kodingizni tasdiqlash muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Zaxira kodingizni tasdiqlash muvaffaqiyatsiz bo'ldi. Iltimos, yana "
+"urinib ko'ring."
 
 #. Fallback toast when verifying a two-factor authentication code fails
 #. Fallback toast when verifying two-factor setup code fails
 #: src/dialogs/auth/enable-two-factor.tsx
 #: src/features/auth/pages/verify-2fa.tsx
 msgid "Failed to verify your code. Please try again."
-msgstr "Kodingizni tekshirish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib ko'ring."
+msgstr "Kodingizni tekshirish muvaffaqiyatsiz bo'ldi. Iltimos, yana urinib "
+"ko'ring."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Features"
@@ -1520,8 +1662,10 @@ msgid "Filter by"
 msgstr "Saralash"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Zaif o'qlarni toping va ularni kuchliroq natijalar, raqamlar, ko'lam va aniqroq fe'llar bilan qayta yozing."
+msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, "
+"scope, and sharper verbs."
+msgstr "Zaif o'qlarni toping va ularni kuchliroq natijalar, raqamlar, ko'lam va "
+"aniqroq fe'llar bilan qayta yozing."
 
 #: src/libs/locale.ts
 msgid "Finnish"
@@ -1556,8 +1700,10 @@ msgid "For a secure and distraction-free experience."
 msgstr "Xavfsiz va chalg‘itmaydigan tajriba uchun."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
-msgstr "Masalan, ushbu rezyumeni qaysi kompaniyalarga yuborganingiz yoki ish tavsiflariga havolalarni shu yerda qayd etishingiz mumkin."
+msgid "For example, information regarding which companies you sent this resume "
+"to or the links to the job descriptions can be noted down here."
+msgstr "Masalan, ushbu rezyumeni qaysi kompaniyalarga yuborganingiz yoki ish "
+"tavsiflariga havolalarni shu yerda qayd etishingiz mumkin."
 
 #: src/dialogs/api-key/create.tsx
 msgid "For security reasons, this key will only be displayed once."
@@ -1612,12 +1758,19 @@ msgid "German"
 msgstr "Nemischa"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Rezyumeingizni umumiy ball, kuchli tomonlar va amaliy tavsiyalar bilan ko'rib chiqishni oling."
+msgid "Get a review of your resume with an overall score, strengths, and "
+"actionable suggestions."
+msgstr "Rezyumeingizni umumiy ball, kuchli tomonlar va amaliy tavsiyalar bilan "
+"ko'rib chiqishni oling."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Rezyumeingizni sun'iy intellekt yordamida chuqur tahlil qiling: umumiy ball, asosiy kuchli tomonlar va amaliy tavsiyalar bilan. Ushbu funksiyani yoqish uchun iltimos, sun'iy intellekt sozlamalaringizni yangilang."
+msgid "Get an in-depth AI-powered review of your resume with an overall score, "
+"key strengths, and practical suggestions. To activate this feature, "
+"please update your AI settings."
+msgstr "Rezyumeingizni sun'iy intellekt yordamida chuqur tahlil qiling: umumiy "
+"ball, asosiy kuchli tomonlar va amaliy tavsiyalar bilan. Ushbu "
+"funksiyani yoqish uchun iltimos, sun'iy intellekt sozlamalaringizni "
+"yangilang."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Get Started"
@@ -1719,16 +1872,24 @@ msgid "Hebrew"
 msgstr "Ibroniy tili"
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Menga tajribali hissa qo‘shuvchilarni jalb qilishda yordam bering, bitta saqlovchiga yukni kamaytirish va ishlab chiqishni tezlashtirish."
+msgid "Help me bring more experienced contributors on board, reducing the "
+"burden on a single maintainer and accelerating development."
+msgstr "Menga tajribali hissa qo‘shuvchilarni jalb qilishda yordam bering, "
+"bitta saqlovchiga yukni kamaytirish va ishlab chiqishni tezlashtirish."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Ilovani o‘z tilingizga tarjima qilishda yordam bering"
 
 #: src/dialogs/resume/template/gallery.tsx
-msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
-msgstr "Bu yerda turli kasblar va xarakterlar uchun rezyume shablonlari mavjud. Zamonaviy yoki klassik, jasur yoki oddiy uslubni xohlaysizmi, har bir inson uchun mos dizayn bor. Quyidagi variantlarni ko‘zdan kechiring va uslubingizga mos shablonni tanlang."
+msgid "Here's a range of resume templates for different professions and "
+"personalities. Whether you prefer modern or classic, bold or simple, "
+"there is a design to match you. Look through the options below and "
+"choose a template that fits your style."
+msgstr "Bu yerda turli kasblar va xarakterlar uchun rezyume shablonlari mavjud. "
+"Zamonaviy yoki klassik, jasur yoki oddiy uslubni xohlaysizmi, har bir "
+"inson uchun mos dizayn bor. Quyidagi variantlarni ko‘zdan kechiring va "
+"uslubingizga mos shablonni tanlang."
 
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
@@ -1823,8 +1984,10 @@ msgid "Icon"
 msgstr "Ikonka"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Ariza beruvchini kuzatish tizimidagi kamchiliklarni aniqlang va faqat yuqori ishonchlilikdagi kalit so'zlarni yaxshilashni qo'llang."
+msgid "Identify gaps for an applicant tracking system and apply only "
+"high-confidence keyword improvements."
+msgstr "Ariza beruvchini kuzatish tizimidagi kamchiliklarni aniqlang va faqat "
+"yuqori ishonchlilikdagi kalit so'zlarni yaxshilashni qo'llang."
 
 #: src/dialogs/resume/import.tsx
 msgid "Import"
@@ -1843,6 +2006,10 @@ msgstr "Rezyumengiz import qilinmoqda..."
 #: src/dialogs/resume/import.tsx
 msgid "Importing…"
 msgstr "… import qilinmoqda"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Include projects"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Increase zoom"
@@ -1907,6 +2074,10 @@ msgstr "Kursiv"
 #: src/libs/locale.ts
 msgid "Japanese"
 msgstr "Yapon tili"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Job description"
+msgstr ""
 
 #. Example full name placeholder on profile settings form
 #. Example full name placeholder on registration form
@@ -2091,7 +2262,8 @@ msgstr "Agent ish maydoni yuklanmoqda…"
 
 #: src/dialogs/resume/import.tsx
 msgid "Loading AI providers. Please try again in a moment."
-msgstr "Sun'iy intellekt provayderlari yuklanmoqda. Iltimos, bir zumda qayta urinib ko'ring."
+msgstr "Sun'iy intellekt provayderlari yuklanmoqda. Iltimos, bir zumda qayta "
+"urinib ko'ring."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 #: src/routes/agent/-components/new-thread-setup.tsx
@@ -2155,8 +2327,10 @@ msgid "Main navigation"
 msgstr "Asosiy navigatsiya"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Tajriba bo'limini natijaga yo'naltirilgan qiling va noaniq mas'uliyatlarni olib tashlang."
+msgid "Make the experience section more results-oriented and remove vague "
+"responsibilities."
+msgstr "Tajriba bo'limini natijaga yo'naltirilgan qiling va noaniq "
+"mas'uliyatlarni olib tashlang."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2178,6 +2352,10 @@ msgstr "Gorizontal chegarasi"
 msgid "Margin (Vertical)"
 msgstr "Vertikal chegarasi"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Master resume"
+msgstr ""
+
 #. Impact severity label in resume analysis suggestion card
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "Medium"
@@ -2187,6 +2365,10 @@ msgstr "O'rta"
 #: src/dialogs/resume/import.tsx
 msgid "Microsoft Word"
 msgstr "Microsoft Word"
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Minimum to keep: {minKeep}"
+msgstr ""
 
 #: src/routes/agent/$threadId.tsx
 msgid "Missing working resume"
@@ -2231,8 +2413,10 @@ msgid "Network"
 msgstr "Tarmoq"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "Yangi funksiyalar doimo qoʻshilmoqda va yaxshilanmoqda, shuning uchun tez-tez kirib turing."
+msgid "New features are constantly being added and improved, so be sure to "
+"check back often."
+msgstr "Yangi funksiyalar doimo qoʻshilmoqda va yaxshilanmoqda, shuning uchun "
+"tez-tez kirib turing."
 
 #: src/components/input/rich-input.tsx
 msgid "New Line"
@@ -2264,6 +2448,10 @@ msgstr "Reklamasiz, kuzatuvsiz"
 #: src/dialogs/resume/import.tsx
 msgid "No data was returned from the AI provider."
 msgstr "AI provayderidan hech qanday ma'lumot qaytarilmadi."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "No experience or project bullets were found in this resume."
+msgstr ""
 
 #: src/features/settings/authentication/components/passkeys.tsx
 msgid "No passkeys registered yet."
@@ -2355,11 +2543,14 @@ msgid "opens in new tab"
 msgstr "yangi tabda ochiladi"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Istasangiz, maxfiy soʻz kiriting, faqat parolni bilganlar havola orqali rezyumeni koʻra oladi."
+msgid "Optionally, set a password so that only people with the password can "
+"view your resume through the link."
+msgstr "Istasangiz, maxfiy soʻz kiriting, faqat parolni bilganlar havola orqali "
+"rezyumeni koʻra oladi."
 
 #: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
+msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) "
+"instead of email and password"
 msgid "or continue with"
 msgstr "yoki quyidagi bilan davom eting"
 
@@ -2443,6 +2634,10 @@ msgstr "Parol bilan himoya o'chirildi."
 msgid "Password protection has been enabled."
 msgstr "Parol bilan himoya yoqildi."
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Paste the job description here..."
+msgstr ""
+
 #: src/routes/agent/$threadId.tsx
 msgid "Patch applied"
 msgstr "Yamoq qo'llanildi"
@@ -2484,8 +2679,10 @@ msgid "Persian"
 msgstr "Fors tili"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Rezyumeingizni istalgan ranglar, shriftlar yoki dizaynlar bilan shaxsiylashtiring va uni o'zingiznikiga aylantiring."
+msgid "Personalize your resume with any colors, fonts or designs, and make it "
+"your own."
+msgstr "Rezyumeingizni istalgan ranglar, shriftlar yoki dizaynlar bilan "
+"shaxsiylashtiring va uni o'zingiznikiga aylantiring."
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -2501,8 +2698,10 @@ msgid "Please enter a new password for your account"
 msgstr "Hisobingiz uchun yangi parol kiriting"
 
 #: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Davom etish uchun, rezyume egasi siz bilan baham ko'rgan parolni kiriting."
+msgid "Please enter the password shared with you by the owner of the resume to "
+"continue."
+msgstr "Davom etish uchun, rezyume egasi siz bilan baham ko'rgan parolni "
+"kiriting."
 
 #: src/components/input/rich-input.tsx
 msgid "Please enter the URL you want to link to:"
@@ -2552,16 +2751,20 @@ msgid "Preferences"
 msgstr "Afzalliklar"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Karyera hikoyamni o'zgartirmasdan aniqlikni oshiradigan konservativ yamoq tayyorlang."
+msgid "Prepare a conservative patch that improves clarity without changing my "
+"career narrative."
+msgstr "Karyera hikoyamni o'zgartirmasdan aniqlikni oshiradigan konservativ "
+"yamoq tayyorlang."
 
 #: src/components/input/color-picker.tsx
 msgid "Presets"
 msgstr "Oldindan sozlamalar"
 
 #: src/components/input/chip-input.tsx
-msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the current keyword."
-msgstr "Joriy kalit soʻzni qoʻshish yoki saqlash uchun <0>{RETURN_KEY}</0> yoki <1>{COMMA_KEY}</1> tugmasini bosing."
+msgid "Press <0>{RETURN_KEY}</0> or <1>{COMMA_KEY}</1> to add or save the "
+"current keyword."
+msgstr "Joriy kalit soʻzni qoʻshish yoki saqlash uchun <0>{RETURN_KEY}</0> yoki "
+"<1>{COMMA_KEY}</1> tugmasini bosing."
 
 #. Command palette hint that pressing Enter opens the selected resume
 #: src/features/command-palette/pages/resumes.tsx
@@ -2603,8 +2806,10 @@ msgid "Protect your resume from unauthorized access with a password"
 msgstr "Rezyumeni ruxsatsiz kirishdan parol orqali himoya qiling"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Rezyumeingizni parol bilan himoya qiling va faqat parolga ega odamlar uni ko'ra olishini ta'minlang."
+msgid "Protect your resume with a password, and let only people with the "
+"password view it."
+msgstr "Rezyumeingizni parol bilan himoya qiling va faqat parolga ega odamlar "
+"uni ko'ra olishini ta'minlang."
 
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Provider"
@@ -2624,6 +2829,10 @@ msgstr "Nashrlar"
 msgid "Publisher"
 msgstr "Nashriyotchi"
 
+#: src/routes/dashboard/tailor.tsx
+msgid "Re-ranking bullets with AI..."
+msgstr ""
+
 #: src/routes/_home/-sections/header.tsx
 msgid "Reactive Resume - Go to homepage"
 msgstr "Reactive Resume - Bosh sahifaga o'tish"
@@ -2634,24 +2843,49 @@ msgid "Reactive Resume (JSON)"
 msgstr "Reaktiv Rezume (JSON)"
 
 #: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume oʻzining faol hamjamiyati sababli rivojlanishda davom etmoqda. Ushbu loyiha koʻplab insonlarning fidoyiligi va mahorati evaziga rivojlandi. Biz GitHub’dagi imkoniyatlarini oshirgan dasturchilarni, Crowdin’dagi tarjimalari bilan uni keng auditoriyaga yetkazgan tilshunoslarni va rivojlanishini qoʻllab-quvvatlash uchun xayriya qilgan insonlarni tan olamiz va faxrlanamiz."
+msgid "Reactive Resume continues to grow thanks to its vibrant community. This "
+"project owes its progress to numerous individuals who've dedicated their "
+"time and skills to make it better. We celebrate the coders who've "
+"enhanced its features on GitHub, the linguists whose translations on "
+"Crowdin have made it accessible to a broader audience, and the people "
+"who've donated to support its continued development."
+msgstr "Reactive Resume oʻzining faol hamjamiyati sababli rivojlanishda davom "
+"etmoqda. Ushbu loyiha koʻplab insonlarning fidoyiligi va mahorati "
+"evaziga rivojlandi. Biz GitHub’dagi imkoniyatlarini oshirgan "
+"dasturchilarni, Crowdin’dagi tarjimalari bilan uni keng auditoriyaga "
+"yetkazgan tilshunoslarni va rivojlanishini qoʻllab-quvvatlash uchun "
+"xayriya qilgan insonlarni tan olamiz va faxrlanamiz."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume bu bepul va ochiq kodli loyiha bo‘lib, muhabbat bilan yaratilgan va men hamda ko‘ngilli hamjamiyat tomonidan qo‘llab-quvvatlanadi. Sizning xayriyalariz loyiha davomiyligini ta’minlashga yordam beradi."
+msgid "Reactive Resume is a free and open-source project, built with love and "
+"maintained by me and a community of contributors. Your donations help "
+"keep the lights on and the code flowing."
+msgstr "Reactive Resume bu bepul va ochiq kodli loyiha bo‘lib, muhabbat bilan "
+"yaratilgan va men hamda ko‘ngilli hamjamiyat tomonidan "
+"qo‘llab-quvvatlanadi. Sizning xayriyalariz loyiha davomiyligini "
+"ta’minlashga yordam beradi."
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume bu bepul va ochiq kodli rezyume tuzuvchi bo‘lib, rezyumeingizni yaratish, yangilash va ulashish jarayonini soddalashtiradi."
+msgid "Reactive Resume is a free and open-source resume builder that simplifies "
+"the process of creating, updating, and sharing your resume."
+msgstr "Reactive Resume bu bepul va ochiq kodli rezyume tuzuvchi bo‘lib, "
+"rezyumeingizni yaratish, yangilash va ulashish jarayonini "
+"soddalashtiradi."
 
 #: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Reactive Resume bepul va ochiq kodli. Agar u sizga yordam bergan bo'lsa, iltimos, xayriya qilishni ko'rib chiqing."
+msgid "Reactive Resume is free and open source. If it has helped you, please "
+"consider donating."
+msgstr "Reactive Resume bepul va ochiq kodli. Agar u sizga yordam bergan "
+"bo'lsa, iltimos, xayriya qilishni ko'rib chiqing."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume ochiq manbali, maxfiylikka yo'naltirilgan va butunlay bepul. Boshqa rezume tuzuvchilardan farqli o'laroq, u reklamalarni ko'rsatmaydi, ma'lumotlaringizni kuzatmaydi yoki funksiyalarni to'lov devori ortida cheklamaydi."
+msgid "Reactive Resume is open-source, privacy-focused, and completely free. "
+"Unlike other resume builders, it doesn't show ads, track your data, or "
+"limit your features behind a paywall."
+msgstr "Reactive Resume ochiq manbali, maxfiylikka yo'naltirilgan va butunlay "
+"bepul. Boshqa rezume tuzuvchilardan farqli o'laroq, u reklamalarni "
+"ko'rsatmaydi, ma'lumotlaringizni kuzatmaydi yoki funksiyalarni to'lov "
+"devori ortida cheklamaydi."
 
 #. App version label in footer; includes semantic version variable
 #: src/components/ui/copyright.tsx
@@ -2765,8 +2999,10 @@ msgid "Restore"
 msgstr "Qayta tiklash"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Rezyume ushbu yamoqni avvalgi holatiga qaytarilsinmi? Bu ushbu yamoqni va undan keyin qo'llanilgan barcha yamoqlarni orqaga qaytaradi."
+msgid "Restore the resume to before this patch? This will roll back this patch "
+"and any patches applied after it."
+msgstr "Rezyume ushbu yamoqni avvalgi holatiga qaytarilsinmi? Bu ushbu yamoqni "
+"va undan keyin qo'llanilgan barcha yamoqlarni orqaga qaytaradi."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Resume"
@@ -2797,16 +3033,22 @@ msgid "Retry"
 msgstr "Qayta urinish"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Rezyumeni ish tavsifi bilan taqqoslang va noaniq bo'limlarni o'zgartirishdan oldin menga savollar bering."
+msgid "Review the resume against a job description and ask me questions before "
+"changing uncertain sections."
+msgstr "Rezyumeni ish tavsifi bilan taqqoslang va noaniq bo'limlarni "
+"o'zgartirishdan oldin menga savollar bering."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Xulosa umumiy ko'rinmasdan, katta muhandislik menejeri lavozimiga yo'naltirilgan bo'lishi uchun uni qayta ishlang."
+msgid "Rework the summary so it targets a senior engineering manager role "
+"without sounding generic."
+msgstr "Xulosa umumiy ko'rinmasdan, katta muhandislik menejeri lavozimiga "
+"yo'naltirilgan bo'lishi uchun uni qayta ishlang."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Ushbu rezyumeni aniq biznesga ta'sir ko'rsatadigan startap asoschisidan mahsulotga yetakchi o'tish bosqichi uchun qayta yozing."
+msgid "Rewrite this resume for a startup founder-to-product-lead transition "
+"with clear business impact."
+msgstr "Ushbu rezyumeni aniq biznesga ta'sir ko'rsatadigan startap asoschisidan "
+"mahsulotga yetakchi o'tish bosqichi uchun qayta yozing."
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -2833,8 +3075,10 @@ msgid "rules"
 msgstr "qoidalar"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Birinchi tahlilingizni ishga tushiring va ballar jadvali, kuchli tomonlar hamda ustuvor tavsiyalarni oling."
+msgid "Run your first analysis to get a scorecard, strengths, and prioritized "
+"suggestions."
+msgstr "Birinchi tahlilingizni ishga tushiring va ballar jadvali, kuchli "
+"tomonlar hamda ustuvor tavsiyalarni oling."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -2870,8 +3114,11 @@ msgid "Save Provider"
 msgstr "Provayderni saqlang"
 
 #: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Quyidagi QR kodni o'zingiz yoqtirgan autentifikatsiya ilovasi bilan skanerlang. Shuningdek, quyidagi maxfiy kodni nusxalab, ilovaga joylashtirishingiz mumkin."
+msgid "Scan the QR code below with your preferred authenticator app. You can "
+"also copy the secret below and paste it into your app."
+msgstr "Quyidagi QR kodni o'zingiz yoqtirgan autentifikatsiya ilovasi bilan "
+"skanerlang. Shuningdek, quyidagi maxfiy kodni nusxalab, ilovaga "
+"joylashtirishingiz mumkin."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
@@ -2914,6 +3161,7 @@ msgid "Section Type"
 msgstr "Bo'lim turi"
 
 #: src/routes/agent/-components/new-thread-setup.tsx
+#: src/routes/dashboard/tailor.tsx
 msgid "Select a resume"
 msgstr "Rezyumeni tanlang"
 
@@ -2983,7 +3231,8 @@ msgstr "Soya kengligi"
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Share your resume with a public URL, and let others view it."
-msgstr "Rezyumeni ommaviy URL bilan ulashing va boshqalar ko‘ra olishini ta’minlang."
+msgstr "Rezyumeni ommaviy URL bilan ulashing va boshqalar ko‘ra olishini "
+"ta’minlang."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Shareable Links"
@@ -3078,28 +3327,44 @@ msgid "Signing up..."
 msgstr "Roʻyxatdan oʻtish jarayoni..."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
-msgstr "Magenta rangli chap chegarasi aksenti bilan bir ustunli; ixcham va samarali, boshlang'ich daraja yoki amaliyot uchun arizalarga mos."
+msgid "Single-column with a magenta left border accent; compact and efficient "
+"for entry-level or internship applications."
+msgstr "Magenta rangli chap chegarasi aksenti bilan bir ustunli; ixcham va "
+"samarali, boshlang'ich daraja yoki amaliyot uchun arizalarga mos."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a minimal top header and lots of whitespace; clean and modern for designers or content creators."
-msgstr "Minimal yuqori sarlavha va ko'plab bo'sh joyli bir ustunli; dizaynerlar yoki kontent yaratish uchun toza va zamonaviy."
+msgid "Single-column with a minimal top header and lots of whitespace; clean "
+"and modern for designers or content creators."
+msgstr "Minimal yuqori sarlavha va ko'plab bo'sh joyli bir ustunli; dizaynerlar "
+"yoki kontent yaratish uchun toza va zamonaviy."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with a sidebar and clean grid layout; versatile for any professional or technical role."
-msgstr "Yon panel va toza tarmoq maketi bilan bir ustunli; har qanday kasbiy yoki texnik rol uchun mos."
+msgid "Single-column with a sidebar and clean grid layout; versatile for any "
+"professional or technical role."
+msgstr "Yon panel va toza tarmoq maketi bilan bir ustunli; har qanday kasbiy "
+"yoki texnik rol uchun mos."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with an inline three-column entry header (position · organization · period); compact and ATS-friendly, well-suited for Asian resume conventions (CN/JP/KR)."
-msgstr "Bir ustunli, satr ichida uch ustunli kirish sarlavhasi (lavozim · tashkilot · davr); ixcham va ATSga mos, Osiyo rezyume an'analari (Xitoy/Yaponiya/Janubiy Koreya) uchun juda qulay."
+msgid "Single-column with an inline three-column entry header (position · "
+"organization · period); compact and ATS-friendly, well-suited for Asian "
+"resume conventions (CN/JP/KR)."
+msgstr "Bir ustunli, satr ichida uch ustunli kirish sarlavhasi (lavozim · "
+"tashkilot · davr); ixcham va ATSga mos, Osiyo rezyume an'analari "
+"(Xitoy/Yaponiya/Janubiy Koreya) uchun juda qulay."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column with uppercase section headings and a primary-color top rule on every page; polished for executive, consulting, or startup resumes."
-msgstr "Har bir sahifada bosh harflar bilan yozilgan bo'lim sarlavhalari va asosiy rangdagi yuqori qoidasi bo'lgan bitta ustunli; rahbariyat, konsalting yoki startap rezyumelari uchun sayqallangan."
+msgid "Single-column with uppercase section headings and a primary-color top "
+"rule on every page; polished for executive, consulting, or startup "
+"resumes."
+msgstr "Har bir sahifada bosh harflar bilan yozilgan bo'lim sarlavhalari va "
+"asosiy rangdagi yuqori qoidasi bo'lgan bitta ustunli; rahbariyat, "
+"konsalting yoki startap rezyumelari uchun sayqallangan."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Single-column; polished and serious for senior or enterprise-level positions."
-msgstr "Bir ustunli; sayqallangan va jiddiy, yuqori darajali yoki korporativ lavozimlar uchun."
+msgid "Single-column; polished and serious for senior or enterprise-level "
+"positions."
+msgstr "Bir ustunli; sayqallangan va jiddiy, yuqori darajali yoki korporativ "
+"lavozimlar uchun."
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Size"
@@ -3272,11 +3537,34 @@ msgstr "Teglar"
 
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
-msgstr "Teglar rezyumeningizni kalit so'zlar orqali toifalash uchun ishlatilishi mumkin."
+msgstr "Teglar rezyumeningizni kalit so'zlar orqali toifalash uchun "
+"ishlatilishi mumkin."
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Ushbu rezyumeni mahsulot menejeri lavozim tavsifiga moslashtiring va yo'l xaritasi egaligi, manfaatdor tomonlar bilan aloqa va o'lchanadigan ishga tushirish natijalariga urg'u bering."
+msgid "Tailor this resume to a product manager job description and emphasize "
+"roadmap ownership, stakeholder communication, and measurable launch "
+"outcomes."
+msgstr "Ushbu rezyumeni mahsulot menejeri lavozim tavsifiga moslashtiring va "
+"yo'l xaritasi egaligi, manfaatdor tomonlar bilan aloqa va o'lchanadigan "
+"ishga tushirish natijalariga urg'u bering."
+
+#. Resume card dropdown action to tailor the resume to a job description
+#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+msgid "Tailor to job"
+msgstr ""
+
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailor to Job"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored Resume"
+msgstr ""
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tailored resume name"
+msgstr ""
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -3326,15 +3614,18 @@ msgstr "Agent sizning fikringizni bilishi kerak."
 #. Error description when AI returns invalid resume analysis format
 #: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
 msgid "The AI returned an invalid analysis format. Please try again."
-msgstr "Sun'iy intellekt noto'g'ri tahlil formatini qaytardi. Iltimos, yana urinib ko'ring."
+msgstr "Sun'iy intellekt noto'g'ri tahlil formatini qaytardi. Iltimos, yana "
+"urinib ko'ring."
 
 #: src/features/settings/pages/api-keys.tsx
 msgid "The API key has been deleted successfully."
 msgstr "API kaliti muvaffaqiyatli oʻchirildi."
 
 #: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "Oʻchirilgandan soʻng API kaliti endi maʼlumotlaringizga kira olmaydi. Bu amalni bekor qilib boʻlmaydi."
+msgid "The API key will no longer be able to access your data after deletion. "
+"This action cannot be undone."
+msgstr "Oʻchirilgandan soʻng API kaliti endi maʼlumotlaringizga kira olmaydi. "
+"Bu amalni bekor qilib boʻlmaydi."
 
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
@@ -3376,14 +3667,16 @@ msgstr "Keyin, davom etish uchun ilova taqdim etgan 6 xonali kodni kiriting."
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the DOCX, please try again."
-msgstr "DOCX faylini yaratishda muammo yuzaga keldi, iltimos, yana urinib ko'ring."
+msgstr "DOCX faylini yaratishda muammo yuzaga keldi, iltimos, yana urinib "
+"ko'ring."
 
 #: src/features/resume/public/public-resume.tsx
 #: src/routes/agent/$threadId.tsx
 #: src/routes/builder/$resumeId/-components/dock.tsx
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the PDF, please try again."
-msgstr "PDF faylini yaratishda muammo yuz berdi, iltimos, qaytadan urinib ko'ring."
+msgstr "PDF faylini yaratishda muammo yuz berdi, iltimos, qaytadan urinib "
+"ko'ring."
 
 #: src/routes/agent/$threadId.tsx
 msgid "Thinking"
@@ -3397,39 +3690,54 @@ msgstr "Bu amalni bekor qilib boʻlmaydi."
 
 #: src/features/settings/pages/danger-zone.tsx
 msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Bu amalni bekor qilib boʻlmaydi. Barcha ma'lumotlaringiz abadiy oʻchiriladi."
+msgstr "Bu amalni bekor qilib boʻlmaydi. Barcha ma'lumotlaringiz abadiy "
+"oʻchiriladi."
 
 #: src/routes/agent/$threadId.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume draft remains in your dashboard and can be deleted separately."
-msgstr "Bu amalni bekor qilib bo'lmaydi. Suhbat xabarlari va yuklangan qo'shimchalar olib tashlanadi. Ishlayotgan rezyume qoralamasi boshqaruv panelingizda qoladi va alohida o'chirilishi mumkin."
+msgid "This action cannot be undone. Conversation messages and uploaded "
+"attachments will be removed. The working resume draft remains in your "
+"dashboard and can be deleted separately."
+msgstr "Bu amalni bekor qilib bo'lmaydi. Suhbat xabarlari va yuklangan "
+"qo'shimchalar olib tashlanadi. Ishlayotgan rezyume qoralamasi boshqaruv "
+"panelingizda qoladi va alohida o'chirilishi mumkin."
 
 #: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Bu amalni bekor qilib bo'lmaydi. Xabarlar va mavzu qo'shimchalari olib tashlanadi."
+msgid "This action cannot be undone. Messages and thread attachments will be "
+"removed."
+msgstr "Bu amalni bekor qilib bo'lmaydi. Xabarlar va mavzu qo'shimchalari olib "
+"tashlanadi."
 
 #: src/routes/agent/$threadId.tsx
 msgid "This agent thread could not be opened."
 msgstr "Bu agent mavzusini ochib bo'lmadi."
 
 #: src/dialogs/resume/import.tsx
-msgid "This feature requires a tested AI provider. Please add one in the settings."
-msgstr "Bu funksiya sinovdan o'tgan AI provayderini talab qiladi. Iltimos, sozlamalardan birini qo'shing."
+msgid "This feature requires a tested AI provider. Please add one in the "
+"settings."
+msgstr "Bu funksiya sinovdan o'tgan AI provayderini talab qiladi. Iltimos, "
+"sozlamalardan birini qo'shing."
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Bu rezyume uchun URL uchun qulay ism."
 
 #: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Bu AI provayderining javobiga qarab bir necha daqiqa davom etishi mumkin. Iltimos, oynani yoping yoki sahifani yangilamang."
+msgid "This may take a few minutes, depending on the response of the AI "
+"provider. Please do not close the window or refresh the page."
+msgstr "Bu AI provayderining javobiga qarab bir necha daqiqa davom etishi "
+"mumkin. Iltimos, oynani yoping yoki sahifani yangilamang."
 
 #: src/features/resume/builder/draft.ts
 msgid "This resume is locked and cannot be updated."
 msgstr "Ushbu rezyume bloklangan va yangilab boʻlmaydi."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
-msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
-msgstr "Bu bo'lim faqat ushbu rezyumega xos shaxsiy eslatmalaringiz uchun moʻljallangan. Bu yerga kiritilgan ma'lumotlar maxfiy bo'lib, hech kim bilan bo'lishilmaydi."
+msgid "This section is reserved for your personal notes specific to this "
+"resume. The content here remains private and is not shared with anyone "
+"else."
+msgstr "Bu bo'lim faqat ushbu rezyumega xos shaxsiy eslatmalaringiz uchun "
+"moʻljallangan. Bu yerga kiritilgan ma'lumotlar maxfiy bo'lib, hech kim "
+"bilan bo'lishilmaydi."
 
 #: src/features/auth/pages/register.tsx
 msgid "This step is optional, but recommended."
@@ -3444,16 +3752,23 @@ msgid "This thread is read-only"
 msgstr "Bu mavzu faqat o'qish uchun"
 
 #: src/routes/agent/$threadId.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Ushbu mavzu faqat o'qish uchun mo'ljallangan, chunki ishlaydigan rezyume yoki AI provayderi mavjud emas."
+msgid "This thread is read-only because the working resume or AI provider is "
+"unavailable."
+msgstr "Ushbu mavzu faqat o'qish uchun mo'ljallangan, chunki ishlaydigan "
+"rezyume yoki AI provayderi mavjud emas."
 
 #: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Bu sizga Reactive Resume API ga kirish uchun yangi API kalitini yaratadi va mashinalarga rezyume ma'lumotlaringiz bilan ishlash imkonini beradi."
+msgid "This will generate a new API key to access the Reactive Resume API to "
+"allow machines to interact with your resume data."
+msgstr "Bu sizga Reactive Resume API ga kirish uchun yangi API kalitini "
+"yaratadi va mashinalarga rezyume ma'lumotlaringiz bilan ishlash "
+"imkonini beradi."
 
 #: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Agar bir nechta passkey bo'lishni rejalashtirsangiz, bu keyinchalik uni aniqlashga yordam beradi."
+msgid "This will help you identify it later, if you plan to have multiple "
+"passkeys."
+msgstr "Agar bir nechta passkey bo'lishni rejalashtirsangiz, bu keyinchalik uni "
+"aniqlashga yordam beradi."
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
@@ -3478,20 +3793,30 @@ msgid "Threads"
 msgstr "Mavzular"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Kalit so'zlarni o'qish o'rniga, maqsadli rolni qo'llab-quvvatlaydigan qilib, ko'nikmalar bo'limini qisqartiring."
+msgid "Tighten the skills section so it supports the target role instead of "
+"reading like a keyword dump."
+msgstr "Kalit so'zlarni o'qish o'rniga, maqsadli rolni qo'llab-quvvatlaydigan "
+"qilib, ko'nikmalar bo'limini qisqartiring."
 
 #: src/routes/_home/-sections/hero.tsx
 msgid "Timelapse demonstration of building a resume with Reactive Resume"
 msgstr "Reactive Resume bilan rezume tuzishning timelapse namoyishi"
 
 #: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Maslahat: Keyinchalik osongina aniqlash uchun API kalitiga maqsadiga mos nom bering."
+msgid "Tip: Give your API key a name, corresponding to the purpose of the key, "
+"to help you identify it later."
+msgstr "Maslahat: Keyinchalik osongina aniqlash uchun API kalitiga maqsadiga "
+"mos nom bering."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Tip: tag your resume with \"master\" to preselect it here."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
-msgid "Tip: You can name the resume referring to the position you are applying for."
-msgstr "Maslahat: Rezyumeni ishga topshirayotgan lavozim bo'yicha nomlashingiz mumkin."
+msgid "Tip: You can name the resume referring to the position you are applying "
+"for."
+msgstr "Maslahat: Rezyumeni ishga topshirayotgan lavozim bo'yicha nomlashingiz "
+"mumkin."
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -3501,8 +3826,10 @@ msgid "Title"
 msgstr "Sarlavha"
 
 #: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Hisobingizni oʻchirish uchun tasdiqlash matnini kiriting va quyidagi tugmani bosing."
+msgid "To delete your account, you need to enter the confirmation text and "
+"click the button below."
+msgstr "Hisobingizni oʻchirish uchun tasdiqlash matnini kiriting va quyidagi "
+"tugmani bosing."
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
 #: src/routes/builder/$resumeId/-components/header.tsx
@@ -3540,44 +3867,67 @@ msgid "Turkish"
 msgstr "Turk tili"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Rezyumeni qanchalik ko'p marta ko'rilganini yoki yuklab olinganini kuzatish uchun umumiy ulashishni yoqing. Rezyume statistikangizni faqat siz ko‘ra olasiz."
+msgid "Turn on public sharing to track how many times your resume has been "
+"viewed or downloaded. Only you can see your resume's statistics."
+msgstr "Rezyumeni qanchalik ko'p marta ko'rilganini yoki yuklab olinganini "
+"kuzatish uchun umumiy ulashishni yoqing. Rezyume statistikangizni faqat "
+"siz ko‘ra olasiz."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
-msgstr "Qalin rangli yon panel va ko'nikmalar panjarasi bilan ikki ustunli; vizual effekt muhim bo'lgan kreativ yoki texnik rollar uchun a'lo."
+msgid "Two-column with a bold colored sidebar and skill bars; great for "
+"creative or tech roles where visual flair is welcome."
+msgstr "Qalin rangli yon panel va ko'nikmalar panjarasi bilan ikki ustunli; "
+"vizual effekt muhim bo'lgan kreativ yoki texnik rollar uchun a'lo."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a dark teal sidebar and skills grid; modern feel for developers, data scientists, or technical PMs."
-msgstr "To'q ko'k-yashil yon panel va ko'nikmalar panjarasi bilan ikki ustunli; dasturchilar, ma'lumot olimlari yoki texnik PMlar uchun zamonaviy ko'rinish."
+msgid "Two-column with a dark teal sidebar and skills grid; modern feel for "
+"developers, data scientists, or technical PMs."
+msgstr "To'q ko'k-yashil yon panel va ko'nikmalar panjarasi bilan ikki ustunli; "
+"dasturchilar, ma'lumot olimlari yoki texnik PMlar uchun zamonaviy "
+"ko'rinish."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a left margin color; simple and approachable for creative, editorial, or junior roles."
-msgstr "Chap chekkada rangli sakrash bilan ikki ustunli; kreativ, muharrirlik yoki junior lavozimlar uchun oddiy va do'stona."
+msgid "Two-column with a left margin color; simple and approachable for "
+"creative, editorial, or junior roles."
+msgstr "Chap chekkada rangli sakrash bilan ikki ustunli; kreativ, muharrirlik "
+"yoki junior lavozimlar uchun oddiy va do'stona."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a muted color sidebar; earthy and calm, suits sustainability, healthcare, or nonprofit sectors."
-msgstr "Past rangli yon panel bilan ikki ustunli; to'q va xotirjam, barqarorlik, sog'liqni saqlash yoki notijorat sohalarga mos."
+msgid "Two-column with a muted color sidebar; earthy and calm, suits "
+"sustainability, healthcare, or nonprofit sectors."
+msgstr "Past rangli yon panel bilan ikki ustunli; to'q va xotirjam, "
+"barqarorlik, sog'liqni saqlash yoki notijorat sohalarga mos."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with a soft header accent and circular profile photo; ideal for marketing, HR, or client-facing roles."
-msgstr "Yumshoq sarlavha aksenti va yumaloq profil fotosurati bilan ikki ustunli; marketing, HR yoki mijozlar bilan ishlash uchun ideal."
+msgid "Two-column with a soft header accent and circular profile photo; ideal "
+"for marketing, HR, or client-facing roles."
+msgstr "Yumshoq sarlavha aksenti va yumaloq profil fotosurati bilan ikki "
+"ustunli; marketing, HR yoki mijozlar bilan ishlash uchun ideal."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column with accent colors and clean typography; balanced choice for business analysts or operations roles."
-msgstr "Aksent ranglari va toza tipografiyasi bilan ikki ustunli; biznes tahlilchilari yoki operatsion rollar uchun muvozanatli tanlov."
+msgid "Two-column with accent colors and clean typography; balanced choice for "
+"business analysts or operations roles."
+msgstr "Aksent ranglari va toza tipografiyasi bilan ikki ustunli; biznes "
+"tahlilchilari yoki operatsion rollar uchun muvozanatli tanlov."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, clean and professional with subtle section dividers; suits corporate, finance, or consulting positions."
-msgstr "Ajratilgan bo'lim ajratgichlari bilan ikki ustunli, toza va professional; korporativ, moliya yoki konsalting lavozimlari uchun mos."
+msgid "Two-column, clean and professional with subtle section dividers; suits "
+"corporate, finance, or consulting positions."
+msgstr "Ajratilgan bo'lim ajratgichlari bilan ikki ustunli, toza va "
+"professional; korporativ, moliya yoki konsalting lavozimlari uchun mos."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal and text-dense with no decorative elements; perfect for traditional industries or ATS-heavy applications."
-msgstr "Minimal va matnga boy ikki ustunli, hech qanday dekorativ elementlarsiz; an'anaviy sohalar yoki ATS talab qiladigan arizalar uchun ideal."
+msgid "Two-column, minimal and text-dense with no decorative elements; perfect "
+"for traditional industries or ATS-heavy applications."
+msgstr "Minimal va matnga boy ikki ustunli, hech qanday dekorativ "
+"elementlarsiz; an'anaviy sohalar yoki ATS talab qiladigan arizalar "
+"uchun ideal."
 
 #: src/dialogs/resume/template/data.ts
-msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
-msgstr "Yengil kulrang yon panel va nozik ikonkalar bilan minimal ikki ustunli; yuridik, moliya yoki rahbar lavozimlar uchun professional va kamtar."
+msgid "Two-column, minimal with light gray sidebar and subtle icons; "
+"professional and understated for legal, finance, or executive roles."
+msgstr "Yengil kulrang yon panel va nozik ikonkalar bilan minimal ikki ustunli; "
+"yuridik, moliya yoki rahbar lavozimlar uchun professional va kamtar."
 
 #: src/features/auth/pages/verify-2fa.tsx
 #: src/features/settings/authentication/components/two-factor.tsx
@@ -3649,6 +3999,10 @@ msgstr "Noma nomaqotirish kaliti"
 #: src/features/settings/integrations/components/ai-section.tsx
 msgid "Untested"
 msgstr "Sinovdan o'tmagan"
+
+#: src/features/tailor/components/item-card.tsx
+msgid "Untitled"
+msgstr ""
 
 #: src/features/settings/pages/profile.tsx
 msgid "Unverified"
@@ -3731,8 +4085,10 @@ msgid "Update Password"
 msgstr "Parolni yangilash"
 
 #: src/routes/agent/$threadId.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Yetakchilik, cheklovlar, murosaga kelish va o'lchanadigan natijalarni ko'rsatish uchun loyiha jadvallarini yangilang."
+msgid "Update project bullets to show leadership, constraints, tradeoffs, and "
+"measurable outcomes."
+msgstr "Yetakchilik, cheklovlar, murosaga kelish va o'lchanadigan natijalarni "
+"ko'rsatish uchun loyiha jadvallarini yangilang."
 
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
@@ -3896,24 +4252,43 @@ msgid "X (Twitter)"
 msgstr "X (Twitter)"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Ha, Reactive Resume bir nechta tillarda mavjud. Siz sozlamalar sahifasida yoki yuqori o'ng burchakdagi til almashtirgich yordamida o'zingizga qulay tilni tanlashingiz mumkin. Agar tilingiz ro'yxatda bo'lmasa yoki mavjud tarjimalarni yaxshilashni istasangiz, <0>Crowdin'da tarjimalarga hissa qo'shishingiz mumkin<1> (yangi tabda ochiladi)</1></0>."
+msgid "Yes, Reactive Resume is available in multiple languages. You can choose "
+"your preferred language in the settings page, or using the language "
+"switcher in the top right corner. If you don't see your language, or you "
+"would like to improve the existing translations, you can <0>contribute "
+"to the translations on Crowdin<1> (opens in new tab)</1></0>."
+msgstr "Ha, Reactive Resume bir nechta tillarda mavjud. Siz sozlamalar "
+"sahifasida yoki yuqori o'ng burchakdagi til almashtirgich yordamida "
+"o'zingizga qulay tilni tanlashingiz mumkin. Agar tilingiz ro'yxatda "
+"bo'lmasa yoki mavjud tarjimalarni yaxshilashni istasangiz, "
+"<0>Crowdin'da tarjimalarga hissa qo'shishingiz mumkin<1> (yangi tabda "
+"ochiladi)</1></0>."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Ha! Reactive Resume’dan foydalanish butunlay bepul — yashirin toʻlovlar, premium darajalar yoki obuna haqqi yoʻq. Ochiq kodli va har doim bepul boʻlib qoladi."
+msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, "
+"premium tiers, or subscription fees. It's open-source and will always "
+"remain free."
+msgstr "Ha! Reactive Resume’dan foydalanish butunlay bepul — yashirin "
+"toʻlovlar, premium darajalar yoki obuna haqqi yoʻq. Ochiq kodli va har "
+"doim bepul boʻlib qoladi."
 
 #: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Docker rasmi yordamida o‘z serverlaringizda ham joylashtirish imkoniyatingiz mavjud."
+msgid "You also have the option to deploy on your own servers using the Docker "
+"image."
+msgstr "Docker rasmi yordamida o‘z serverlaringizda ham joylashtirish "
+"imkoniyatingiz mavjud."
 
 #: src/features/auth/pages/login.tsx
 msgid "You can also use your username to login."
 msgstr "Login uchun foydalanuvchi nomingizdan ham foydalanishingiz mumkin."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Rezyumeni noyob ommaviy URL orqali ulashishingiz, parol bilan himoyalashingiz yoki to‘g‘ridan-to‘g‘ri ulashish uchun PDF sifatida yuklab olishingiz mumkin. Tanlov sizda!"
+msgid "You can share your resume via a unique public URL, protect it with a "
+"password, or download it as a PDF to share directly. The choice is "
+"yours!"
+msgstr "Rezyumeni noyob ommaviy URL orqali ulashishingiz, parol bilan "
+"himoyalashingiz yoki to‘g‘ridan-to‘g‘ri ulashish uchun PDF sifatida "
+"yuklab olishingiz mumkin. Tanlov sizda!"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
@@ -3938,19 +4313,27 @@ msgstr "O'zgartirishlaringiz avtomatik tarzda saqlanadi."
 
 #: src/routes/_home/-sections/features.tsx
 msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "Maʼlumotlaringiz xavfsiz va hech qachon boshqalarga berilmaydi yoki sotilmaydi."
+msgstr "Maʼlumotlaringiz xavfsiz va hech qachon boshqalarga berilmaydi yoki "
+"sotilmaydi."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Maʼlumotlaringiz xavfsiz saqlanadi va uchinchi tomonlarga hech qachon ulashilmaydi. Shuningdek, rezyume qurilmasini o‘z serverlaringizda mustaqil joylashtirishingiz va maʼlumotlaringiz ustidan to‘liq nazorat qilishingiz mumkin."
+msgid "Your data is stored securely and is never shared with third parties. You "
+"can also self-host Reactive Resume on your own servers for complete "
+"control over your data."
+msgstr "Maʼlumotlaringiz xavfsiz saqlanadi va uchinchi tomonlarga hech qachon "
+"ulashilmaydi. Shuningdek, rezyume qurilmasini o‘z serverlaringizda "
+"mustaqil joylashtirishingiz va maʼlumotlaringiz ustidan to‘liq nazorat "
+"qilishingiz mumkin."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
 msgstr "So'nggi o'zgarishlaringizni saqlab bo'lmadi."
 
 #: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Parolingiz muvaffaqiyatli tiklandi. Endi yangi parolingiz bilan tizimga kirishingiz mumkin."
+msgid "Your password has been reset successfully. You can now sign in with your "
+"new password."
+msgstr "Parolingiz muvaffaqiyatli tiklandi. Endi yangi parolingiz bilan tizimga "
+"kirishingiz mumkin."
 
 #: src/dialogs/auth/change-password.tsx
 msgid "Your password has been updated successfully."
@@ -3983,12 +4366,20 @@ msgid "Your resume has been updated successfully."
 msgstr "Rezyume muvaffaqiyatli yangilandi."
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Rezyumening ommaviy havolasi hozirda parol bilan himoyalangan. Parolni faqat ishonadigan insonlar bilan ulashing."
+msgid "Your resume's public link is currently protected by a password. Share "
+"the password only with people you trust."
+msgstr "Rezyumening ommaviy havolasi hozirda parol bilan himoyalangan. Parolni "
+"faqat ishonadigan insonlar bilan ulashing."
 
 #: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Sizning yordamingiz loyihaning har doim bepul bo‘lishi va har kim uchun ochiq bo‘lib qolishini taʼminlaydi."
+msgid "Your support ensures the project remains free and accessible for "
+"everyone, now and in the future."
+msgstr "Sizning yordamingiz loyihaning har doim bepul bo‘lishi va har kim uchun "
+"ochiq bo‘lib qolishini taʼminlaydi."
+
+#: src/routes/dashboard/tailor.tsx
+msgid "Your tailored resume has been created."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom in"
@@ -4005,4 +4396,3 @@ msgstr "Kichraytirish"
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Zulu"
-
