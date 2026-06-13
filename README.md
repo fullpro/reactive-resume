@@ -31,6 +31,28 @@ Reactive Resume makes building resumes straightforward. Pick a template, fill in
 
 Built with privacy as a core principle, Reactive Resume gives you complete ownership of your data. The codebase is fully open-source under the MIT license, with no tracking, no ads, and no hidden costs.
 
+---
+
+## ✨ Tailor to Job — Custom Fork Feature
+
+This fork adds **Tailor to Job**, a feature for quickly tailoring your resume to job descriptions. Paste a JD, get keyword-matched bullet points selected from your master resume, create a tailored copy, and export to PDF—all under a minute.
+
+**Live Demo:** [https://reactive-resume-plum.vercel.app](https://reactive-resume-plum.vercel.app)
+
+### How it works
+
+1. Build a **master resume** with all your curated bullet points (~10 per experience/project), tagged `master`.
+2. Open **Tailor to Job** from the dashboard, paste a job description, and click **Analyze**.
+3. The engine extracts weighted keywords (unigrams + bigrams, TF-based scoring, skills boost, generic role words dampened) and scores every bullet. Top matches are preselected; override any checkbox.
+4. **Optional:** Enable AI re-rank with your own API key (OpenAI, Anthropic, Google Gemini, etc.) for semantic ranking instead of keyword matching.
+5. Click **Create tailored resume**—a copy is generated, tagged `tailored`, and ready to export.
+
+**Result:** A resume perfectly tuned to the job posting in under 60 seconds, with your master resume untouched.
+
+See [TAILOR.md](./TAILOR.md) for complete feature documentation, local development setup, and upstream-merge strategy.
+
+---
+
 ## Features
 
 **Resume Building**
